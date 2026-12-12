@@ -7,3 +7,4 @@ Help the player self-host the guide. Ask which installation they use, preserve e
 - Before moving devices, export from the original browser. Export any existing destination progress separately. Restore, verify the step and reload before discarding any copy.
 - For static hosting, run npm run build and serve only dist/. Do not publish private companion directories or saves.
 - The demo and locally installed games have independent save formats. Do not import one into another.
+- Select ?game=vale or ?game=leonida for the PT-BR text guides. GTA VI Ultimate uses ?game=leonida&edition=ultimate and has independent progress. Keep the exact campaign and edition when restoring.

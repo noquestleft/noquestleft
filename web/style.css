@@ -274,3 +274,109 @@ aside a {
     gap: 4px;
   }
 }
+[hidden] {
+  display: none !important;
+}
+#library a {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #192326;
+  color: var(--soft);
+  font-size: 16px;
+}
+#library a[aria-current] {
+  background: #1b3932;
+  border-color: var(--mint);
+  color: var(--mint);
+}
+#library small {
+  margin-top: 4px;
+  font-size: 10px;
+}
+#journey {
+  padding: clamp(20px, 4vw, 54px);
+  background: radial-gradient(ellipse at top right, #28584c, #132e31 75%);
+  min-width: 0;
+}
+#journey h2,
+.panel {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+#position {
+  font: 600 16px system-ui;
+  letter-spacing: normal;
+}
+#track {
+  display: flex;
+  gap: 4px;
+  margin: 32px 0 14px;
+}
+#track span {
+  height: 9px;
+  border-radius: 3px;
+  background: #486462;
+  flex: 1;
+}
+#track .past {
+  background: var(--mint);
+}
+#track .here {
+  background: #ffd08b;
+}
+#warning {
+  border-left: 3px solid #ffcb89;
+  padding: 10px 14px;
+  color: #ffcb89;
+  background: #302c24;
+}
+#tasks small {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+#tasks label {
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0;
+}
+#tasks label:has(:checked) {
+  color: var(--soft);
+}
+#notice {
+  font-size: 14px;
+}
+#edition {
+  display: inline-block;
+  padding: 10px 0;
+}
+@media (max-width: 650px) {
+  #library {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  #library a {
+    padding: 10px;
+    font-size: 14px;
+  }
+  #library a:last-child {
+    grid-column: 1/-1;
+    align-items: center;
+  }
+  #journey h2 {
+    font-size: 25px;
+    margin: 6px 0;
+  }
+  #track {
+    margin: 12px 0 8px;
+  }
+  #notice {
+    margin-bottom: 0;
+    font-size: 13px;
+  }
+  #quest:empty {
+    display: none;
+  }
+}

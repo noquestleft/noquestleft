@@ -20,7 +20,7 @@ Progress stays in the current browser under the current site address. Export bef
 
 Run `npm run build` to create a standalone static site in `dist/`. Serve that directory at the site root over HTTPS. For Cloudflare Pages, use Node 22, build command `npm run build` and output directory `dist`. Keep secrets outside the source tree.
 
-The public package contains the demo and the engine. If you already have both private companion projects installed as sibling directories named `gta6-map-data` and `dawnwalker-companion`, run `npm run local`. This starts a launcher linking to the separate apps on ports 8080 and 4747. Keep those services private. Their content, translations and progress are independent.
+The public package includes the engine, demo and two text guides. Open `?game=vale` for The Blood of Dawnwalker or `?game=leonida` for GTA VI. Add `&edition=ultimate` to use a separate Ultimate save. Guide text is in Brazilian Portuguese. The demo and interface support three languages. Locations are approximate. Chapter reviews are editorial recommendations and can include activities still available later. Progress measures the guide, not in-game completion. Verify deadlines in your journal and keep a separate save. No third-party map tiles or player data are included. If you already have both private companion projects installed as sibling directories named `gta6-map-data` and `dawnwalker-companion`, run `npm run local`. This starts a launcher linking to the separate apps on ports 8080 and 4747. Keep those services private. Their content, translations and progress are independent.
 
 ## Development
 
@@ -28,3 +28,10 @@ Run `npm ci` and `npm run check`. Use `npm run format` to apply formatting. Run 
 
 - [Contribution guide](CONTRIBUTING.md) · [Community standards](CODE_OF_CONDUCT.md)
 - [Security](SECURITY.md) · [Release notes](CHANGELOG.md) · [MIT license](LICENSE)
+
+## Guide references
+
+These unofficial checklists draw on our local playthrough notes. The following external references can contain spoilers.
+
+- The Blood of Dawnwalker · [Atlas](https://dawnwalkergameguide.wiki/map) and [PowerPyx walkthrough](https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/).
+- GTA VI · [Gator Map](https://gatormap.com/), [PC Gamer mission list](https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/) and [PowerPyx completion checklist](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/).

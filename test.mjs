@@ -74,6 +74,7 @@ test("Keep chapter gates, undo, imports and reloads consistent across languages"
   );
   let raw = null;
   const context = vm.createContext({
+    URLSearchParams,
     document: {
       documentElement: {},
       createElement: () => new Element(),
@@ -161,3 +162,64 @@ test("Translations cover every step and preserve checklist positions", async () 
     }
   }
 });
+
+import engine from "./core.js";
+for (const [pack, ultimate, count, total] of [
+  ["vale", false, 163, null],
+  ["leonida", false, 91, 121],
+  ["leonida", true, 91, 126],
+]) {
+  test(
+    "Finish all gates and reject invalid saves · " +
+      pack +
+      (ultimate ? " Ultimate" : ""),
+    async () => {
+      const { steps } = JSON.parse((await get("/" + pack + ".json")).body);
+      assert.equal(steps.length, count);
+      const checked = [],
+        done = new Set();
+      for (const step of steps)
+        step.tasks = step.tasks.filter((r) => ultimate || !r.ultimate);
+      for (const [i, step] of steps.entries()) {
+        assert.ok(step.title && step.place && step.instruction, step.id);
+        assert.ok(
+          engine.available(step, (k) => done.has(k)),
+          step.id,
+        );
+        assert.ok(!done.has(step.id));
+        done.add(step.id);
+        assert.equal(engine.review(steps, i, checked).valid, true, step.id);
+        for (const r of step.tasks) {
+          assert.ok(!checked.includes(r.id));
+          assert.ok(
+            r.title &&
+              steps
+                .slice(i)
+                .some((s) => s.id === r.deadline && s.chapter === step.chapter),
+            r.id,
+          );
+          assert.ok(
+            (r.requires || []).every((k) => checked.includes(k)),
+            r.id,
+          );
+          const gate = steps.findIndex((s) => s.id === r.deadline);
+          assert.ok(
+            engine
+              .review(steps, gate, checked)
+              .pending.some((t) => t.id === r.id),
+          );
+          assert.equal(engine.review(steps, gate + 1, checked).valid, false);
+          checked.push(r.id);
+        }
+        assert.equal(engine.review(steps, i, checked).pending.length, 0);
+      }
+      if (total) assert.equal(checked.length, total);
+      assert.equal(engine.review(steps, steps.length, checked).valid, true);
+      assert.equal(engine.review(steps, 0, checked).valid, false);
+      assert.equal(
+        engine.review(steps, steps.length, [...checked, checked[0]]).valid,
+        false,
+      );
+    },
+  );
+}

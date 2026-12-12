@@ -32,6 +32,15 @@
           chapter.
         </p>
       </section>
+      <nav id="library">
+        <a id="leonida" href="?game=leonida"
+          >GTA VI<small>Leonida · PT-BR</small></a
+        >
+        <a id="vale" href="?game=vale"
+          >The Blood of Dawnwalker<small>Vale Sangora · PT-BR</small></a
+        >
+        <a id="sample" href="?game=demo"></a>
+      </nav>
       <section class="heading">
         <div>
           <small id="demo">Interactive demo</small>
@@ -43,7 +52,16 @@
         </div>
       </section>
       <article>
-        <div class="atlas">
+        <section id="journey" hidden>
+          <small id="region"></small>
+          <h2 id="area"></h2>
+          <p id="quest"></p>
+          <div id="track" aria-hidden="true"></div>
+          <strong id="position"></strong>
+          <p id="notice"></p>
+          <a id="edition" hidden></a>
+        </section>
+        <div class="atlas" id="map">
           <svg
             id="atlas"
             viewBox="0 0 800 600"
@@ -58,6 +76,7 @@
           <small id="chapter"></small>
           <h2 id="title">Loading…</h2>
           <p id="instruction"></p>
+          <p id="warning" hidden></p>
           <div id="tasks"></div>
           <button id="advance" disabled>Complete and continue</button
           ><button class="minor" id="undo" disabled>Undo</button>

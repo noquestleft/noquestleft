@@ -20,6 +20,8 @@ const files = [
   "web/app.js",
   "web/map.svg",
   "web/demo.json",
+  "web/vale.json",
+  "web/leonida.json",
   "web/logo.svg",
   "web/locales.json",
   "local.mjs",

@@ -18,6 +18,8 @@ for (const name of [
   "app.js",
   "map.svg",
   "demo.json",
+  "vale.json",
+  "leonida.json",
   "locales.json",
   "core.js",
   "llms.txt",

@@ -7,6 +7,8 @@ export function serve(local = false) {
     "/style.css": "web/style.css",
     "/app.js": "web/app.js",
     "/map.svg": "web/map.svg",
+    "/vale.json": "web/vale.json",
+    "/leonida.json": "web/leonida.json",
     "/demo.json": "web/demo.json",
     "/logo.svg": "web/logo.svg",
     "/locales.json": "web/locales.json",

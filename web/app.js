@@ -2,13 +2,31 @@
 const el = (id) => document.getElementById(id);
 const notify = (text) => (el("status").textContent = text);
 async function start() {
+  const params = new URLSearchParams(globalThis.location?.search);
+  const choice = params.get("game");
+  const guide = choice === "leonida" || choice === "vale";
+  const ultimate = choice === "leonida" && params.get("edition") === "ultimate";
   const [game, links, locales] = await Promise.all(
-    ["demo.json", "games.json", "locales.json"].map(async (path) => {
-      const response = await fetch(path);
-      if (!response.ok) throw Error(path);
-      return response.json();
-    }),
+    [guide ? choice + ".json" : "demo.json", "games.json", "locales.json"].map(
+      async (path) => {
+        const response = await fetch(path);
+        if (!response.ok) throw Error(path);
+        return response.json();
+      },
+    ),
   );
+  if (guide) {
+    if (ultimate) game.id += "-ultimate";
+    for (const s of game.steps)
+      s.tasks = s.tasks.filter((r) => !r.ultimate || ultimate);
+    el("map").hidden = true;
+    el("journey").hidden = false;
+    el("edition").hidden = choice !== "leonida";
+    el("edition").href = ultimate
+      ? "?game=leonida"
+      : "?game=leonida&edition=ultimate";
+  }
+  el(guide ? choice : "sample").setAttribute("aria-current", "page");
   // Keep the original storage key so existing players can resume.
   let lang = globalThis.navigator?.language?.split("-")[0] || "en";
   if (lang === "pt") lang = "pt-BR";
@@ -42,6 +60,20 @@ async function start() {
       "host",
     ])
       el(id).textContent = t[id];
+    el("library").setAttribute("aria-label", t.library);
+    el("sample").textContent = t.demo;
+    if (guide) {
+      el("demo").textContent = t.guide;
+      el("campaign").textContent =
+        game.title +
+        (choice === "leonida"
+          ? ultimate
+            ? " · Ultimate"
+            : " · Standard"
+          : "");
+      el("notice").textContent = t.notice;
+      el("edition").textContent = ultimate ? t.standard : t.edition;
+    }
     report(message);
   }
   localize();
@@ -75,6 +107,16 @@ async function start() {
       !Array.isArray(data.checked)
     )
       throw Error();
+    if (guide) {
+      if (!Companion.review(steps, data.cursor, data.checked).valid)
+        throw Error();
+      return {
+        campaign: game.id,
+        version: 1,
+        cursor: data.cursor,
+        checked: data.checked,
+      };
+    }
     const valid = steps
       .slice(0, data.cursor + 1)
       .flatMap((s) => (s.checks || []).map((_, i) => s.id + "/" + i));
@@ -129,11 +171,115 @@ async function start() {
         " · " +
         (end ? t.last : t.step + " " + (n + 1))
       : t.end;
-    el("title").textContent = step?.title || t.done;
-    el("instruction").textContent = step?.instruction || t.finish;
+    el("title").textContent = step?.title || (guide ? t.completeGuide : t.done);
+    el("instruction").textContent =
+      step?.instruction || (guide ? t.completeText : t.finish);
     el("place").textContent = step?.place || t.campaign;
     const tasks = el("tasks");
     tasks.replaceChildren();
+    if (guide) {
+      const { active, pending } = Companion.review(steps, n, state.checked);
+      el("advance").disabled = !step || pending.length > 0;
+      el("advance").hidden = !step;
+      el("undo").disabled = n === 0;
+      const upcoming =
+        step &&
+        (steps[n + 1]?.gate ||
+          steps[n + 1]?.tasks.some((row) => row.timing === "before") ||
+          active.some(
+            (r) =>
+              r.deadline === steps[n + 1]?.id &&
+              r.timing === "before" &&
+              !state.checked.includes(r.id),
+          ));
+      el("warning").hidden = !(step?.gate || end || upcoming);
+      el("warning").textContent = step?.gate
+        ? t.gate
+        : end
+          ? t.last
+          : t.upcoming;
+      el("region").textContent = choice === "vale" ? "Vale Sangora" : "Leonida";
+      el("area").textContent = step?.place || t.end;
+      el("quest").textContent = [
+        step?.quest,
+        t[step?.phase],
+        step?.optional ? t.optional : null,
+      ]
+        .filter(Boolean)
+        .join(" · ");
+      const chapter = steps.filter((s) => s.chapter === step?.chapter);
+      const offset = chapter.indexOf(step);
+      el("position").textContent = step
+        ? t.chapter +
+          " " +
+          step.chapter +
+          " · " +
+          (offset + 1) +
+          " / " +
+          chapter.length
+        : t.done;
+      el("track").replaceChildren();
+      chapter.forEach((s, i) => {
+        const mark = document.createElement("span");
+        mark.className = i < offset ? "past" : i === offset ? "here" : "";
+        el("track").append(mark);
+      });
+      if (active.length) {
+        const summary = document.createElement("b");
+        summary.textContent = pending.length
+          ? t.required + " · " + pending.length
+          : active.every((r) => state.checked.includes(r.id))
+            ? t.checked
+            : t.suggested;
+        tasks.append(summary);
+      }
+      const ordered = active
+        .slice()
+        .sort(
+          (a, b) =>
+            Number(b.deadline === step.id) - Number(a.deadline === step.id),
+        );
+      for (const row of ordered) {
+        const label = document.createElement("label"),
+          box = document.createElement("input"),
+          copy = document.createElement("span"),
+          tag = document.createElement("small");
+        box.type = "checkbox";
+        box.checked = state.checked.includes(row.id);
+        const needed = (row.requires || []).filter(
+          (k) => !state.checked.includes(k),
+        );
+        box.disabled = needed.length > 0;
+        tag.textContent =
+          row.deadline === step.id ? t[row.timing] : t.suggested;
+        copy.append(tag, row.title);
+        if (row.detail) copy.append(" · " + row.detail);
+        if (needed.length)
+          copy.append(
+            " · " +
+              t.previous +
+              " · " +
+              needed
+                .map((k) => active.find((r) => r.id === k)?.title)
+                .join(", "),
+          );
+        box.onchange = () => {
+          const checked = new Set(state.checked);
+          if (box.checked) checked.add(row.id);
+          else {
+            checked.delete(row.id);
+            for (const s of steps)
+              for (const r of s.tasks)
+                if (r.requires?.some((k) => !checked.has(k)))
+                  checked.delete(r.id);
+          }
+          save({ ...state, checked: [...checked] });
+        };
+        label.append(box, copy);
+        tasks.append(label);
+      }
+      return;
+    }
     const checks = (step?.checks || []).map((text, i) => ({
       id: step.id + "/" + i,
       text,
@@ -205,7 +351,10 @@ async function start() {
     });
   }
   el("advance").onclick = () => {
-    if (!el("advance").disabled) save({ ...state, cursor: state.cursor + 1 });
+    if (!el("advance").disabled) {
+      save({ ...state, cursor: state.cursor + 1 });
+      if (guide) el("journey").scrollIntoView?.({ block: "start" });
+    }
   };
   el("undo").onclick = () => {
     const cursor = state.cursor - 1;
@@ -213,9 +362,15 @@ async function start() {
       save({
         ...state,
         cursor,
-        checked: state.checked.filter(
-          (k) => !k.startsWith(steps[cursor + 1]?.id + "/"),
-        ),
+        checked: guide
+          ? state.checked.filter((k) =>
+              steps
+                .slice(0, cursor + 1)
+                .some((s) => s.tasks.some((r) => r.id === k)),
+            )
+          : state.checked.filter(
+              (k) => !k.startsWith(steps[cursor + 1]?.id + "/"),
+            ),
       });
   };
   el("export").onclick = () => {

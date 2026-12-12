@@ -52,7 +52,33 @@
     };
   }
 
-  const api = { available, plan, budget, nearby, audit };
+  function review(steps, cursor, checked) {
+    const seen = new Set(checked);
+    const current = steps[cursor];
+    const rows = steps.slice(0, cursor + 1).flatMap((s) => s.tasks || []);
+    const active = rows.filter(
+      (r) =>
+        r.deadline === current?.id ||
+        (!seen.has(r.id) && current) ||
+        current?.tasks.includes(r),
+    );
+    return {
+      active,
+      pending: active.filter(
+        (r) => r.deadline === current?.id && !seen.has(r.id),
+      ),
+      valid:
+        seen.size === checked.length &&
+        checked.every((id) => rows.some((r) => r.id === id)) &&
+        rows.every(
+          (r) =>
+            (!seen.has(r.id) || (r.requires || []).every((k) => seen.has(k))) &&
+            (seen.has(r.id) ||
+              !steps.slice(0, cursor).some((s) => s.id === r.deadline)),
+        ),
+    };
+  }
+  const api = { review, available, plan, budget, nearby, audit };
   if (typeof module === "object") module.exports = api;
   else root.Companion = api;
 })(globalThis);

@@ -1,0 +1,1812 @@
+{
+  "id": "leonida",
+  "title": "GTA VI",
+  "steps": [
+    {
+      "id": "1-1",
+      "chapter": "1",
+      "title": "Prologue",
+      "place": "Main Prison Building",
+      "instruction": "Na prisão de Hamlet, acompanhe Lucia até a conversa com a conselheira. Os trechos seguintes alternam a entrevista e as lembranças dela.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "1-2",
+      "chapter": "1",
+      "title": "Gone Fishing",
+      "place": "Sunrise RV Park",
+      "instruction": "Jason participa de uma entrega pelos Keys. Procure os pacotes na água e, ao chegar ao acampamento, use o binóculo para localizar Donnie. Antes de embarcar no hidroavião, confira o objetivo opcional do dinheiro de Brian.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "cash-trailer",
+          "title": "Dinheiro de Brian",
+          "detail": "No acampamento, procure o dinheiro no trailer antes de embarcar no hidroavião.",
+          "deadline": "1-2",
+          "timing": "during"
+        }
+      ]
+    },
+    {
+      "id": "1-3",
+      "chapter": "1",
+      "title": "Gear Up",
+      "place": "Chuck’s Tackle & Shot",
+      "instruction": "Brian manda Jason se equipar. Leve-o à loja de Chuck para comprar uma arma longa. A passagem pela casa é uma oportunidade de fazer os reparos e pegar os livros na casa.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "repairs",
+          "title": "Reparos na casa",
+          "detail": "Conserte a escada, o corrimão, o telhado e a parede do quarto. Pinte a parede antes de buscar Lucia.",
+          "deadline": "1-11",
+          "timing": "before"
+        }
+      ]
+    },
+    {
+      "id": "1-4",
+      "chapter": "1",
+      "title": "Just A Scratch",
+      "place": "Coastal Auto Care",
+      "instruction": "Leve o Ganado à Coastal Auto Care. Fale com Joey do lado de fora, entre com o carro e confira no menu da oficina a pintura e o reparo do motor.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "1-5",
+      "chapter": "1",
+      "title": "Lab Fees",
+      "place": "Cayo Lento",
+      "instruction": "Jason vai à Moonstone Boutique cobrar o aluguel de Brian. Procure as encomendas na loja e acompanhe a entrega até o depósito.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "1-6",
+      "chapter": "1",
+      "title": "Unwanted Attention",
+      "place": "Hamlet",
+      "instruction": "Encontre Cal no ponto de pesca junto à ponte e siga com ele até Hamlet para resolver o pedido de Brian.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "1-7",
+      "chapter": "1",
+      "title": "Pipework",
+      "place": "Mandy's House",
+      "instruction": "Atenda Brian e visite Mandy. Entre com ela e confira os reparos em cada cômodo da casa.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "rum",
+          "title": "Get Shirley's Rum",
+          "detail": "Fale com Shirley ao lado da casa de Jason.",
+          "deadline": "1-20",
+          "timing": "before"
+        },
+        {
+          "id": "scooter",
+          "title": "Steal the Scooter",
+          "detail": "Volte a Shirley depois do primeiro pedido.",
+          "requires": ["rum"],
+          "deadline": "1-20",
+          "timing": "before"
+        }
+      ]
+    },
+    {
+      "id": "1-8",
+      "chapter": "1",
+      "title": "Hey Arnold!",
+      "place": "Air Force Radar Station",
+      "instruction": "Brian e Cal precisam de ajuda para localizar um intermediário. A estação de radar é uma referência do percurso.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "1-9",
+      "chapter": "1",
+      "title": "Island Dreams",
+      "place": "Island Dreams Boat Charters",
+      "instruction": "Visite a loja de Kenton e acompanhe a saída de barco. A missão apresenta a busca de objetos submersos.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "1-10",
+      "chapter": "1",
+      "title": "Feng Shui",
+      "place": "Jason's House",
+      "instruction": "Encontre Cal na casa de Jason. Pegue a bebida na cozinha e ajude a arrumar os móveis.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "groceries",
+          "title": "Pick Up Groceries",
+          "detail": "Após Feng Shui, compre três itens marcados no Mini Mart e leve a sacola para casa.",
+          "deadline": "1-11",
+          "timing": "before"
+        },
+        {
+          "id": "flowers",
+          "title": "Buy Flowers",
+          "detail": "Depois de Feng Shui, procure a banca no sul de Key Lento.",
+          "deadline": "1-11",
+          "timing": "before"
+        },
+        {
+          "id": "necklace",
+          "title": "Buy Lucia a Necklace",
+          "detail": "Com Jason, visite a joalheria.",
+          "deadline": "1-11",
+          "timing": "before"
+        },
+        {
+          "id": "haircut",
+          "title": "Get The Chop",
+          "detail": "Passe no barbeiro com Jason.",
+          "deadline": "1-11",
+          "timing": "before"
+        },
+        {
+          "id": "andy-clothes",
+          "title": "Get Lucia's Clothes",
+          "detail": "Após Feng Shui, atenda a chamada desconhecida. No Manatee’s Rest, pergunte por Andy e deixe as roupas no porta-malas até a prisão.",
+          "deadline": "1-11",
+          "timing": "before"
+        },
+        {
+          "id": "side-search-the-dive-sites",
+          "title": "Search the Dive Sites · três primeiros naufrágios",
+          "detail": "Após Island Dreams, procure os três primeiros baús roxos. Confira os conjuntos no menu de Kenton.",
+          "deadline": "1-20",
+          "timing": "review"
+        },
+        {
+          "id": "side-check-in-with-kenton",
+          "title": "Check in with Kenton",
+          "detail": "Depois dos três conjuntos, volte à loja de Kenton com Jason.",
+          "requires": ["side-search-the-dive-sites"],
+          "deadline": "1-20",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "1-11",
+      "chapter": "1",
+      "title": "Coming Home",
+      "place": "Main Prison Building",
+      "instruction": "Aguarde a ligação de Lucia e dirija até a penitenciária de Hamlet para buscá-la.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-catch-a-bigger-fish",
+          "title": "Catch a Bigger Fish",
+          "detail": "Após Feng Shui, leia o desafio de Cal com Jason e siga para Gambit Bay.",
+          "deadline": "1-20",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "1-12",
+      "chapter": "1",
+      "title": "Buck Me",
+      "place": "Fleeca - Key Lento",
+      "instruction": "Encontre Lucia na agência Fleeca de Key Lento para abrir a conta e conhecer o banco pelo celular.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "1-13",
+      "chapter": "1",
+      "title": "Clean Up After Donnie",
+      "place": "Hamlet",
+      "instruction": "Procure a encomenda de Donnie. Vá para o lado oeste de Hamlet e acompanhe o sinal no jogo até o ponto de pesca.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-the-final-flush",
+          "title": "The Final Flush",
+          "detail": "À noite, procure o contato no restaurante.",
+          "deadline": "1-20",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "1-14",
+      "chapter": "1",
+      "title": "Down to Earth",
+      "place": "Brian's Boat Works & Marina",
+      "instruction": "Reúna-se com Cal e Donnie na marina de Brian para outra entrega. A visita à varanda é para depois.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-skunk-apeology-101",
+          "title": "Skunk Apeology 101",
+          "detail": "Leia o cartaz no bar em Hamlet e ligue para Kirk à noite.",
+          "deadline": "1-20",
+          "timing": "review"
+        },
+        {
+          "id": "side-search-for-tree-effigies",
+          "title": "Search for Tree Effigies",
+          "detail": "Siga as pistas de Kirk nas árvores.",
+          "requires": ["side-skunk-apeology-101"],
+          "deadline": "1-20",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "1-15",
+      "chapter": "1",
+      "title": "Clear Skies",
+      "place": "Sherwin Boatworks Seaplane Strip",
+      "instruction": "Atenda à chamada de Brian e encontre Donnie em Sherwin Boatworks. Vocês vão tratar com os motociclistas.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "balcony",
+          "title": "Meditate with Lucia",
+          "detail": "Volte à varanda pela manhã.",
+          "deadline": "1-20",
+          "timing": "before"
+        },
+        {
+          "id": "side-find-the-lost-drugs",
+          "title": "Find the Lost Drugs",
+          "detail": "Jogue com Jason e confira a tarefa de Donnie e Brian.",
+          "deadline": "1-20",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "1-16",
+      "chapter": "1",
+      "title": "Day Release",
+      "place": "The Rusty Anchor",
+      "instruction": "Encontre o grupo no Rusty Anchor em Key Lento e peça uma bebida para iniciar a saída com Mattia.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-scarlet-sun",
+          "title": "Scarlet Sun",
+          "detail": "Procure a barraca da vidente. Ela pode mudar de local.",
+          "deadline": "1-20",
+          "timing": "review"
+        },
+        {
+          "id": "yacht-glasses",
+          "title": "Óculos para Lucia",
+          "detail": "Enquanto estiver no iate, converse com o casal no convés intermediário antes de sair.",
+          "deadline": "1-16",
+          "timing": "during"
+        }
+      ]
+    },
+    {
+      "id": "1-17",
+      "chapter": "1",
+      "title": "Swamped",
+      "place": "Cayo Lento",
+      "instruction": "Brian chama Jason para um encontro com os Kingfishers. Vá ao marcador de Brian e acompanhe o grupo.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "clockout",
+          "title": "Clock Out",
+          "detail": "Dê prioridade à ligação e confira o horário.",
+          "deadline": "1-20",
+          "timing": "before"
+        },
+        {
+          "id": "bell",
+          "title": "Ring the Bell!",
+          "detail": "Leia a mensagem de Cal antes de Swamped.",
+          "deadline": "1-17",
+          "timing": "before"
+        }
+      ]
+    },
+    {
+      "id": "1-18",
+      "chapter": "1",
+      "title": "Missão 18 · nome oculto",
+      "place": "Cayo Lento",
+      "instruction": "Vá ao trailer de Donnie em Key Lento. Confira o porta-malas do carro vermelho enquanto ele ainda está acessível.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-retest-freddies-defenses",
+          "title": "Retest Freddie's Defenses",
+          "detail": "Entre no complexo e espere a nova mensagem de Freddie. Pode levar dias.",
+          "deadline": "1-20",
+          "timing": "review"
+        },
+        {
+          "id": "revolver",
+          "title": "Revólver único de Donnie",
+          "detail": "Abra o porta-malas do carro vermelho e recolha a H&L .38 antes de destruir o veículo.",
+          "deadline": "1-18",
+          "timing": "during"
+        }
+      ]
+    },
+    {
+      "id": "1-19",
+      "chapter": "1",
+      "title": "Recalibration",
+      "place": "Jason's House",
+      "instruction": "Volte à casa de Jason e converse com Lucia. Acompanhe o encontro com Cal.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-donnies-lost-drugs",
+          "title": "Donnie's Lost Drugs",
+          "detail": "Confira com Brian a continuação do pedido de Donnie.",
+          "deadline": "1-20",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "1-20",
+      "chapter": "1",
+      "title": "Tourist Trap",
+      "place": "Grassrivers Visitor Center",
+      "instruction": "Jason e Lucia aceitam um serviço de retirada. Encontre Lucia na praia ao sul de Key Lento. O centro de visitantes é uma referência do percurso.",
+      "gate": true,
+      "tasks": [
+        {
+          "id": "mandy",
+          "title": "Caixa de charutos",
+          "detail": "Depois de Pipework, procure a caixa no gramado da casa de Mandy antes da saída dos Keys.",
+          "deadline": "1-20",
+          "timing": "before"
+        },
+        {
+          "id": "reading",
+          "title": "Leituras da casa",
+          "detail": "Revise os livros e revistas sobre os móveis da casa antes de iniciar Tourist Trap.",
+          "deadline": "1-20",
+          "timing": "before"
+        },
+        {
+          "id": "savings",
+          "title": "Dinheiro e garagem dos Keys",
+          "detail": "Confira o esconderijo e transfira a quantia que quiser preservar para Family Savings. A garagem do capítulo não acompanha a mudança.",
+          "deadline": "1-20",
+          "timing": "before"
+        },
+        {
+          "id": "enduro",
+          "title": "Dinka Enduro",
+          "detail": "Use a moto de Jason enquanto a primeira garagem estiver acessível.",
+          "deadline": "1-20",
+          "timing": "before",
+          "ultimate": true
+        },
+        {
+          "id": "kayak",
+          "title": "Crest Kayak",
+          "detail": "Experimente o caiaque enquanto tiver acesso à casa de Key Lento.",
+          "deadline": "1-20",
+          "timing": "before",
+          "ultimate": true
+        },
+        {
+          "id": "ganado",
+          "title": "Ganado Retro Build",
+          "detail": "Confira a configuração exclusiva do Ganado antes da mudança de capítulo.",
+          "deadline": "1-20",
+          "timing": "before",
+          "ultimate": true
+        }
+      ]
+    },
+    {
+      "id": "1-21",
+      "chapter": "1",
+      "title": "Home Sweet Home",
+      "place": "Jason's House",
+      "instruction": "Volte à casa em Key Lento e procure o esconderijo de Jason. Confira o item indicado antes de sair.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "andy-jacket",
+          "title": "Jaqueta de Andy",
+          "detail": "Na saída da casa, chegue ao carro de Andy sem ser visto. Faça um save separado antes de Tourist Trap, quando ainda pode explorar livremente.",
+          "deadline": "1-21",
+          "timing": "during"
+        }
+      ]
+    },
+    {
+      "id": "1-22",
+      "chapter": "1",
+      "title": "Discharge Time",
+      "place": "Vice City Hospital",
+      "instruction": "Como Lucia, peça informações na recepção do hospital. Suba até a enfermaria e siga a sinalização para o quarto de Jason.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "2-1",
+      "chapter": "2",
+      "title": "What's in the Bag?",
+      "place": "Starlet Motel",
+      "instruction": "No quarto do Starlet Motel, examine a bolsa e inspecione os dois objetos antes de continuar.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "2-2",
+      "chapter": "2",
+      "title": "Ambulance Chaser",
+      "place": "Starlet Motel",
+      "instruction": "Lucia precisa retirar a ambulância do motel. Assuma o volante e acompanhe o destino indicado.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "2-3",
+      "chapter": "2",
+      "title": "Just Moved In",
+      "place": "Starlet Motel",
+      "instruction": "Saia do motel e vá à loja de conveniência Alpha comprar os mantimentos.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "2-4",
+      "chapter": "2",
+      "title": "Girls' Trip",
+      "place": "Delights",
+      "instruction": "Lucia conhece uma nova companhia em Port Gellhorn. Delights é um dos locais ligados ao encontro.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "2-5",
+      "chapter": "2",
+      "title": "Moses",
+      "place": "Watkins Auto Parts",
+      "instruction": "Leve um veículo à oficina de Moses e fale com ele para conhecer a ferramenta de abertura de carros.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-pick-up-a-gun",
+          "title": "Pick Up a Gun",
+          "detail": "Depois de Girls’ Trip, confira o pedido de Lucia em Gellhorn Outfitters.",
+          "deadline": "2-11",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "2-6",
+      "chapter": "2",
+      "title": "Daily Driver",
+      "place": "Port Gellhorn",
+      "instruction": "Moses pede um Crawler. Localize o veículo em Port Gellhorn e faça a entrega.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-check-out-mckittrick-farm",
+          "title": "Check Out McKittrick Farm",
+          "detail": "Leia o anúncio fora da recepção do motel e ligue para Kyle.",
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-gellhorns-missing-tourists",
+          "title": "Gellhorn's Missing Tourists",
+          "detail": "Examine o cartaz no escritório de Linda.",
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-new-look",
+          "title": "New Look",
+          "detail": "Depois de Girls’ Trip, compre um penteado no salão de Port Gellhorn.",
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-how-do-i-look",
+          "title": "How Do I Look?",
+          "detail": "Volte ao motel com o novo visual.",
+          "requires": ["side-new-look"],
+          "deadline": "2-11",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "2-7",
+      "chapter": "2",
+      "title": "Slam Dunk",
+      "place": "Dunk's Trailer",
+      "instruction": "Aguarde a ligação de Dunk. Como Lucia, encontre-o no trailer para o trabalho em dupla.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-behind-on-payments",
+          "title": "Behind on Payments",
+          "detail": "Com Lucia, confira o pedido ligado ao colar antes de sair do motel.",
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "ambulance",
+          "title": "Ambulance Chaser",
+          "detail": "Retire a ambulância do motel antes de iniciar Slam Dunk.",
+          "deadline": "2-7",
+          "timing": "before"
+        }
+      ]
+    },
+    {
+      "id": "2-8",
+      "chapter": "2",
+      "title": "Breakfast Run",
+      "place": "Hank's Waffles",
+      "instruction": "Acompanhe Jason e Lucia até o Hank’s Waffles em Port Gellhorn para o café da manhã.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-collect-chemicals-for-kyle",
+          "title": "Collect Chemicals for Kyle",
+          "detail": "Confira a mensagem de Kyle e volte à fazenda.",
+          "requires": ["side-check-out-mckittrick-farm"],
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-steal-vehicles-for-moses",
+          "title": "Steal Vehicles for Moses",
+          "detail": "Confira a lista de encomendas no contato de Moses.",
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-ufo-abduction",
+          "title": "UFO Abduction",
+          "detail": "Depois das 22h, examine o carro abandonado e siga o rastro.",
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-defeat-satan",
+          "title": "Defeat Satan",
+          "detail": "Procure a garagem aberta entre 22h e 1h em Port Gellhorn.",
+          "deadline": "2-11",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "2-9",
+      "chapter": "2",
+      "title": "Coffee Break",
+      "place": "Starlet Motel",
+      "instruction": "Encontre Jason e Lucia no motel para conversar sobre os próximos passos.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-help-kirk-find-mr-mangrove",
+          "title": "Help Kirk Find Mr. Mangrove",
+          "detail": "À noite, confira a última chamada de Kirk.",
+          "requires": ["side-search-for-tree-effigies"],
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-collect-moses-gift",
+          "title": "Collect Moses' Gift",
+          "detail": "Após as entregas, confira o recado de Moses.",
+          "requires": ["side-steal-vehicles-for-moses"],
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-missing-persons",
+          "title": "Missing Persons",
+          "detail": "Volte sozinho ao galpão em frente à loja de Moses.",
+          "requires": ["side-gellhorns-missing-tourists"],
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-manhunt-hyde-island",
+          "title": "Manhunt (Hyde Island)",
+          "detail": "Confira o encontro em Hyde Island.",
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-find-cars-for-wyman",
+          "title": "Find Cars for Wyman",
+          "detail": "Confira o pedido de Wyman no motel.",
+          "deadline": "2-11",
+          "timing": "review",
+          "ultimate": true
+        }
+      ]
+    },
+    {
+      "id": "2-10",
+      "chapter": "2",
+      "title": "Afternoon Delight",
+      "place": "Delights",
+      "instruction": "Vicki pede ajuda em Delights. Vá à boate e acompanhe o objetivo com o personagem que iniciou a missão.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "veteran",
+          "title": "Veteran Hunted",
+          "detail": "Use Jason sozinho após Coffee Break.",
+          "deadline": "2-11",
+          "timing": "before"
+        },
+        {
+          "id": "side-thrillbillies",
+          "title": "Thrillbillies",
+          "detail": "Visite o clube de lama e procure Billy.",
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-twist-wrist-smash-grab",
+          "title": "Twist Wrist, Smash, Grab",
+          "detail": "Espere o convite de Billy após a visita ao clube.",
+          "requires": ["side-thrillbillies"],
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-hit-avery-pawn",
+          "title": "Hit Avery Pawn",
+          "detail": "Confira o pedido de Lucia em Avery Pawn.",
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-hit-kingpin-bowling",
+          "title": "Hit Kingpin Bowling",
+          "detail": "Com Lucia, siga o pedido no boliche.",
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "side-impounded-vehicle",
+          "title": "Impounded Vehicle",
+          "detail": "Após Coffee Break, siga o carro verde perto da delegacia de Port Gellhorn.",
+          "deadline": "2-11",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "2-11",
+      "chapter": "2",
+      "title": "Checking Out",
+      "place": "Starlet Motel",
+      "instruction": "Retorne ao quarto do Starlet Motel e interaja com a porta do banheiro quando estiver pronto para avançar.",
+      "gate": true,
+      "tasks": [
+        {
+          "id": "side-brets-hunting-decks",
+          "title": "Bret's Hunting Decks",
+          "detail": "Use as áreas do diário para cada um dos 15 baralhos. A referência é o ponto de entrega.",
+          "requires": ["veteran"],
+          "deadline": "2-11",
+          "timing": "review"
+        },
+        {
+          "id": "vicki",
+          "title": "Carta Vicki",
+          "detail": "Confira o banheiro da recepção do Starlet Motel.",
+          "deadline": "2-11",
+          "timing": "before"
+        },
+        {
+          "id": "bryson",
+          "title": "Carta Bryson Powers",
+          "detail": "Procure a carta na lavanderia do motel.",
+          "deadline": "2-11",
+          "timing": "before"
+        },
+        {
+          "id": "victor",
+          "title": "Carta Victor Maravilla",
+          "detail": "Procure a carta sobre a geladeira na cozinha do motel.",
+          "deadline": "2-11",
+          "timing": "before"
+        },
+        {
+          "id": "motel-reads",
+          "title": "Leituras e afazeres no motel",
+          "detail": "Revise os impressos do quarto e os pedidos ainda ativos em Port Gellhorn antes de usar a porta do banheiro.",
+          "deadline": "2-11",
+          "timing": "before"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "chapter": "3",
+      "title": "Welcome to Vice City",
+      "place": "Jack of Hearts",
+      "instruction": "Após a ligação de Dre’Quan, procure a entrada lateral do Jack of Hearts para encontrá-lo.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "3-2",
+      "chapter": "3",
+      "title": "Dealer's Choice",
+      "place": "Jack of Hearts",
+      "instruction": "Suba ao estúdio do Jack of Hearts. Espere Dre’Quan terminar a gravação e acompanhe a entrega.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "3-3",
+      "chapter": "3",
+      "title": "Meet the Heders",
+      "place": "Bayside Apartments, 201",
+      "instruction": "Depois do convite de Brian, procure a bolsa de roupas no quarto do apartamento em Bayside e prepare-se para o jantar.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-join-a-street-race",
+          "title": "Join a Street Race",
+          "detail": "Após Dealer’s Choice, siga o SMS para a corrida de Salton.",
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-get-your-wheels",
+          "title": "Get Your Wheels",
+          "detail": "Depois de Dealer’s Choice, abra Scooter Bros em Bayside e confira o custo para recuperar o veículo.",
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-4",
+      "chapter": "3",
+      "title": "Dubious Provenance",
+      "place": "Bayside Apartments, 201",
+      "instruction": "Busque a bolsa no armário do apartamento e leve a peça para avaliação na loja de antiguidades em Capri.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "statue",
+          "title": "Estátua de Halifax",
+          "detail": "Para abrir a continuação de Dubious Provenance, conserve a estátua na primeira parte. Salve antes da escolha.",
+          "deadline": "3-4",
+          "timing": "during"
+        }
+      ]
+    },
+    {
+      "id": "3-5",
+      "chapter": "3",
+      "title": "Mami Knows Best",
+      "place": "Hamlet",
+      "instruction": "Como Lucia, encontre Mia e acompanhe a visita ao imóvel em Hamlet. Confira os cômodos antes de voltar à entrada.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "3-6",
+      "chapter": "3",
+      "title": "South Leonida Real Estate",
+      "place": "Caminos Associates",
+      "instruction": "Procure o escritório da Caminos Associates em Hamlet e acompanhe o trabalho de Lucia.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-buddy",
+          "title": "Buddy?",
+          "detail": "Volte à fazenda quando Kyle entrar em contato.",
+          "requires": ["side-collect-chemicals-for-kyle"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-yasmanis-jewelry-jobs",
+          "title": "Yasmani's Jewelry Jobs",
+          "detail": "Confira a primeira lista de Yasmani.",
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-7",
+      "chapter": "3",
+      "title": "Tyrone",
+      "place": "La Perle",
+      "instruction": "Como Jason, vá ao apartamento de Tyrone em La Perle e bata à porta para perguntar sobre trabalho.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-yasmanis-atm-jobs",
+          "title": "Yasmani's ATM Jobs",
+          "detail": "Confira os caixas na lista antes de mudar de serviço.",
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-8",
+      "chapter": "3",
+      "title": "Here, Kitty Kitty",
+      "place": "7071 Warren Thacker Manor",
+      "instruction": "Procure pistas sobre Charles em Rockridge. Examine o apartamento e ouça o que o vizinho tem a dizer.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-bumper-to-bumper",
+          "title": "Bumper to Bumper",
+          "detail": "Com Jason, confira o convite de Yago à tarde ou à noite.",
+          "requires": ["side-join-a-street-race"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-yasmanis-payday-loans-jobs",
+          "title": "Yasmani's Payday Loans Jobs",
+          "detail": "Consulte a lista das financeiras.",
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-9",
+      "chapter": "3",
+      "title": "Car Services",
+      "place": "Bajo el puente: Leonida Auto World",
+      "instruction": "Como Lucia, localize o Schafter V12 sob a cobertura e leve o veículo até a Leonida Auto World.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-take-out-kitty-litter",
+          "title": "Take Out Kitty Litter",
+          "detail": "Confira os laboratórios indicados por Tyrone.",
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-10",
+      "chapter": "3",
+      "title": "Top Billing",
+      "place": "Jack of Hearts",
+      "instruction": "Encontre Dre’Quan no Jack of Hearts para acompanhar a apresentação das Real Dimez.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-spin-on-this",
+          "title": "Spin On This",
+          "detail": "Retorne a Tyrone depois dos laboratórios.",
+          "requires": ["side-take-out-kitty-litter"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-dunks-robbery-tips",
+          "title": "Dunk's Robbery Tips",
+          "detail": "Confira as dicas que Dunk enviou no celular.",
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-maritime-disputes",
+          "title": "Maritime Disputes",
+          "detail": "Quando Kenton ligar novamente, vá à loja com Jason.",
+          "requires": ["side-check-in-with-kenton"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-the-unknown-stuntman",
+          "title": "The Unknown Stuntman",
+          "detail": "Leia o cartaz no saguão de Bayside e visite o parque no sul de Ocean Beach.",
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-11",
+      "chapter": "3",
+      "title": "Boobie Time",
+      "place": "Jack of Hearts",
+      "instruction": "Procure Boobie no clube e assuma a direção para levá-lo aos compromissos.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-kenton-remaining",
+          "title": "Search the Dive Sites · completar os sete naufrágios",
+          "detail": "Complete os sete conjuntos e confira o contador de Kenton.",
+          "requires": ["side-maritime-disputes"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-climbing-the-cellerichain",
+          "title": "Climbing the Cellerichain",
+          "detail": "Aguarde o SMS de Andy com o endereço em Belville e faça as três entregas com Lucia.",
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-pay-the-cellerica-fee",
+          "title": "Pay the Cellerica Fee",
+          "detail": "Com Lucia, cheque a cobrança da taxa.",
+          "requires": ["side-climbing-the-cellerichain"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-sisters-of-the-sea",
+          "title": "Sisters of the Sea",
+          "detail": "Procure o protesto no oceanário. Volte à noite para a etapa noturna.",
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-12",
+      "chapter": "3",
+      "title": "First Impressions",
+      "place": "Ocean Beach",
+      "instruction": "Leve o carro a Raul. A etapa de embarque fica no sul de Ocean Beach.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-peach",
+          "title": "Peach!",
+          "detail": "Com Lucia, aguarde o SMS de Andy e sente-se no banco em Belville.",
+          "requires": ["side-pay-the-cellerica-fee"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-bring-out-the-chimp",
+          "title": "Bring Out the Chimp",
+          "detail": "Faça a viagem de barco depois do anoitecer.",
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-trial-by-tire",
+          "title": "Trial by Tire",
+          "detail": "Encontre o engenheiro da AudaCity.",
+          "requires": ["side-the-unknown-stuntman"],
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-13",
+      "chapter": "3",
+      "title": "Caught Slipping",
+      "place": "Bayside Apartments, 201",
+      "instruction": "Volte ao apartamento de Bayside com Jason e Lucia. Examine a porta e siga os objetivos para recuperar as bolsas.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-read-the-label",
+          "title": "Read the Label",
+          "detail": "Com Lucia, espere o contato de Cecilia e procure a van em La Perle.",
+          "requires": ["side-peach"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-president-russos-bunkers",
+          "title": "President Russo's Bunkers",
+          "detail": "Procure Jose junto ao memorial.",
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-14",
+      "chapter": "3",
+      "title": "Crosstown Traffic",
+      "place": "Courtyard Bar",
+      "instruction": "A abordagem depende do personagem. Com Lucia, procure Raul no Courtyard Bar. Com Jason, encontre Karim perto das docas de La Perle.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-puff-puff-pass",
+          "title": "Puff Puff Pass",
+          "detail": "Com Lucia, vá ao encontro no armazém.",
+          "requires": ["side-read-the-label"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-by-invitation-only",
+          "title": "By Invitation Only",
+          "detail": "Em Capri, procure o artista dourado perto do Bean Machine. A atividade começa quando a polícia local detém o personagem.",
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-quit-your-job-sell-your-house",
+          "title": "Quit Your Job, Sell Your House",
+          "detail": "Atenda ao pedido de Papa Audacity.",
+          "requires": ["side-trial-by-tire"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "yago",
+          "title": "Race Against Yago",
+          "detail": "Responda ao convite imediatamente.",
+          "requires": ["side-bumper-to-bumper"],
+          "deadline": "3-26",
+          "timing": "before"
+        }
+      ]
+    },
+    {
+      "id": "3-15",
+      "chapter": "3",
+      "title": "Credit Check",
+      "place": "Vice Vinyl",
+      "instruction": "Raul quer encontrar a dupla. Procure o interfone próximo à Vice Vinyl e acompanhe a visita ao local.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-steal-the-gold-blammer",
+          "title": "Steal the Gold Blammer",
+          "detail": "Verifique a oferta antes de continuar os trabalhos de Yasmani.",
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-16",
+      "chapter": "3",
+      "title": "Steal the Zorruso for Randy",
+      "place": "Hathaway Apartments",
+      "instruction": "Vá aos Hathaway Apartments em Ocean Beach e procure o Zorruso encomendado por Randy.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-twin-flames",
+          "title": "Twin Flames",
+          "detail": "Confira o novo pedido dos manifestantes.",
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-audacity-stunts",
+          "title": "AudaCity Stunts",
+          "detail": "Confira a lista de acrobacias da AudaCity.",
+          "requires": ["side-quit-your-job-sell-your-house"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-yasmanis-bank-jobs",
+          "title": "Yasmani's Bank Jobs",
+          "detail": "Confira a lista de bancos com Yasmani.",
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-17",
+      "chapter": "3",
+      "title": "Sinfrontera National Bank",
+      "place": "Sinfrontera National Bank",
+      "instruction": "Encontre o grupo do lado de fora do banco em Tequesta para preparar o golpe.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-randys-wish-list",
+          "title": "Randy's Wish List",
+          "detail": "Confira a lista de Randy. Procure o Banshee durante o dia.",
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-dodo-rise",
+          "title": "Dodo, Rise!",
+          "detail": "Encontre o contato após as ações do grupo.",
+          "requires": ["side-twin-flames"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-steal-the-coquette-d10",
+          "title": "Steal the Coquette D10",
+          "detail": "Confira o modelo solicitado por Randy.",
+          "requires": ["side-randys-wish-list"],
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-18",
+      "chapter": "3",
+      "title": "Security Expert",
+      "place": "Waning Sands",
+      "instruction": "Procure Nicole em Waning Sands. Acompanhe Jason pela casa e confira o quarto indicado.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-dale-mamba",
+          "title": "Dale Mamba",
+          "detail": "Confira o pedido do Mamba GT.",
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-project-rumba",
+          "title": "Project Rumba",
+          "detail": "No complexo de Big Pine, volte à sala de controle e use o segundo botão.",
+          "requires": ["side-president-russos-bunkers"],
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-19",
+      "chapter": "3",
+      "title": "Ride or Die",
+      "place": "Jack of Hearts",
+      "instruction": "Como Jason, encontre Dre’Quan do lado de fora do clube para ajudá-lo.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-mall-rats",
+          "title": "Mall Rats",
+          "detail": "Após o telefonema de Billy, vá sozinho aos fundos do Malibu em Ocean Beach.",
+          "requires": ["side-twist-wrist-smash-grab"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-mansion-thrax",
+          "title": "Mansion Thrax",
+          "detail": "Consulte a mensagem sobre o Thrax.",
+          "requires": ["side-dale-mamba"],
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-20",
+      "chapter": "3",
+      "title": "Company Property",
+      "place": "Skeeter's",
+      "instruction": "Encontre Brian em Hamlet. Depois, acompanhe o carregamento no aeródromo e ajude a colocar as caixas na caminhonete.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-brother-to-brother",
+          "title": "Brother to Brother",
+          "detail": "Após a mensagem, leve Jason à porta dos fundos de El Rincón Notorio.",
+          "requires": ["side-bumper-to-bumper"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-the-impaler",
+          "title": "The Impaler",
+          "detail": "Procure a encomenda de Billy.",
+          "requires": ["side-mall-rats"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-delivery-day",
+          "title": "Delivery Day",
+          "detail": "Encontre Randy após as encomendas.",
+          "requires": ["side-mansion-thrax"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-no-paws-clause",
+          "title": "No Paws Clause",
+          "detail": "Em Crosstown, procure o homem com fantasia de raposa à noite, entre 21h e 4h. Ofereça carona.",
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-catching-a-whale",
+          "title": "Catching a Whale",
+          "detail": "Aguarde a chamada em Waning Sands após as acrobacias.",
+          "requires": ["side-audacity-stunts"],
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-21",
+      "chapter": "3",
+      "title": "The Missing Link",
+      "place": "Sloppy Molly's",
+      "instruction": "Como Lucia, vá ao Sloppy Molly’s em Watson Bay e encontre Andrea antes de seguir para o evento.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-hometown-heroes",
+          "title": "Hometown Heroes",
+          "detail": "Volte a Billy após o serviço do Impaler.",
+          "requires": ["side-the-impaler"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "side-collect-the-tempesta",
+          "title": "Collect the Tempesta",
+          "detail": "Após a ligação de Randy, procure a garagem marcada em Balsero. Escolha registrar o Tempesta para conservá-lo.",
+          "requires": ["side-delivery-day"],
+          "deadline": "3-26",
+          "timing": "review"
+        },
+        {
+          "id": "monty",
+          "title": "Pistola de Monty",
+          "detail": "Na sala das fotos, examine o chão e pegue a pistola 1992 antes de sair.",
+          "deadline": "3-21",
+          "timing": "during"
+        }
+      ]
+    },
+    {
+      "id": "3-22",
+      "chapter": "3",
+      "title": "Safe Word",
+      "place": "Stockyard",
+      "instruction": "Fale com Nicole em Stockyard e acompanhe o treinamento para o próximo trabalho.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "gil",
+          "title": "Kalinga .50 de Gil",
+          "detail": "No treino de cofres com Lucia, continue praticando após o objetivo obrigatório. Abra o cofre e retire a arma antes de encerrar a sessão.",
+          "deadline": "3-22",
+          "timing": "during"
+        }
+      ]
+    },
+    {
+      "id": "3-23",
+      "chapter": "3",
+      "title": "Cooties",
+      "place": "Crosstown",
+      "instruction": "Encontre Dre’Quan em Crosstown para participar da gravação de um videoclipe.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-the-audacity",
+          "title": "The Audacity",
+          "detail": "Aguarde cerca de um dia pelo convite em Tequesta.",
+          "requires": ["side-catching-a-whale"],
+          "deadline": "3-26",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "3-24",
+      "chapter": "3",
+      "title": "Bricked Up",
+      "place": "Bayside Apartments, 201",
+      "instruction": "Volte a Bayside quando Boobie entrar em contato. A próxima parada do serviço fica em Rockridge.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "red-bag",
+          "title": "Bolsa vermelha de Boobie",
+          "detail": "Em Bricked Up, pegue a bolsa na ponta da mesa antes de deixar a sala.",
+          "deadline": "3-24",
+          "timing": "during"
+        }
+      ]
+    },
+    {
+      "id": "3-25",
+      "chapter": "3",
+      "title": "Hidden Charges",
+      "place": "Stockyard",
+      "instruction": "Encontre Karim em Stockyard para cuidar de mais uma preparação do golpe.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "3-26",
+      "chapter": "3",
+      "title": "The Cartel Heist",
+      "place": "Sinfrontera National Bank",
+      "instruction": "Conclua os preparativos, reúna a equipe e aguarde o sinal de Karim no banco.",
+      "gate": true,
+      "tasks": [
+        {
+          "id": "halifax",
+          "title": "Continuação de Dubious Provenance",
+          "detail": "Se guardou a estátua, faça a ligação opcional e conclua os trabalhos seguintes antes do golpe.",
+          "deadline": "3-26",
+          "timing": "before"
+        },
+        {
+          "id": "growler",
+          "title": "Pfister Growler rosa de Vanessa",
+          "detail": "No apartamento de Bayside, consulte o portátil. Passe por Auntie’s Place para obter a pista e busque o carro na garagem de Del Rio Boulevard antes de The Cartel Heist.",
+          "deadline": "3-26",
+          "timing": "before"
+        },
+        {
+          "id": "bayside",
+          "title": "Leituras do apartamento",
+          "detail": "Confira os dois impressos no apartamento de Bayside enquanto o interior está acessível.",
+          "deadline": "3-26",
+          "timing": "before"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "chapter": "4",
+      "title": "Ocean Beach",
+      "place": "Y Vice City Hotel",
+      "instruction": "Saia do apartamento em Bayside e entregue o carro ao concierge do Y Hotel. Procure Valentina na recepção.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-2",
+      "chapter": "4",
+      "title": "Another Life",
+      "place": "Y Hotel, Room 701",
+      "instruction": "Pegue o telefone na suíte do hotel e acompanhe a lembrança de Lucia. Observe os comandos junto ao rádio.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-3",
+      "chapter": "4",
+      "title": "Company Cars",
+      "place": "Y Vice City Hotel",
+      "instruction": "Fale com Santino no saguão do hotel e visite a concessionária para escolher o carro.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-4",
+      "chapter": "4",
+      "title": "Lawyer Up",
+      "place": "Lucretia Law Group",
+      "instruction": "Vá ao escritório de advocacia em Downtown. Fale com a recepção antes de subir para ver Abe.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-5",
+      "chapter": "4",
+      "title": "Party Hard",
+      "place": "Megamundo",
+      "instruction": "Acompanhe o serviço de segurança de Andrés. O percurso passa pelo aeroporto, por Little Cuba e pelo prédio da Megamundo.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-6",
+      "chapter": "4",
+      "title": "Heavy Lifting",
+      "place": "Ajax Gym",
+      "instruction": "Recolha o dispositivo no depósito e faça a entrega no barco de Raul. A academia Ajax é outra parada desta missão.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "shayna",
+          "title": "Pick Up Shayna",
+          "detail": "Depois de Lawyer Up, passe por Hamlet com Lucia.",
+          "deadline": "4-24",
+          "timing": "before"
+        }
+      ]
+    },
+    {
+      "id": "4-7",
+      "chapter": "4",
+      "title": "Photo/Shoot",
+      "place": "Tequesta",
+      "instruction": "Aceite o convite de Dre’Quan em Tequesta. Suba ao terraço e use a câmera de Lucia para fotografar as Dimez.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-its-a-date",
+          "title": "It's a Date!",
+          "detail": "Após Heavy Lifting, siga o convite em Stockyard.",
+          "deadline": "4-24",
+          "timing": "review"
+        },
+        {
+          "id": "felipe",
+          "title": "Bad Driver!",
+          "detail": "Faça um save antes da decisão.",
+          "deadline": "4-16",
+          "timing": "before"
+        }
+      ]
+    },
+    {
+      "id": "4-8",
+      "chapter": "4",
+      "title": "Making Gainz",
+      "place": "Ajax Gym",
+      "instruction": "Como Lucia, encontre Raul na sala de planejamento. Na Ajax Gym, procure Nate no andar dos bancos de musculação.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "eddie",
+          "title": "Attend Eddie Acosta's Party",
+          "detail": "Visite a piscina do Y Hotel. Após o SMS, vá sozinho a Heathcliff Heights.",
+          "deadline": "4-24",
+          "timing": "before"
+        },
+        {
+          "id": "impaler",
+          "title": "Collect Felipe's Gift",
+          "detail": "Confira a mensagem de Felipe e o carro no ponto indicado.",
+          "requires": ["felipe"],
+          "deadline": "4-16",
+          "timing": "before"
+        }
+      ]
+    },
+    {
+      "id": "4-9",
+      "chapter": "4",
+      "title": "Watch It",
+      "place": "Washington Beach",
+      "instruction": "Procure Dre’Quan em Washington Beach para tratar com o dono de um clube. Na garagem, siga as rampas até a cobertura.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-drequans-gift",
+          "title": "Dre'Quan's Gift",
+          "detail": "Alguns dias após Photo/Shoot, confira a mensagem e procure a moto no beco atrás da oficina em La Perle. Prefira ficar com ela.",
+          "deadline": "4-24",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "4-10",
+      "chapter": "4",
+      "title": "Cash Injections",
+      "place": "Ocean Beach",
+      "instruction": "Fale com Nate em Muscle Beach. Quando ele pedir, pegue a bolsa no porta-malas.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-the-last-mile-passing-the-torch",
+          "title": "The Last Mile: Passing the Torch",
+          "detail": "Após a ligação de Pete, encontre-o com Jason no hangar.",
+          "deadline": "4-24",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "4-11",
+      "chapter": "4",
+      "title": "Amateur Hour",
+      "place": "Ajax Gym",
+      "instruction": "Procure Francisco na Ajax Gym para acompanhá-lo em um acerto com um diretor.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-12",
+      "chapter": "4",
+      "title": "Dirty Work",
+      "place": "Stockyard",
+      "instruction": "Encontre Raul na sala de planejamento em Stockyard. O serviço leva a dupla até um motel em Tequesta.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-the-last-mile-backseat-pilot",
+          "title": "The Last Mile: Backseat Pilot",
+          "detail": "Com Jason, reserve cerca de duas horas do jogo para as sete entregas.",
+          "requires": ["side-the-last-mile-passing-the-torch"],
+          "deadline": "4-24",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "4-13",
+      "chapter": "4",
+      "title": "Too Much Baggage",
+      "place": "VCIA Control Tower",
+      "instruction": "Como Jason, procure a entrada de funcionários do portão norte do aeroporto e acompanhe o trabalho com as bagagens.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-14",
+      "chapter": "4",
+      "title": "Adventures in Babysitting",
+      "place": "Bajo el puente: Starfish Island",
+      "instruction": "Encontre Andrés em Starfish Island e acompanhe o serviço de segurança no clube.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-petes-deliveries-southpoint-airfield",
+          "title": "Pete's Deliveries: Southpoint Airfield",
+          "detail": "Com Jason, termine as entregas antes das 20h.",
+          "requires": ["side-the-last-mile-backseat-pilot"],
+          "deadline": "4-24",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "4-15",
+      "chapter": "4",
+      "title": "Fresh Evidence",
+      "place": "Jack of Hearts",
+      "instruction": "Encontre Dre’Quan para buscar material de chantagem. A etapa na mansão de Starfish Island ocorre à noite.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-16",
+      "chapter": "4",
+      "title": "Power Play",
+      "place": "Salton",
+      "instruction": "Encontre Kordell em Salton e procure a recepção do departamento de águas para obter informações.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-17",
+      "chapter": "4",
+      "title": "Child's Play",
+      "place": "Megamundo",
+      "instruction": "Encontre Andrés na sede da Megamundo para ajudá-lo. Acompanhe os comandos na etapa dos trilhos.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-petes-deliveries-avery-allen-co",
+          "title": "Pete's Deliveries: Avery Allen & Co.",
+          "detail": "Com Jason, conclua antes das 14h.",
+          "requires": ["side-the-last-mile-backseat-pilot"],
+          "deadline": "4-24",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "4-18",
+      "chapter": "4",
+      "title": "Headliners",
+      "place": "Washington Beach",
+      "instruction": "Encontre Dre’Quan no Club VYB, em Washington Beach, para preparar a apresentação.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-19",
+      "chapter": "4",
+      "title": "Close Surveillance",
+      "place": "Ocean Beach",
+      "instruction": "Como Jason, encontre Karim em Ocean Beach. Use o drone para acompanhar os alvos da vigilância.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-deliver-packages",
+          "title": "Deliver Packages",
+          "detail": "Após as duas entregas anteriores, espere a mensagem de Pete. Com Jason, conclua antes das 8h.",
+          "requires": [
+            "side-petes-deliveries-avery-allen-co",
+            "side-petes-deliveries-southpoint-airfield"
+          ],
+          "deadline": "4-24",
+          "timing": "review"
+        }
+      ]
+    },
+    {
+      "id": "4-20",
+      "chapter": "4",
+      "title": "Delivery Method",
+      "place": "Crosstown",
+      "instruction": "Encontre Andrea e acompanhe a operação disfarçada. No escritório, confira os terminais indicados.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-21",
+      "chapter": "4",
+      "title": "Team Building",
+      "place": "Ajax Gym",
+      "instruction": "Como Lucia, encontre Kordell na Ajax Gym e acompanhe o treinamento da equipe.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-22",
+      "chapter": "4",
+      "title": "Fully Catered",
+      "place": "VCIA Control Tower",
+      "instruction": "Procure os hangares ao norte do aeroporto e localize o caminhão de catering.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "4-23",
+      "chapter": "4",
+      "title": "VCIA Takedown",
+      "place": "Stockyard",
+      "instruction": "Reúna-se na sala de planejamento em Stockyard para iniciar a operação no aeroporto.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "side-thats-where-the-money-is",
+          "title": "That's Where the Money Is",
+          "detail": "Após VCIA Takedown, confira a mensagem de Yasmani e espere no café.",
+          "deadline": "4-24",
+          "timing": "review"
+        },
+        {
+          "id": "side-tail-the-security-van",
+          "title": "Tail the Security Van",
+          "detail": "A dica tem prazo. Confira a mensagem assim que chegar.",
+          "requires": ["side-thats-where-the-money-is"],
+          "deadline": "4-24",
+          "timing": "review"
+        },
+        {
+          "id": "francisco",
+          "title": "LMG-6 de Francisco",
+          "detail": "Na etapa de Jason, examine o chão ao lado do caminhão acidentado. Pegue a arma antes de entrar na van de Andrea.",
+          "deadline": "4-23",
+          "timing": "during"
+        }
+      ]
+    },
+    {
+      "id": "4-24",
+      "chapter": "4",
+      "title": "Sunset",
+      "place": "Y Vice City Hotel",
+      "instruction": "Passe pela recepção do Y Hotel e recolha a carta. Depois, visite o barco de Raul na marina.",
+      "gate": true,
+      "tasks": [
+        {
+          "id": "squalo",
+          "title": "Lancha Shitzu Squalo",
+          "detail": "Experimente a embarcação em Washington Beach durante o capítulo 4.",
+          "deadline": "4-24",
+          "timing": "before",
+          "ultimate": true
+        }
+      ]
+    },
+    {
+      "id": "4-25",
+      "chapter": "4",
+      "title": "Missão 25 · nome oculto",
+      "place": "Aqua Stadium",
+      "instruction": "Encontre Andrea no Aqua Stadium para o serviço que fecha esta parte da campanha.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "5-1",
+      "chapter": "5",
+      "title": "Bird in the Hand",
+      "place": "Pegassi Residences",
+      "instruction": "Troque de roupa na cobertura e reúna-se com o grupo perto dos elevadores para a inspeção aérea.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "5-2",
+      "chapter": "5",
+      "title": "Taking Liberties",
+      "place": "Pegassi Residences",
+      "instruction": "Na cobertura, encontre Giorgio no spa perto da academia. Acompanhe-o até o escritório.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "5-3",
+      "chapter": "5",
+      "title": "VC Baby",
+      "place": "Pegassi Residences",
+      "instruction": "Fale com Kat e Mattia na cobertura. A resposta no elevador decide se você participa do trajeto de carro.",
+      "gate": false,
+      "tasks": [
+        {
+          "id": "mattia",
+          "title": "Trajeto opcional com Mattia",
+          "detail": "No elevador, aceite acompanhar Mattia.",
+          "deadline": "5-3",
+          "timing": "during"
+        }
+      ]
+    },
+    {
+      "id": "5-4",
+      "chapter": "5",
+      "title": "Doggie Bag",
+      "place": "Pegassi Residences",
+      "instruction": "Encontre Vinny perto da piscina da cobertura e acompanhe a busca pela mercadoria.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "5-5",
+      "chapter": "5",
+      "title": "Operation Savage Glory",
+      "place": "Pegassi Residences",
+      "instruction": "Procure Vinny no andar superior da cobertura. Acompanhe o personagem ativo durante a recuperação da carga.",
+      "gate": false,
+      "tasks": []
+    },
+    {
+      "id": "5-6",
+      "chapter": "5",
+      "title": "Protective Custody",
+      "place": "Lucretia Law Group",
+      "instruction": "Vá ao escritório de Abe depois de acertar a taxa. Antes de prosseguir na porta, confira as atividades que quer terminar.",
+      "gate": true,
+      "tasks": [
+        {
+          "id": "end-save",
+          "title": "Save para escolhas incompatíveis",
+          "detail": "Confira os objetivos que quer levar ao desfecho e faça um save manual separado antes de confirmar a entrada no escritório de Abe. Escolha adiar se ainda faltar algo.",
+          "deadline": "5-6",
+          "timing": "before"
+        }
+      ]
+    },
+    {
+      "id": "5-7",
+      "chapter": "5",
+      "title": "Missão 7 · nome oculto",
+      "place": "Cal's House",
+      "instruction": "A missão começa em sequência. Acompanhe o personagem ativo pelo hangar e pela cobertura. A casa de Cal é uma referência do trajeto posterior.",
+      "gate": false,
+      "tasks": []
+    }
+  ]
+}

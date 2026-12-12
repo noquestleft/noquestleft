@@ -56,7 +56,27 @@
         "instruction": "Mount the lens on the tripod and sketch the coastline in your journal.",
         "checks": ["Copy the engraving at the base of the lookout."]
       }
-    }
+    },
+    "library": "Campaigns",
+    "guide": "Guide · PT-BR",
+    "notice": "Community route in Portuguese. Locations and deadlines are estimates. Check your journal and keep a separate save.",
+    "gate": "Review the chapter before starting this mission.",
+    "before": "Before starting",
+    "during": "During this mission",
+    "review": "Chapter checklist",
+    "alert": "Missable",
+    "check": "Confirm",
+    "suggested": "Suggested now",
+    "edition": "Open Ultimate · separate save",
+    "standard": "Open Standard · separate save",
+    "day": "Day",
+    "night": "Night",
+    "required": "Required now",
+    "previous": "Complete first",
+    "upcoming": "Check the guide before starting the next mission.",
+    "optional": "Optional in game",
+    "completeGuide": "Guide complete",
+    "completeText": "You completed every step in this guide."
   },
   "pt-BR": {
     "headline": "Cada missão. Nada perdido.",
@@ -115,7 +135,27 @@
         "instruction": "Encaixe a lente no tripé e registre o contorno da costa no diário.",
         "checks": ["Faça uma cópia da gravura na base do mirante."]
       }
-    }
+    },
+    "library": "Campanhas",
+    "guide": "Guia · PT-BR",
+    "notice": "Roteiro da comunidade. Locais e prazos são estimativas. Confira o diário e mantenha um save separado.",
+    "gate": "Revise o capítulo antes de iniciar esta missão.",
+    "before": "Antes de iniciar",
+    "during": "Durante esta missão",
+    "review": "Revisão do capítulo",
+    "alert": "Perdível",
+    "check": "Confirme",
+    "suggested": "Sugestões para agora",
+    "edition": "Abrir Ultimate · progresso separado",
+    "standard": "Abrir Standard · progresso separado",
+    "day": "Dia",
+    "night": "Noite",
+    "required": "Pendências obrigatórias",
+    "previous": "Faça primeiro",
+    "upcoming": "Consulte o guia antes de iniciar a próxima missão.",
+    "optional": "Opcional no jogo",
+    "completeGuide": "Roteiro concluído",
+    "completeText": "Você concluiu todas as etapas deste roteiro."
   },
   "es": {
     "headline": "Cada misión. Sin perderte nada.",
@@ -174,6 +214,26 @@
         "instruction": "Monta la lente en el trípode y dibuja la costa en el diario.",
         "checks": ["Copia el grabado al pie del mirador."]
       }
-    }
+    },
+    "library": "Campañas",
+    "guide": "Guía · PT-BR",
+    "notice": "Ruta comunitaria en portugués. Ubicaciones y plazos estimados. Consulta el diario y guarda en otra ranura.",
+    "gate": "Revisa el capítulo antes de iniciar esta misión.",
+    "before": "Antes de empezar",
+    "during": "Durante esta misión",
+    "review": "Revisión del capítulo",
+    "alert": "Se puede perder",
+    "check": "Confirma",
+    "suggested": "Sugerencias",
+    "edition": "Abrir Ultimate · progreso separado",
+    "standard": "Abrir Standard · progreso separado",
+    "day": "Día",
+    "night": "Noche",
+    "required": "Pendientes obligatorios",
+    "previous": "Completa primero",
+    "upcoming": "Consulta la guía antes de iniciar la próxima misión.",
+    "optional": "Opcional en el juego",
+    "completeGuide": "Guía completada",
+    "completeText": "Completaste todas las etapas de esta guía."
   }
 }

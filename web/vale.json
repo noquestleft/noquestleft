@@ -1,0 +1,3340 @@
+{
+  "id": "vale",
+  "title": "The Blood of Dawnwalker",
+  "steps": [
+    {
+      "id": "vale-00-01",
+      "chapter": "00",
+      "title": "Siga o rastro de Lunka",
+      "place": "Vale Sangora",
+      "quest": "00.01 · All Good Things",
+      "instruction": "Comece na dificuldade Equilibrada. Atravesse a garganta, rasteje pelo túnel marcado e passe pela fenda no gelo.",
+      "phase": "both",
+      "requires": [],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-00-01-check",
+          "title": "Você alcançou o encontro com os soldados.",
+          "deadline": "vale-00-01",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-00-02",
+      "chapter": "00",
+      "title": "Conclua o tutorial",
+      "place": "Vale Sangora",
+      "quest": "00.02 · All Good Things",
+      "instruction": "Siga os comandos de combate e esquiva na tela.",
+      "phase": "both",
+      "requires": ["vale-00-01"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-00-02-check",
+          "title": "A travessia voltou a ser o objetivo ativo.",
+          "deadline": "vale-00-02",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-00-03",
+      "chapter": "00",
+      "title": "Entre na igreja",
+      "place": "Vale Sangora",
+      "quest": "00.03 · All Good Things",
+      "instruction": "Acompanhe Lunka e use as travessias do tutorial até a porta.",
+      "phase": "both",
+      "requires": ["vale-00-02"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-00-03-check",
+          "title": "A sequência seguinte começou.",
+          "deadline": "vale-00-03",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-00-04",
+      "chapter": "00",
+      "title": "Vista as roupas do baú",
+      "place": "Laslea Glen",
+      "quest": "00.04 · Withering Away",
+      "instruction": "Em casa, abra o baú de roupas e equipe as peças.",
+      "phase": "both",
+      "requires": ["vale-00-03"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-00-04-check",
+          "title": "O diário pede lenha.",
+          "deadline": "vale-00-04",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-00-05",
+      "chapter": "00",
+      "title": "Separe a lenha",
+      "place": "Laslea Glen",
+      "quest": "00.05 · Withering Away",
+      "instruction": "Corte a lenha indicada junto à casa.",
+      "phase": "day",
+      "requires": ["vale-00-04"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-00-05-check",
+          "title": "Você já pode abastecer o fogão.",
+          "deadline": "vale-00-05",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-00-06",
+      "chapter": "00",
+      "title": "Abasteça o fogão",
+      "place": "Laslea Glen",
+      "quest": "00.06 · Withering Away",
+      "instruction": "Coloque a lenha no fogão e siga a conversa com Pieter.",
+      "phase": "day",
+      "requires": ["vale-00-05"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-00-06-check",
+          "title": "O café da manhã terminou.",
+          "deadline": "vale-00-06",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-00-07",
+      "chapter": "00",
+      "title": "Prepare-se para sair",
+      "place": "Laslea Glen",
+      "quest": "00.07 · Withering Away",
+      "instruction": "Pegue seus pertences após o café. Salve ao sair de casa. O prólogo tem oito blocos até a missa. O contador de 30 dias será usado depois.",
+      "phase": "day",
+      "requires": ["vale-00-06"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-00-07-check",
+          "title": "Yanna está disponível na descida.",
+          "deadline": "vale-00-07",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-01",
+      "chapter": "01",
+      "title": "Aceite o convite de Yanna",
+      "place": "Laslea Glen",
+      "quest": "01.01 · Isca viva · Live Bait",
+      "instruction": "Manhã 1. Saia de casa e aceite ajudar Yanna. Recuse o pega-pega. Durante o prólogo, os blocos indicados nas instruções usam o relógio da vila. Mantenha o contador da campanha em zero até o mundo aberto.",
+      "phase": "unknown",
+      "requires": ["vale-00-07"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-01-check",
+          "title": "Yanna e as crianças seguem para o rio.",
+          "deadline": "vale-01-01",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-02",
+      "chapter": "01",
+      "title": "Monte as quatro varas",
+      "place": "Laslea Glen",
+      "quest": "01.02 · Quatro varas · Live Bait",
+      "instruction": "Procure no arbusto a noroeste de Yanna e distribua as varas pela margem. Evite provocar o oficial.",
+      "phase": "day",
+      "requires": ["vale-01-01"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-02-check",
+          "title": "As quatro varas estão na margem e a conversa da pescaria terminou.",
+          "deadline": "vale-01-02",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-03",
+      "chapter": "01",
+      "title": "Ouça Crina",
+      "place": "Laslea Glen",
+      "quest": "01.03 · Sepultura violada · Disturbed",
+      "instruction": "Manhã 2. Aceite o pedido de Crina junto à fortaleza. Volte no bloco 7.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-03-check",
+          "title": "O pedido sobre a sepultura entrou no diário.",
+          "deadline": "vale-01-03",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-04",
+      "chapter": "01",
+      "title": "Aceite o pedido de Gremla",
+      "place": "Laslea Glen",
+      "quest": "01.04 · Blasfêmia · Blasphemy",
+      "instruction": "Ouça Gremla e adie a investigação até a volta da floresta.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-04-check",
+          "title": "O diário pede que você investigue o estandarte.",
+          "deadline": "vale-01-04",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-05",
+      "chapter": "01",
+      "title": "Fale com Gavril",
+      "place": "Laslea Glen",
+      "quest": "01.05 · Nas profundezas · Deep down",
+      "instruction": "Fale com Gavril no campo e registre a busca por Lazar.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-05-check",
+          "title": "A busca por Lazar ficou ativa.",
+          "deadline": "vale-01-05",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-06",
+      "chapter": "01",
+      "title": "Examine a sepultura ao sul",
+      "place": "Laslea Glen",
+      "quest": "01.06 · Entrega secreta · Dead Drop",
+      "instruction": "No cemitério dos excluídos, procure a gruta ao norte com 37 denários. Examine a sepultura ao sul.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-06-check",
+          "title": "As pistas do ladrão aparecem no Foco.",
+          "deadline": "vale-01-06",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-07",
+      "chapter": "01",
+      "title": "Abra o esconderijo da árvore",
+      "place": "Laslea Glen",
+      "quest": "01.07 · Esconderijo · Dead Drop",
+      "instruction": "Siga as marcas com Foco até a árvore e recolha o conteúdo.",
+      "phase": "both",
+      "requires": ["vale-01-06"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-07-check",
+          "title": "O conteúdo foi recolhido.",
+          "deadline": "vale-01-07",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-08",
+      "chapter": "01",
+      "title": "Peça as ervas a Anca",
+      "place": "Laslea Glen",
+      "quest": "01.08 · Definhando · Withering Away",
+      "instruction": "Pague pelas ervas de Anca. Aceite ficar para ler agora. Na conversa, escolha ficar para ler antes de voltar para casa.",
+      "phase": "day",
+      "requires": ["vale-00-07"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-01-08-alert",
+          "title": "Leitura com Anca",
+          "detail": "Escolha ficar para ler durante a compra das ervas.",
+          "deadline": "vale-01-08",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-01-08-check",
+          "title": "A opção de ficar para a leitura apareceu.",
+          "deadline": "vale-01-08",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-09",
+      "chapter": "01",
+      "title": "Recolha as 11 ervas do galpão",
+      "place": "Laslea Glen",
+      "quest": "01.09 · Leitura envolvente · Page-Turner",
+      "instruction": "Meio-dia 3. Livro vermelho, beijos e grãos de areia. Recolha as 11 ervas no galpão.",
+      "phase": "day",
+      "requires": ["vale-01-08"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-09-check",
+          "title": "O contador chegou a 11 e a leitura foi encerrada.",
+          "deadline": "vale-01-09",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-10",
+      "chapter": "01",
+      "title": "Prepare o remédio de Esme",
+      "place": "Laslea Glen",
+      "quest": "01.10 · O remédio · Withering Away",
+      "instruction": "Meio-dia 4. Salve. Use água quente e três colheres de ervas. Convença Esme a beber. Adie o treino.",
+      "phase": "day",
+      "requires": ["vale-01-08"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-01-10-check",
+          "title": "Esme bebeu a mistura e Pieter aguarda o treino.",
+          "deadline": "vale-01-10",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-11",
+      "chapter": "01",
+      "title": "Recolha a estatueta",
+      "place": "Laslea Glen",
+      "quest": "01.11 · Entrada proibida · Enter Not",
+      "instruction": "Tarde 5. Na casa após a ponte, recolha a estatueta e a confissão. Abra o baú junto à lareira para obter a receita.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-11-check",
+          "title": "A estatueta está no inventário e a receita foi conferida.",
+          "deadline": "vale-01-11",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-12",
+      "chapter": "01",
+      "title": "Investigue a árvore caída",
+      "place": "Laslea Glen",
+      "quest": "01.12 · Se uma árvore cair · If a Tree Falls in a Forest...",
+      "instruction": "Examine a carroça no caminho e a árvore caída junto ao santuário. Deixe a toca para depois.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-12-check",
+          "title": "O diário permite comunicar a descoberta a Zdislav.",
+          "deadline": "vale-01-12",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-13",
+      "chapter": "01",
+      "title": "Siga o rastro de Lazar",
+      "place": "Laslea Glen",
+      "quest": "01.13 · O rastro de Lazar · Deep down",
+      "instruction": "Retorne ao brejo e siga os rastros para oeste com Foco.",
+      "phase": "day",
+      "requires": ["vale-01-05"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-13-alert",
+          "title": "Antes do anoitecer",
+          "detail": "Entre em Blackwater Hollow enquanto o diário ainda indica tarde.",
+          "deadline": "vale-01-13",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-01-13-check",
+          "title": "Você chegou à entrada das ruínas.",
+          "deadline": "vale-01-13",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-14",
+      "chapter": "01",
+      "title": "Acompanhe Lazar de volta",
+      "place": "Laslea Glen",
+      "quest": "01.14 · Ruínas · Deep down",
+      "instruction": "Salve ao entrar. Examine os murais à esquerda e recolha a recompensa do Guardião Esquecido. Acompanhe Lazar até Gavril. Confira Mireleaf Bracers no sarcófago central.",
+      "phase": "both",
+      "requires": ["vale-01-13"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-14-check",
+          "title": "Gavril recebeu Lazar e o sarcófago central foi revistado.",
+          "deadline": "vale-01-14",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-15",
+      "chapter": "01",
+      "title": "Relate a descoberta a Zdislav",
+      "place": "Laslea Glen",
+      "quest": "01.15 · Centro de Laslea · Laslea Centre",
+      "instruction": "Tarde 6. Fale com Zdislav ao norte da ferraria sobre a árvore e as ruínas. Confira o Grey Knightly Gambeson com Mircea.",
+      "phase": "both",
+      "requires": ["vale-01-12"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-15-check",
+          "title": "A tarefa da árvore saiu das pendências.",
+          "deadline": "vale-01-15",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-16",
+      "chapter": "01",
+      "title": "Devolva o estandarte",
+      "place": "Laslea Glen",
+      "quest": "01.16 · O estandarte · Blasphemy",
+      "instruction": "Use o Foco nas pegadas e na bengala. Vire o tecido. Convença Premysl a devolver o estandarte mencionando o risco à família. Volte a Gremla para fechar a entrega.",
+      "phase": "day",
+      "requires": ["vale-01-04"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-16-check",
+          "title": "Gremla confirmou o retorno do estandarte.",
+          "deadline": "vale-01-16",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-17",
+      "chapter": "01",
+      "title": "Devolva a cruz a Crina",
+      "place": "Laslea Glen",
+      "quest": "01.17 · A cruz · Disturbed",
+      "instruction": "Anoitecer 7. Parta do túmulo de Kvet e siga as pistas ao galpão. Peça a cruz a Vladimir e devolva a Crina.",
+      "phase": "day",
+      "requires": ["vale-01-03"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-17-check",
+          "title": "Crina recebeu a cruz de Kvet.",
+          "deadline": "vale-01-17",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-18",
+      "chapter": "01",
+      "title": "Treine com Pieter",
+      "place": "Laslea Glen",
+      "quest": "01.18 · Tal pai, tal filho · Like Father, Like Son",
+      "instruction": "Anoitecer 8. Em Laslea, siga Pieter pelo diário e conclua o treino.",
+      "phase": "day",
+      "requires": ["vale-01-10"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-01-18-alert",
+          "title": "Pendências da vila",
+          "detail": "Salve antes de esperar com Pieter. Confira Gremla, Crina, Gavril e Zdislav.",
+          "deadline": "vale-01-18",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-01-18-check",
+          "title": "O treino acabou e a ida à missa está disponível.",
+          "deadline": "vale-01-18",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-19",
+      "chapter": "01",
+      "title": "Entregue a estatueta",
+      "place": "Laslea Glen",
+      "quest": "01.19 · Igreja de Laslea · Enter Not",
+      "instruction": "Devolva a estatueta. Confira as tarefas da vila antes de avançar.",
+      "phase": "night",
+      "requires": ["vale-01-11"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-19-check",
+          "title": "A entrega na igreja foi reconhecida no diário.",
+          "deadline": "vale-01-19",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-20",
+      "chapter": "01",
+      "title": "Converse com os moradores",
+      "place": "Laslea Glen",
+      "quest": "01.20 · Pacto sagrado · Sacred Covenant",
+      "instruction": "Na igreja, esgote as conversas opcionais com os moradores.",
+      "phase": "night",
+      "requires": ["vale-01-18"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-01-20-check",
+          "title": "Você esgotou as conversas que queria ouvir.",
+          "deadline": "vale-01-20",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-21",
+      "chapter": "01",
+      "title": "Sente-se com a família",
+      "place": "Laslea Glen",
+      "quest": "01.21 · O banco da família · Sacred Covenant",
+      "instruction": "Salve antes de sentar com Pieter e Esme. Prossiga pelo diário até a mina.",
+      "phase": "night",
+      "requires": ["vale-01-20"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-01-21-alert",
+          "title": "Últimas conversas",
+          "detail": "Salve antes de sentar. Confira a estatueta e as conversas na igreja.",
+          "deadline": "vale-01-21",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-01-21-check",
+          "title": "A cerimônia começou.",
+          "deadline": "vale-01-21",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-22",
+      "chapter": "01",
+      "title": "Abra caminho pela mina",
+      "place": "Laslea Glen",
+      "quest": "01.22 · Sangue ruim · Bad Blood",
+      "instruction": "Na mina, procure Pieter, ajude Ludwig e Kostel e siga a passagem de volta. Ajudar Ludwig acrescenta um segmento.",
+      "phase": "night",
+      "requires": ["vale-01-21"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-01-22-check",
+          "title": "Você passou pelos pedidos de Ludwig e Kostel e chegou à travessia.",
+          "deadline": "vale-01-22",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-23",
+      "chapter": "01",
+      "title": "Saia da mina",
+      "place": "Laslea Glen",
+      "quest": "01.23 · Saída da mina · Bad Blood",
+      "instruction": "Atravesse o desnível usando a habilidade apresentada no tutorial e saia.",
+      "phase": "night",
+      "requires": ["vale-01-22"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-01-23-alert",
+          "title": "Desvio na estrada",
+          "detail": "Recuse seguir com os soldados para manter a busca opcional.",
+          "deadline": "vale-01-23",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-01-23-check",
+          "title": "O diário voltou a indicar Laslea.",
+          "deadline": "vale-01-23",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-24",
+      "chapter": "01",
+      "title": "Encontre Vladimir",
+      "place": "Laslea Glen",
+      "quest": "01.24 · Encontro opcional · Bad Blood",
+      "instruction": "Na estrada, recuse acompanhar os dois soldados. Procure Vladimir e converse antes de voltar à vila.",
+      "phase": "night",
+      "requires": ["vale-01-23"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-01-24-check",
+          "title": "A conversa opcional na estrada terminou.",
+          "deadline": "vale-01-24",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-25",
+      "chapter": "01",
+      "title": "Volte a Laslea",
+      "place": "Laslea Glen",
+      "quest": "01.25 · Regresso à vila · Bad Blood",
+      "instruction": "Retome a missão principal na vila. Siga as instruções do diário até a transição.",
+      "phase": "night",
+      "requires": ["vale-01-23"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-01-25-check",
+          "title": "A missão Sangue ruim terminou.",
+          "deadline": "vale-01-25",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-01-26",
+      "chapter": "01",
+      "title": "Investigue a casa da família",
+      "place": "Laslea Glen",
+      "quest": "01.26 · Fumaça e cinzas · Smoke and Ashes",
+      "instruction": "Vasculhe a casa, examine os objetos destacados pelo Foco e siga os pedidos de Anca até desbloquear o mundo aberto. Salve em outro slot. O guia prevê 1 segmento na volta a Anca e 7 na passagem pelo portão. Registre apenas o avanço observado após o início do relógio de 30 dias.",
+      "phase": "both",
+      "requires": ["vale-01-25"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-01-26-alert",
+          "title": "Começo do calendário",
+          "detail": "Salve ao entrar no mundo aberto. Compare a ampulheta ao relógio do Companion.",
+          "deadline": "vale-01-26",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-01-26-check",
+          "title": "O mapa aberto e a Corte estão disponíveis.",
+          "deadline": "vale-01-26",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-01",
+      "chapter": "02",
+      "title": "Procure a carta na toca",
+      "place": "Laslea Glen",
+      "quest": "02.01 · Na toca · Into the Den",
+      "instruction": "Retome Into the Den. Procure Tall Boots e a carta na toca do urso. Siga a pista até a cabana da madeireira. Dê prioridade a um ícone de relógio azul. Em Svartrau, adie o uivo noturno e a cripta até falar com o diácono.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-01-check",
+          "title": "O tesouro indicado na carta foi recolhido.",
+          "deadline": "vale-02-01",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-02",
+      "chapter": "02",
+      "title": "Examine a cabana de Vlad",
+      "place": "Laslea Glen",
+      "quest": "02.02 · O agitador · The Firebrand",
+      "instruction": "Após Smoke and Ashes, examine a cabana de Vlad e siga ao moinho de Mert.",
+      "phase": "unknown",
+      "requires": ["vale-01-26"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-02-check",
+          "title": "O diário aponta para o moinho.",
+          "deadline": "vale-02-02",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-03",
+      "chapter": "02",
+      "title": "Negocie a entrada no posto",
+      "place": "Briar Sloughs",
+      "quest": "02.03 · Moinho de Mert · The Firebrand",
+      "instruction": "Procure a torre ao sul da vila para From Above. Salve antes de negociar a entrada no posto. Preserve Mert.",
+      "phase": "both",
+      "requires": ["vale-02-02"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-03-alert",
+          "title": "Acesso ao posto",
+          "detail": "Salve antes de falar com os guardas e procure manter Mert vivo.",
+          "deadline": "vale-02-03",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-02-03-check",
+          "title": "Você entrou no posto e localizou a cela de Mert.",
+          "deadline": "vale-02-03",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-04",
+      "chapter": "02",
+      "title": "Recupere seus pertences",
+      "place": "Briar Sloughs",
+      "quest": "02.04 · Recuperando o que é meu · Taking Back What's Mine",
+      "instruction": "Se entregou seus pertences para entrar no posto, recupere-os antes de sair. Se manteve seus itens, use Pular.",
+      "phase": "both",
+      "requires": ["vale-02-03"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-04-check",
+          "title": "Os itens entregues na entrada voltaram ao inventário. Pule se entrou por outro caminho.",
+          "deadline": "vale-02-04",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-05",
+      "chapter": "02",
+      "title": "Liberte Mert",
+      "place": "Briar Sloughs",
+      "quest": "02.05 · Sob vigilância · Under Watchful Eyes",
+      "instruction": "Encontre a chave e liberte Mert. Confira o diário ao sair.",
+      "phase": "both",
+      "requires": ["vale-02-03"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-05-check",
+          "title": "Mert saiu da cela.",
+          "deadline": "vale-02-05",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-06",
+      "chapter": "02",
+      "title": "Resgate Sara",
+      "place": "Briar Sloughs",
+      "quest": "02.06 · Sombras no bosque · Shadows in the Woods",
+      "instruction": "Siga à ponte e ao encontro. Resgate Sara em até dois dias. Faça isso imediatamente.",
+      "phase": "both",
+      "requires": ["vale-02-02"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-06-alert",
+          "title": "Resgate com prazo",
+          "detail": "Priorize Sara nas próximas 48 horas do jogo, equivalentes a 32 segmentos.",
+          "deadline": "vale-02-06",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-02-06-check",
+          "title": "O aviso de resgate desapareceu e Sara está segura.",
+          "deadline": "vale-02-06",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-07",
+      "chapter": "02",
+      "title": "Sincronize a torre dos pântanos",
+      "place": "Briar Sloughs",
+      "quest": "02.07 · Torre dos pântanos · Briar Sloughs Tower",
+      "instruction": "Sincronize para revelar atividades e use os santuários como pontos de retorno. Manual Forager no baú perto do topo.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-07-check",
+          "title": "O mapa revelou os arredores.",
+          "deadline": "vale-02-07",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-08",
+      "chapter": "02",
+      "title": "Siga os sinos até o urso",
+      "place": "Laslea Glen",
+      "quest": "02.08 · Peregrinação do poder · Urso · A Pilgrimage for Power: Bear Trouble",
+      "instruction": "Siga os sinos de vento e conclua o encontro do urso.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-08-check",
+          "title": "A peregrinação saiu da lista de tarefas ativas.",
+          "deadline": "vale-02-08",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-09",
+      "chapter": "02",
+      "title": "Investigue a ponte quebrada",
+      "place": "Briar Sloughs",
+      "quest": "02.09 · O abismo amaldiçoado · The Cursed Chasm",
+      "instruction": "Examine a ponte quebrada sob Greifberg e procure o tesouro de Skender. Confira Durandal entre as recompensas.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-09-check",
+          "title": "O tesouro de Skender foi encontrado.",
+          "deadline": "vale-02-09",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-10",
+      "chapter": "02",
+      "title": "Siga o mapa do abismo",
+      "place": "Briar Sloughs",
+      "quest": "02.10 · Achado não é roubado · Finders Keepers",
+      "instruction": "Leia o mapa e procure o esconderijo no abismo.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-10-check",
+          "title": "O esconderijo foi saqueado.",
+          "deadline": "vale-02-10",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-11",
+      "chapter": "02",
+      "title": "Procure a chave do celeiro",
+      "place": "Briar Sloughs",
+      "quest": "02.11 · Mal e conveniência · Ambrus's Dungeons: Evil and Convenience",
+      "instruction": "Use Foco no celeiro para achar a chave. Poupe o guarda para receber um mapa do tesouro.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-11-check",
+          "title": "Você abriu a casa e recebeu a pista de tesouro do guarda.",
+          "deadline": "vale-02-11",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-12",
+      "chapter": "02",
+      "title": "Intercepte a escolta",
+      "place": "Briar Sloughs",
+      "quest": "02.12 · Surpresa na estrada · Ambrus's Transports: Roadside Surprise",
+      "instruction": "Verifique a escolta e os barris do transporte de Ambrus.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-12-check",
+          "title": "A Corte registrou Roadside Surprise.",
+          "deadline": "vale-02-12",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-13",
+      "chapter": "02",
+      "title": "Inspecione o acampamento do brejo",
+      "place": "Briar Sloughs",
+      "quest": "02.13 · Recompensa do brejo · Ambrus's Collectors: Bounty of the Mire",
+      "instruction": "Conclua o acampamento e confira os barris de sanguessugas.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-13-check",
+          "title": "A Corte registrou Bounty of the Mire.",
+          "deadline": "vale-02-13",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-14",
+      "chapter": "02",
+      "title": "Confira os barris do pântano",
+      "place": "Briar Sloughs",
+      "quest": "02.14 · Ajudantes do pântano · Ambrus's Collectors: Wetland Helpers",
+      "instruction": "Verifique os barris e o registro da Corte antes de sair.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-14-check",
+          "title": "A Corte registrou Wetland Helpers.",
+          "deadline": "vale-02-14",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-15",
+      "chapter": "02",
+      "title": "Encerre a coleta de sanguessugas",
+      "place": "Briar Sloughs",
+      "quest": "02.15 · Soluções desagradáveis · Ambrus's Collectors: Unsavoury Solutions",
+      "instruction": "Finalize a coleta de Ambrus e recolha o saque do acampamento.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-15-check",
+          "title": "A Corte registrou Unsavoury Solutions.",
+          "deadline": "vale-02-15",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-16",
+      "chapter": "02",
+      "title": "Alcance o transporte de prisioneiros",
+      "place": "Briar Sloughs",
+      "quest": "02.16 · Misericórdia do destino · Ambrus's Prisoners: Fate's Mercy",
+      "instruction": "Intercepte a escolta na estrada e confira os prisioneiros.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-16-check",
+          "title": "A Corte registrou Fate’s Mercy.",
+          "deadline": "vale-02-16",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-02-17",
+      "chapter": "02",
+      "title": "Suba à torre do moinho",
+      "place": "Briar Sloughs",
+      "quest": "02.17 · Vista do alto · From Above",
+      "instruction": "Se a torre do moinho já estiver sincronizada, use Pular. Caso contrário, suba à noite para encerrar From Above.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-02-17-check",
+          "title": "From Above consta como concluída. Pule se já a concluiu.",
+          "deadline": "vale-02-17",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-01",
+      "chapter": "03",
+      "title": "Siga as luzes com Heile",
+      "place": "Svartrau City",
+      "quest": "03.01 · Um bom lar · Good Home",
+      "instruction": "Procure Heile, siga as luzes e investigue a toca. O custo varia de 2 a 8 segmentos. Registre o total cobrado.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-01-alert",
+          "title": "Acesso à catedral",
+          "detail": "Adie o uivo à noite, o tesouro, a biblioteca e a cripta até receber a carta de infâmia 4.",
+          "deadline": "vale-03-01",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-03-01-check",
+          "title": "Os pedidos de Sanzhana estão disponíveis.",
+          "deadline": "vale-03-01",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-02",
+      "chapter": "03",
+      "title": "Siga as marcas de arrasto",
+      "place": "Briar Sloughs",
+      "quest": "03.02 · Pérola preciosa · Pearly and Precious",
+      "instruction": "Ao sul de Small Bridge, examine o acampamento e siga as marcas de arrasto.",
+      "phase": "unknown",
+      "requires": ["vale-03-01"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-02-check",
+          "title": "A tarefa da pérola foi resolvida.",
+          "deadline": "vale-03-02",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-03",
+      "chapter": "03",
+      "title": "Investigue o som no brejo",
+      "place": "The Silts",
+      "quest": "03.03 · Venha cá · Come Hither",
+      "instruction": "Ao norte de Verda Marsh Guardpost, procure o som e siga Sanzhana.",
+      "phase": "unknown",
+      "requires": ["vale-03-01"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-03-check",
+          "title": "Acompanhar Sanzhana encerrou o pedido.",
+          "deadline": "vale-03-03",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-04",
+      "chapter": "03",
+      "title": "Recupere o amuleto da toca",
+      "place": "Boar's Back",
+      "quest": "03.04 · Tristezas na toca · Burrow Sorrows",
+      "instruction": "Ao norte de Boarback Trail, siga o ruído e recupere o amuleto.",
+      "phase": "unknown",
+      "requires": ["vale-03-01"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-04-check",
+          "title": "O amuleto foi devolvido.",
+          "deadline": "vale-03-04",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-05",
+      "chapter": "03",
+      "title": "Abra a gaiola",
+      "place": "Svartrau City",
+      "quest": "03.05 · Pequena dançarina · Tiny Dancer",
+      "instruction": "Investigue o som na cidade e procure a chave da gaiola. Antes de sair, abra o baú do andar superior para obter Coat of Darkened Scales.",
+      "phase": "unknown",
+      "requires": ["vale-03-01"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-05-alert",
+          "title": "Baú no andar de cima",
+          "detail": "Abra o baú da casa antes de encerrar a visita.",
+          "deadline": "vale-03-05",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-03-05-check",
+          "title": "A dançarina está livre e você conferiu o baú do andar superior.",
+          "deadline": "vale-03-05",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-06",
+      "chapter": "03",
+      "title": "Peça a recompensa especial",
+      "place": "Svartrau City",
+      "quest": "03.06 · Cartas para Lunka · Letters to Lunka",
+      "instruction": "Fale com a Tsarina, envie a carta e peça a recompensa especial pelos cinco pedidos. Confira se recebeu um dia de volta. Verifique a carta após 16 segmentos. Se receber o dia de volta, ajuste o relógio pelo menu. Confira a resposta após 16 segmentos.",
+      "phase": "both",
+      "requires": [
+        "vale-03-01",
+        "vale-03-02",
+        "vale-03-03",
+        "vale-03-04",
+        "vale-03-05"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-06-check",
+          "title": "Você enviou a carta e conferiu a mudança no calendário.",
+          "deadline": "vale-03-06",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-07",
+      "chapter": "03",
+      "title": "Visite o empório de Vicho",
+      "place": "Svartrau City",
+      "quest": "03.07 · Um estudo em carmesim · A Study in Crimson",
+      "instruction": "Entre no empório de Vicho e descubra a origem do barulho.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-07-alert",
+          "title": "Visita noturna",
+          "detail": "Controle a fome antes de falar com o comerciante.",
+          "deadline": "vale-03-07",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-03-07-check",
+          "title": "O médico tem uma entrega disponível.",
+          "deadline": "vale-03-07",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-08",
+      "chapter": "03",
+      "title": "Leve os remédios à fazenda",
+      "place": "Svartrau City",
+      "quest": "03.08 · O bom samaritano · The Good Samaritan",
+      "instruction": "Pegue os remédios com o médico e examine a fazenda com Foco. Volte à casa de Vicho depois da conversa para conferir Vicho’s Cross.",
+      "phase": "day",
+      "requires": ["vale-03-07"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-08-alert",
+          "title": "Fazenda isolada",
+          "detail": "Faça a visita de dia. Confira os objetos da fazenda antes de sair.",
+          "deadline": "vale-03-08",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-03-08-check",
+          "title": "A investigação da fazenda terminou e você voltou a Vicho.",
+          "deadline": "vale-03-08",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-09",
+      "chapter": "03",
+      "title": "Ajude a idosa com a prata",
+      "place": "Svartrau City",
+      "quest": "03.09 · Problemas com prata · Trouble with Silver",
+      "instruction": "Procure a idosa no tumulto e resolva a abordagem.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-09-check",
+          "title": "O tumulto terminou e o diário foi atualizado.",
+          "deadline": "vale-03-09",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-10",
+      "chapter": "03",
+      "title": "Entre na alfaiataria",
+      "place": "Svartrau City",
+      "quest": "03.10 · Tramas de rebelião · Weaves of Rebellion",
+      "instruction": "Entre pela varanda da alfaiataria e examine a oficina com Foco.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-10-check",
+          "title": "A oficina foi investigada e a tarefa foi encerrada.",
+          "deadline": "vale-03-10",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-11",
+      "chapter": "03",
+      "title": "Verifique a entrada da casa",
+      "place": "Svartrau City",
+      "quest": "03.11 · Fé e punição · Faith and Punishment",
+      "instruction": "Vasculhe o sótão e depois confira a entrada da casa.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-11-check",
+          "title": "A investigação do sótão e da entrada terminou.",
+          "deadline": "vale-03-11",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-12",
+      "chapter": "03",
+      "title": "Examine o primeiro sótão",
+      "place": "Svartrau City",
+      "quest": "03.12 · Obsessão sagrada · Enshrined Obsession",
+      "instruction": "Use Foco no sótão desta casa curiosa.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-12-check",
+          "title": "Enshrined Obsession consta como concluída.",
+          "deadline": "vale-03-12",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-13",
+      "chapter": "03",
+      "title": "Investigue a segunda casa",
+      "place": "Svartrau City",
+      "quest": "03.13 · Fazendo mágica · Working Her Magic",
+      "instruction": "Investigue a segunda casa e verifique o sótão. Confira o manual Burning Blood.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-13-check",
+          "title": "Working Her Magic consta como concluída.",
+          "deadline": "vale-03-13",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-14",
+      "chapter": "03",
+      "title": "Desça às ruínas sob a casa",
+      "place": "Svartrau City",
+      "quest": "03.14 · Em nome do pai · In the Name of the Father",
+      "instruction": "Investigue a casa e desça às ruínas.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-14-check",
+          "title": "A tarefa do herói foi liberada.",
+          "deadline": "vale-03-14",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-03-15",
+      "chapter": "03",
+      "title": "Recupere a armadura antiga",
+      "place": "Svartrau City",
+      "quest": "03.15 · O fim de um herói · A Hero's End",
+      "instruction": "Continue pelas ruínas e recupere a armadura do guerreiro antigo. Procure Ancient Hero’s Armour e The Hand of Fate nas ruínas.",
+      "phase": "unknown",
+      "requires": ["vale-03-14"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-03-15-check",
+          "title": "Você conferiu a armadura e o restante da recompensa.",
+          "deadline": "vale-03-15",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-01",
+      "chapter": "04",
+      "title": "Sincronize a torre de Maragir",
+      "place": "Maragir Wealds",
+      "quest": "04.01 · Torre de Maragir · Maragir Wealds Tower",
+      "instruction": "Revele os pontos de Maragir e ative o santuário mais próximo. Veja os manuais de Vera, especialmente Herbal Remedies I e II. Confira o baú do ninho ao norte do santuário Maragir Wealds Watchtower para Evil Eye.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-01-check",
+          "title": "Os pontos da região apareceram no mapa.",
+          "deadline": "vale-04-01",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-02",
+      "chapter": "04",
+      "title": "Procure a filha do armeiro",
+      "place": "Maragir Wealds",
+      "quest": "04.02 · Amantes desafortunados · Star-Crossed Lovers",
+      "instruction": "Fale com o armeiro e procure a filha dele na floresta. Volte ao armeiro para completar a entrega. Dois segmentos na busca e um no retorno.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-02-check",
+          "title": "Você comunicou o resultado ao armeiro.",
+          "deadline": "vale-04-02",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-03",
+      "chapter": "04",
+      "title": "Investigue o esconderijo de Pieter",
+      "place": "Maragir Wealds",
+      "quest": "04.03 · Passado enterrado · Buried Past",
+      "instruction": "Procure o comerciante junto ao poço e investigue o esconderijo de Pieter.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-03-check",
+          "title": "A pista do comerciante foi resolvida.",
+          "deadline": "vale-04-03",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-04",
+      "chapter": "04",
+      "title": "Recolha o primeiro fragmento",
+      "place": "Maragir Wealds",
+      "quest": "04.04 · Forjar de novo · Não perturbe · Forge It Anew: Do Not Disturb",
+      "instruction": "Recolha o componente e guarde-o até reunir os três fragmentos de São Mihai.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-04-check",
+          "title": "Do Not Disturb saiu das pendências da forja.",
+          "deadline": "vale-04-04",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-05",
+      "chapter": "04",
+      "title": "Leia a nota do transporte",
+      "place": "Maragir Wealds",
+      "quest": "04.05 · Negócios sangrentos · Ambrus's Transports: Bloody Business",
+      "instruction": "Intercepte o transporte e leia a nota do líder.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-05-check",
+          "title": "A Corte registrou Bloody Business.",
+          "deadline": "vale-04-05",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-06",
+      "chapter": "04",
+      "title": "Inspecione a adega",
+      "place": "Maragir Wealds",
+      "quest": "04.06 · Vendo vermelho · Ambrus's Cellars: Seeing Red",
+      "instruction": "Desça à adega e confira as caixas.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-06-check",
+          "title": "A Corte registrou Seeing Red.",
+          "deadline": "vale-04-06",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-07",
+      "chapter": "04",
+      "title": "Liberte os presos da caverna",
+      "place": "Maragir Wealds",
+      "quest": "04.07 · Voltas e reviravoltas · Ambrus's Dungeons: Twists and Turns",
+      "instruction": "Entre na caverna e solte os prisioneiros.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-07-check",
+          "title": "As celas estão vazias.",
+          "deadline": "vale-04-07",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-08",
+      "chapter": "04",
+      "title": "Leia o registro dos prisioneiros",
+      "place": "St. Tyna's Grove",
+      "quest": "04.08 · Juiz e executor · Ambrus's Dungeons: Judge and Executioner",
+      "instruction": "Primeiro, leia o registro de prisioneiros na tenda da subida, em frente à entrada do posto. Liberte ambos e marque o acampamento para voltar um dia depois.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-08-alert",
+          "title": "Registro dos presos",
+          "detail": "Leia o livro na tenda antes de decidir sobre a cela.",
+          "deadline": "vale-04-08",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-04-08-check",
+          "title": "Você leu o livro da tenda antes de resolver a disputa e libertou os dois.",
+          "deadline": "vale-04-08",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-09",
+      "chapter": "04",
+      "title": "Confira a segunda adega",
+      "place": "St. Tyna's Grove",
+      "quest": "04.09 · Sem convite · Ambrus's Cellars: Uninvited",
+      "instruction": "Confira as caixas na adega e veja a ira de Ambrus.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-09-check",
+          "title": "A Corte registrou Uninvited.",
+          "deadline": "vale-04-09",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-10",
+      "chapter": "04",
+      "title": "Intercepte a escolta na estrada",
+      "place": "Svartrau City",
+      "quest": "04.10 · Travessia de sorte · Ambrus's Prisoners: Lucky Crossing",
+      "instruction": "Intercepte a escolta na estrada.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-10-check",
+          "title": "A Corte registrou Lucky Crossing.",
+          "deadline": "vale-04-10",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-11",
+      "chapter": "04",
+      "title": "Procure o morador no andar superior",
+      "place": "Svartrau City",
+      "quest": "04.11 · Algo fermentando · Ambrus's Cellars: Trouble Brewing",
+      "instruction": "Na casa da cidade, confira os barris e procure o morador no andar superior.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-11-check",
+          "title": "Você terminou Trouble Brewing e conferiu o andar de cima.",
+          "deadline": "vale-04-11",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-12",
+      "chapter": "04",
+      "title": "Encontre Iulian no pavilhão",
+      "place": "Maragir Wealds",
+      "quest": "04.12 · O desafio dourado · The Gilded Gauntlet",
+      "instruction": "Com ira máxima, investigue a cena e visite Iulian no pavilhão. Salve e aceite a tarefa opcional.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-04-12-alert",
+          "title": "Compromisso de Iulian",
+          "detail": "Salve antes da conversa e separe a próxima noite para o duelo.",
+          "deadline": "vale-04-12",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-04-12-check",
+          "title": "O encontro no pântano está disponível.",
+          "deadline": "vale-04-12",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-13",
+      "chapter": "04",
+      "title": "Termine o ritual com Iulian",
+      "place": "Maragir Wealds",
+      "quest": "04.13 · Um brinde agridoce · The Bittersweet Toast",
+      "instruction": "Encontre Iulian no pântano. Acenda a fogueira e conclua o ritual sem sair. Preserve Codrin.",
+      "phase": "both",
+      "requires": ["vale-04-12"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-04-13-check",
+          "title": "O diário aponta para o duelo.",
+          "deadline": "vale-04-13",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-04-14",
+      "chapter": "04",
+      "title": "Toque o sino à noite",
+      "place": "Maragir Wealds",
+      "quest": "04.14 · Sino de Maragir · The Gilded Gauntlet",
+      "instruction": "Na primeira noite disponível, toque o sino com pelo menos dois segmentos até o amanhecer. Respeite o prazo de Iulian e conclua o duelo. Confira Ambrus’s Cuirass nas recompensas. Os dois segmentos previstos cobrem o sino. Confira o custo total do encontro.",
+      "phase": "night",
+      "requires": ["vale-04-12"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-04-14-check",
+          "title": "O confronto de Ambrus terminou e você conferiu o saque.",
+          "deadline": "vale-04-14",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-01",
+      "chapter": "05",
+      "title": "Fale com Albertus",
+      "place": "Svartrau City",
+      "quest": "05.01 · Um monge e um santo · A Monk and a Saint",
+      "instruction": "Receba a carta ou indicação de Anca. Fale com Albertus em Middens. Adie a investigação da cripta. Se a carta ainda não chegou, faça atividades da Corte até infâmia 4. Evite a cripta e o uivo noturno.",
+      "phase": "both",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-01-alert",
+          "title": "Entrada pela carta",
+          "detail": "Fale com Albertus antes de investigar o poço ou a cripta.",
+          "deadline": "vale-05-01",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-05-01-check",
+          "title": "O diário indicou a catedral para investigação.",
+          "deadline": "vale-05-01",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-02",
+      "chapter": "05",
+      "title": "Procure o diácono de dia",
+      "place": "Svartrau City",
+      "quest": "05.02 · Um presente duvidoso · A Dubious Gift",
+      "instruction": "Entre na catedral de dia e fale primeiro com o diácono. Adie o poço noturno e a cripta. Use a entrada da catedral compartilhada com A Monk and a Saint. Registre o custo de A Dubious Gift uma única vez na etapa seguinte.",
+      "phase": "day",
+      "requires": ["vale-05-01"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-02-alert",
+          "title": "Entrada diurna",
+          "detail": "Fale com o diácono antes da infâmia máxima.",
+          "deadline": "vale-05-02",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-05-02-check",
+          "title": "O pedido do abrigo foi registrado.",
+          "deadline": "vale-05-02",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-03",
+      "chapter": "05",
+      "title": "Investigue o abrigo",
+      "place": "Svartrau City",
+      "quest": "05.03 · O abrigo · A Dubious Gift",
+      "instruction": "Procure o responsável no abrigo e investigue a ala abandonada. Conclua o pedido do diácono antes de procurar a cripta.",
+      "phase": "both",
+      "requires": ["vale-05-02"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-03-check",
+          "title": "A Dubious Gift foi encerrada e a investigação da catedral pode continuar.",
+          "deadline": "vale-05-03",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-03a",
+      "chapter": "05",
+      "title": "Examine o monumento no pátio",
+      "place": "Svartrau City",
+      "quest": "05.03a · A Monk and a Saint",
+      "instruction": "Use Foco e siga os símbolos de São Mihai. Confira as pistas no pátio e na biblioteca conforme o diário.",
+      "phase": "both",
+      "requires": ["vale-05-03"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-03a-check",
+          "title": "A investigação indica os afrescos.",
+          "deadline": "vale-05-03a",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-03b",
+      "chapter": "05",
+      "title": "Examine o afresco",
+      "place": "Svartrau City",
+      "quest": "05.03b · A Monk and a Saint",
+      "instruction": "À noite, entre pela abertura do telhado. Siga o andaime à esquerda até a plataforma final e examine o afresco.",
+      "phase": "night",
+      "requires": ["vale-05-03a"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-03b-check",
+          "title": "A pista indica os túmulos ao norte.",
+          "deadline": "vale-05-03b",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-03c",
+      "chapter": "05",
+      "title": "Recupere a peça da catedral",
+      "place": "Svartrau City",
+      "quest": "05.03c · A Monk and a Saint",
+      "instruction": "Nos cinco túmulos ao norte, examine o segundo da direita. Desça à cripta, conclua o encontro e examine a sala.",
+      "phase": "night",
+      "requires": ["vale-05-03b"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-03c-check",
+          "title": "A peça quebrada de São Mihai está no inventário.",
+          "deadline": "vale-05-03c",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-04",
+      "chapter": "05",
+      "title": "Encontre Sara na praça",
+      "place": "Svartrau City",
+      "quest": "05.04 · A quem servir · Where Loyalty Lies",
+      "instruction": "Com Sara resgatada e infâmia 4, vá à praça de dia. Siga o contato até o esconderijo.",
+      "phase": "day",
+      "requires": ["vale-02-06"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-04-check",
+          "title": "O esconderijo Manumit está acessível.",
+          "deadline": "vale-05-04",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-05",
+      "chapter": "05",
+      "title": "Ajude Vladimir no esconderijo",
+      "place": "Svartrau City",
+      "quest": "05.05 · Velhos e novos amigos · Old Friends, New Friends",
+      "instruction": "Procure Vladimir após Where Loyalty Lies. Faça seu pedido antes de Rise at Dawn.",
+      "phase": "both",
+      "requires": ["vale-05-04"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-05-check",
+          "title": "Old Friends, New Friends consta como concluída.",
+          "deadline": "vale-05-05",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-06",
+      "chapter": "05",
+      "title": "Encontre Anca na hospedaria",
+      "place": "St. Tyna's Grove",
+      "quest": "05.06 · Ecos de sinos silenciados · Echoes of Silenced Bells",
+      "instruction": "Fale com Anca nos portões de Laslea e siga até a velha hospedaria. Atravesse a névoa com ela. Distribua os custos do mosteiro pelas respectivas confirmações.",
+      "phase": "both",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-06-check",
+          "title": "Anca aguarda junto aos portões do mosteiro.",
+          "deadline": "vale-05-06",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-06a",
+      "chapter": "05",
+      "title": "Abra os portões do mosteiro",
+      "place": "St. Tyna's Grove",
+      "quest": "05.06a · Echoes of Silenced Bells",
+      "instruction": "Entre com Anca. Verifique a primeira freira e siga até o pátio.",
+      "phase": "both",
+      "requires": ["vale-05-06"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-06a-check",
+          "title": "O pátio está acessível.",
+          "deadline": "vale-05-06a",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-06b",
+      "chapter": "05",
+      "title": "Pegue as chaves do zelador",
+      "place": "St. Tyna's Grove",
+      "quest": "05.06b · Echoes of Silenced Bells",
+      "instruction": "Na parte norte, procure o galpão junto à capela. Leia Campana Loquitur no dormitório oeste.",
+      "phase": "both",
+      "requires": ["vale-05-06a"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-06b-check",
+          "title": "O molho de chaves e a leitura foram registrados.",
+          "deadline": "vale-05-06b",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-06c",
+      "chapter": "05",
+      "title": "Use o sinal da enfermaria",
+      "place": "St. Tyna's Grove",
+      "quest": "05.06c · Echoes of Silenced Bells",
+      "instruction": "Toque o sinal da enfermaria antes do sinal da igreja para abrir o desvio.",
+      "phase": "both",
+      "requires": ["vale-05-06b"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-06c-alert",
+          "title": "Enfermaria",
+          "detail": "Visite os soldados antes de sair do pátio.",
+          "deadline": "vale-05-06c",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-05-06c-check",
+          "title": "A enfermaria pode ser investigada.",
+          "deadline": "vale-05-06c",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-07",
+      "chapter": "05",
+      "title": "Atenda aos soldados da enfermaria",
+      "place": "St. Tyna's Grove",
+      "quest": "05.07 · O bem mais precioso · Echoes of Silenced Bells",
+      "instruction": "Na enfermaria, fale com os soldados e aceite o pedido da relíquia.",
+      "phase": "both",
+      "requires": ["vale-05-06c"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-07-check",
+          "title": "O diário pede a relíquia da capela.",
+          "deadline": "vale-05-07",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-07a",
+      "chapter": "05",
+      "title": "Confira a relíquia na capela",
+      "place": "St. Tyna's Grove",
+      "quest": "05.07a · Echoes of Silenced Bells",
+      "instruction": "Procure a relíquia na capela e volte aos soldados. Confira também o corpo sob a escada oeste para obter a tíbia do santo.",
+      "phase": "both",
+      "requires": ["vale-05-06c"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-07a-check",
+          "title": "Você conferiu os dois objetos antes de sair do pátio.",
+          "deadline": "vale-05-07a",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-07b",
+      "chapter": "05",
+      "title": "Abra a passagem na biblioteca",
+      "place": "St. Tyna's Grove",
+      "quest": "05.07b · Echoes of Silenced Bells",
+      "instruction": "Empurre a estante indicada por Anca e siga o caminho aberto a noroeste.",
+      "phase": "both",
+      "requires": ["vale-05-07a"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-07b-check",
+          "title": "A descida às catacumbas está disponível.",
+          "deadline": "vale-05-07b",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-07c",
+      "chapter": "05",
+      "title": "Procure os livros proibidos",
+      "place": "St. Tyna's Grove",
+      "quest": "05.07c · Echoes of Silenced Bells",
+      "instruction": "Verifique o caminho nas catacumbas, conclua o encontro e fale com Anca. Registre a ampulheta da opção escolhida.",
+      "phase": "both",
+      "requires": ["vale-05-07b"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-07c-check",
+          "title": "Echoes of Silenced Bells foi encerrada.",
+          "deadline": "vale-05-07c",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-08",
+      "chapter": "05",
+      "title": "Estude os livros com Anca",
+      "place": "St. Tyna's Grove",
+      "quest": "05.08 · Entre as palavras · Between the Words",
+      "instruction": "Estude com Anca e prepare a bebida opcional. Registre o horário.",
+      "phase": "both",
+      "requires": ["vale-05-07c"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-08-check",
+          "title": "A leitura acabou e você anotou o período de retorno.",
+          "deadline": "vale-05-08",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-09",
+      "chapter": "05",
+      "title": "Sincronize a torre do bosque",
+      "place": "St. Tyna's Grove",
+      "quest": "05.09 · Torre do bosque · St. Tyna's Grove Tower",
+      "instruction": "Revele St. Tyna’s Grove. Confira a carta de A Bulwark Against Darkness e guarde os componentes de armadura. Medicus I no baú da torre. Para Amalgam, veja o acampamento abandonado a noroeste. No acampamento de bandidos do bosque, procure a Bruxa e Forbidden Sigils.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-09-check",
+          "title": "O mapa da área foi revelado e você conferiu o baú.",
+          "deadline": "vale-05-09",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-10",
+      "chapter": "05",
+      "title": "Siga os sinos no bosque",
+      "place": "St. Tyna's Grove",
+      "quest": "05.10 · Peregrinação · Fanáticos · A Pilgrimage for Power: Fanatics",
+      "instruction": "Siga os sinos e examine os corpos com Foco.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-10-check",
+          "title": "A peregrinação dos fanáticos foi encerrada.",
+          "deadline": "vale-05-10",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-11",
+      "chapter": "05",
+      "title": "Investigue a carroça",
+      "place": "St. Tyna's Grove",
+      "quest": "05.11 · Sangue perdido · Lost Blood",
+      "instruction": "Examine a carroça. Procure o comerciante no sudeste de Svartrau de dia. Retorne a ele após 16 segmentos.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-11-check",
+          "title": "Você retornou ao comerciante após o intervalo de um dia.",
+          "deadline": "vale-05-11",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-12",
+      "chapter": "05",
+      "title": "Volte à hospedaria da encruzilhada",
+      "place": "St. Tyna's Grove",
+      "quest": "05.12 · Onde vivem velhos demônios · Where Old Devils Lie",
+      "instruction": "Após 16 segmentos desde a leitura, volte a Anca na Crossroads Inn e siga a pesquisa.",
+      "phase": "both",
+      "requires": ["vale-05-08"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-12-check",
+          "title": "Anca concluiu a pesquisa e abriu a próxima etapa.",
+          "deadline": "vale-05-12",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-13",
+      "chapter": "05",
+      "title": "Complete as provas das ruínas",
+      "place": "Vale Sangora",
+      "quest": "05.13 · Mais forte que Aquiles · Stronger Than Achilles",
+      "instruction": "Comece cedo. Confira a sala de preparação e a câmara lateral antes de prosseguir. Complete as provas e use a habilidade indicada nas runas. Salve antes da fonte. Para priorizar a habilidade, escolha beber.",
+      "phase": "day",
+      "requires": ["vale-05-12"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-13-alert",
+          "title": "Escolha na fonte",
+          "detail": "Salve antes da interação e confira a sala lateral.",
+          "deadline": "vale-05-13",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-05-13-check",
+          "title": "As provas terminaram e a decisão da fonte foi registrada.",
+          "deadline": "vale-05-13",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-05-14",
+      "chapter": "05",
+      "title": "Leve os componentes ao ferreiro",
+      "place": "Briar Sloughs",
+      "quest": "05.14 · Uma defesa contra a escuridão · A Bulwark Against Darkness",
+      "instruction": "Após receber a carta de infâmia 4, leve a lista e os componentes ao ferreiro uriashi. Confira as quatro peças aprimoradas da armadura do Árbitro. O custo de cinco segmentos cobre a tarefa. Registre à parte o tempo para obter os materiais.",
+      "phase": "both",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-05-14-check",
+          "title": "Você recebeu as peças da armadura do Árbitro.",
+          "deadline": "vale-05-14",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-01",
+      "chapter": "06",
+      "title": "Investigue o beco nordeste",
+      "place": "Svartrau City",
+      "quest": "06.01 · Um amigo desses · A Friend Like This",
+      "instruction": "Use Foco no beco da muralha nordeste de Svartrau. Siga os indícios pelos telhados até o quarto. Primeiro interrogue Nish. Espere obter a pista da aldeia e poupe-o.",
+      "phase": "both",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-01-alert",
+          "title": "Conversa com Nish",
+          "detail": "Interrogue primeiro e evite hostilidade na aldeia.",
+          "deadline": "vale-06-01",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-06-01-check",
+          "title": "A próxima missão de Lacra apareceu no diário.",
+          "deadline": "vale-06-01",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-02",
+      "chapter": "06",
+      "title": "Encontre Lacra em Crown Rock",
+      "place": "Rockfalls",
+      "quest": "06.02 · Canção da montanha · Song of the Mountain",
+      "instruction": "Procure Lacra perto de Crown Rock à noite. Entre pacificamente na aldeia e acompanhe a anciã.",
+      "phase": "night",
+      "requires": ["vale-06-01"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-02-check",
+          "title": "A anciã aceita conversar na aldeia.",
+          "deadline": "vale-06-02",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-03",
+      "chapter": "06",
+      "title": "Aceite o pedido da anciã",
+      "place": "Rockfalls",
+      "quest": "06.03 · O pedido de uma mãe · A Mother’s Plea",
+      "instruction": "Converse com a anciã e aceite procurar Osha. Priorize o relógio azul.",
+      "phase": "both",
+      "requires": ["vale-06-02"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-03-alert",
+          "title": "Pedido urgente",
+          "detail": "Resolva o pedido sem intercalar atividades com ampulheta.",
+          "deadline": "vale-06-03",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-06-03-check",
+          "title": "A busca por Osha está ativa.",
+          "deadline": "vale-06-03",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-04",
+      "chapter": "06",
+      "title": "Inspecione o obelisco",
+      "place": "Rockfalls",
+      "quest": "06.04 · O obelisco · A Mother's Plea",
+      "instruction": "Inspecione o obelisco e siga as pistas do diário até os arredores de Svartrau.",
+      "phase": "both",
+      "requires": ["vale-06-03"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-04-check",
+          "title": "As pistas apontam para os arredores de Svartrau.",
+          "deadline": "vale-06-04",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-05",
+      "chapter": "06",
+      "title": "Escolha a lembrança de Andrei",
+      "place": "Svartrau City",
+      "quest": "06.05 · O coração quer o que quer · The Heart Wants What It Wants",
+      "instruction": "Quando Osha perguntar pela lembrança, escolha o anel. Recupere a lembrança de Andrei e resolva o pedido de Osha. Volte imediatamente à anciã.",
+      "phase": "unknown",
+      "requires": ["vale-06-04"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-05-alert",
+          "title": "A lembrança",
+          "detail": "Quando perguntarem pela lembrança, escolha o anel.",
+          "deadline": "vale-06-05",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-06-05-check",
+          "title": "O pedido de Osha terminou e você voltou à anciã.",
+          "deadline": "vale-06-05",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-06",
+      "chapter": "06",
+      "title": "Entre nas cavernas com Lacra",
+      "place": "Rockfalls",
+      "quest": "06.06 · À procura da colmeia · Hive and Seek",
+      "instruction": "Após a entrega, fale com Lacra em Uriash e siga às cavernas. Marque a hora de conclusão de Hive and Seek. Antes de sair, procure Isbrand’s Plate no baú da sala de Isbrand. Confira também o baú do ninho para Isbrand’s Greaves.",
+      "phase": "both",
+      "requires": ["vale-06-02"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-06-alert",
+          "title": "Baú junto a Isbrand",
+          "detail": "Abra o baú antes da conversa seguinte.",
+          "deadline": "vale-06-06",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-06-06-check",
+          "title": "A missão terminou e o baú junto a Isbrand foi aberto.",
+          "deadline": "vale-06-06",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-07",
+      "chapter": "06",
+      "title": "Sincronize a torre de Rockfalls",
+      "place": "The Silts",
+      "quest": "06.07 · Torre de Rockfalls · Rockfalls Tower",
+      "instruction": "Ative a torre e procure os mapas Pond Islet e Split Rock nos acampamentos próximos. Manual Aether Flow no baú da torre.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-07-check",
+          "title": "A torre revelou os arredores.",
+          "deadline": "vale-06-07",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-08",
+      "chapter": "06",
+      "title": "Leia a nota do estudioso",
+      "place": "Rockfalls",
+      "quest": "06.08 · A sepultura das terras altas · The Highland Grave",
+      "instruction": "Leia a nota do estudioso. Procure o deslizamento e inspecione a porta reforçada. Confira Ring of Quick Strikes e Blasphemous Echo.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-08-check",
+          "title": "A sepultura foi investigada e a recompensa recolhida.",
+          "deadline": "vale-06-08",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-09",
+      "chapter": "06",
+      "title": "Recolha o segundo fragmento",
+      "place": "Rockfalls",
+      "quest": "06.09 · Forjar de novo · Tomada hostil · Forge It Anew: Hostile Takeover",
+      "instruction": "Recolha o segundo componente de São Mihai.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-09-check",
+          "title": "Hostile Takeover saiu das pendências da forja.",
+          "deadline": "vale-06-09",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-10",
+      "chapter": "06",
+      "title": "Suba à torre de Boar’s Back",
+      "place": "Rockfalls",
+      "quest": "06.10 · Torre de Boar’s Back · Boar's Back Tower",
+      "instruction": "Sincronize e procure o santuário de Parlita. Manual Medicus I na torre e Ring of Focus no baú a sudeste de Parlita.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-10-check",
+          "title": "Os pontos da região estão visíveis.",
+          "deadline": "vale-06-10",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-11",
+      "chapter": "06",
+      "title": "Siga os rastros na montanha",
+      "place": "Boar's Back",
+      "quest": "06.11 · A fera de Balaur · The Beast of Balaur",
+      "instruction": "A oeste de Parlita, siga os rastros pela montanha. Salve antes da caverna.",
+      "phase": "both",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-11-check",
+          "title": "O encontro da caverna e a investigação em Parlita terminaram.",
+          "deadline": "vale-06-11",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-12",
+      "chapter": "06",
+      "title": "Localize a origem do grito",
+      "place": "Boar's Back",
+      "quest": "06.12 · Peregrinação · Criatura sombria · A Pilgrimage for Power: Dark-Thing",
+      "instruction": "Siga os sinos de vento e procure o grito. O atlas situa o início em Boar’s Back.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-12-check",
+          "title": "A peregrinação da criatura foi encerrada.",
+          "deadline": "vale-06-12",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-06-13",
+      "chapter": "06",
+      "title": "Encontre Lacra no forte à noite",
+      "place": "Rockfalls",
+      "quest": "06.13 · Nossas raízes podres · Our Rotten Roots",
+      "instruction": "Após 16 segmentos desde Hive and Seek, encontre Lacra à noite no forte. Se ainda for cedo, antecipe atividades da Corte do capítulo 7.",
+      "phase": "night",
+      "requires": ["vale-06-06"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-06-13-check",
+          "title": "Our Rotten Roots terminou e o horário foi anotado.",
+          "deadline": "vale-06-13",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-01",
+      "chapter": "07",
+      "title": "Ajude Vasil em Parlita",
+      "place": "Boar's Back",
+      "quest": "07.01 · Rosto conhecido · Bakir's Pillories: Familiar Face",
+      "instruction": "Procure o pelourinho na estrada ao sul de Parlita e ajude Vasil. Nível 20 recomendado antes do confronto regional.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-01-check",
+          "title": "O pelourinho foi aberto.",
+          "deadline": "vale-07-01",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-02",
+      "chapter": "07",
+      "title": "Examine o quintal da cabana",
+      "place": "Boar's Back",
+      "quest": "07.02 · Silêncio até o fim · Bakir's Headhunters: Silent to the Grave",
+      "instruction": "Confira o quintal da cabana na mata e use a interação opcional com o corpo.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-02-check",
+          "title": "A Corte registrou Silent to the Grave.",
+          "deadline": "vale-07-02",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-03",
+      "chapter": "07",
+      "title": "Investigue a destilaria do celeiro",
+      "place": "Boar's Back",
+      "quest": "07.03 · Fins e meios · Bakir's Distilleries: Ends and Means",
+      "instruction": "Passe pelo pátio e investigue a destilaria no celeiro.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-03-check",
+          "title": "A Corte registrou Ends and Means.",
+          "deadline": "vale-07-03",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-04",
+      "chapter": "07",
+      "title": "Entre na destilaria da caverna",
+      "place": "Rockfalls",
+      "quest": "07.04 · Ramificação · Bakir's Distilleries: Offshoot",
+      "instruction": "Siga da floresta até a destilaria na caverna.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-04-check",
+          "title": "A Corte registrou Offshoot.",
+          "deadline": "vale-07-04",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-05",
+      "chapter": "07",
+      "title": "Procure a carga na estrada",
+      "place": "Rockfalls",
+      "quest": "07.05 · Carga curiosa · Bakir's Transports: Curious Shipment",
+      "instruction": "Procure o transporte móvel na estrada.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-05-check",
+          "title": "A Corte registrou Curious Shipment.",
+          "deadline": "vale-07-05",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-06",
+      "chapter": "07",
+      "title": "Volte a Westridge no início da noite",
+      "place": "Rockfalls",
+      "quest": "07.06 · A noite dos horrores · The Night of Horrors",
+      "instruction": "Após 16 segmentos desde Our Rotten Roots, volte à torre de Westridge e fale com Lacra. Salve antes. Adie Midnight Reckoning. Reserve seis a sete segmentos conforme a escolha. Reserve 6 ou 7 segmentos. Confira a fome antes da conversa.",
+      "phase": "night",
+      "requires": ["vale-06-13"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-06-alert",
+          "title": "Expedição noturna",
+          "detail": "Deixe passar 16 segmentos em outras tarefas. Chegue no início da noite.",
+          "deadline": "vale-07-06",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-07-06-check",
+          "title": "A tarefa de Lacra acabou e você adiou a partida final.",
+          "deadline": "vale-07-06",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-07",
+      "chapter": "07",
+      "title": "Procure o grupo diante da casa",
+      "place": "Svartrau City",
+      "quest": "07.07 · Questão de honra · Bakir's Headhunters: Matter of Honour",
+      "instruction": "Procure o grupo em frente à casa e conclua a atividade.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-07-check",
+          "title": "A Corte registrou Matter of Honour.",
+          "deadline": "vale-07-07",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-08",
+      "chapter": "07",
+      "title": "Ajude o prisioneiro do quintal",
+      "place": "Svartrau City",
+      "quest": "07.08 · Por amor · Bakir's Pillories: Out of Love",
+      "instruction": "Procure o prisioneiro no quintal da cidade.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-08-check",
+          "title": "O pelourinho foi aberto.",
+          "deadline": "vale-07-08",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-09",
+      "chapter": "07",
+      "title": "Confira a destilaria do pátio",
+      "place": "Svartrau City",
+      "quest": "07.09 · Coação · Bakir's Distilleries: Coercion and Duress",
+      "instruction": "Confira o pátio e interaja com a destilaria.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-09-check",
+          "title": "A Corte registrou Coercion and Duress.",
+          "deadline": "vale-07-09",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-10",
+      "chapter": "07",
+      "title": "Localize os caçadores",
+      "place": "The Silts",
+      "quest": "07.10 · Fora do esconderijo · Bakir's Headhunters: Smoke Them Out",
+      "instruction": "Conclua a atividade dos caçadores e verifique a Corte.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-10-check",
+          "title": "A Corte registrou Smoke Them Out.",
+          "deadline": "vale-07-10",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-11",
+      "chapter": "07",
+      "title": "Siga a pista dos soldados",
+      "place": "The Silts",
+      "quest": "07.11 · Ouro de tolo · Bakir's Transports: Fools's Gold",
+      "instruction": "Deixe os soldados irem para receber o mapa Ill-Gotten Gains. Siga a nova pista.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-11-check",
+          "title": "Você recebeu o mapa e verificou o tesouro de Ill-Gotten Gains.",
+          "deadline": "vale-07-11",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-12",
+      "chapter": "07",
+      "title": "Procure o professor a noroeste",
+      "place": "The Silts",
+      "quest": "07.12 · Velho conhecido · Bakir's Pillories: Old Hand",
+      "instruction": "Proteja o prisioneiro. Procure o acampamento a noroeste, peça uma aula e conclua Catalin’s Tutor para liberar o professor.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-12-check",
+          "title": "O professor está disponível após a aula.",
+          "deadline": "vale-07-12",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-13",
+      "chapter": "07",
+      "title": "Inscreva-se na competição",
+      "place": "The Silts",
+      "quest": "07.13 · O jogo lunar · The Lunar Game",
+      "instruction": "Com ira máxima, procure Farkas fora da mansão. Inicie a competição à tarde, após cinco segmentos diurnos. Aceite ajudá-lo.",
+      "phase": "day",
+      "requires": [],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-07-13-check",
+          "title": "Farkas pediu ajuda com o anel.",
+          "deadline": "vale-07-13",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-14",
+      "chapter": "07",
+      "title": "Procure o anel roxo",
+      "place": "The Silts",
+      "quest": "07.14 · O anel · The Ring",
+      "instruction": "Procure o anel de pedra roxa. Salve antes de decidir o que mostrar a Farkas. O custo varia entre 1 e 3 segmentos.",
+      "phase": "both",
+      "requires": ["vale-07-13"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-07-14-alert",
+          "title": "Decisão sobre o anel",
+          "detail": "Salve antes de fazer a entrega.",
+          "deadline": "vale-07-14",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-07-14-check",
+          "title": "O destino do anel foi escolhido.",
+          "deadline": "vale-07-14",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-07-14b",
+      "chapter": "07",
+      "title": "Conclua a disputa da mansão",
+      "place": "The Silts",
+      "quest": "07.14b · The Lunar Game",
+      "instruction": "Retome o objetivo de Bakir. Antes de sair, confira Vrakhiric Bracers na sala do tesouro.",
+      "phase": "both",
+      "requires": ["vale-07-13"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-07-14b-check",
+          "title": "A Corte mostra a conclusão de Bakir.",
+          "deadline": "vale-07-14b",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-01",
+      "chapter": "08",
+      "title": "Encontre Crake junto à igreja",
+      "place": "Svartrau City",
+      "quest": "08.01 · O que caça à noite · What Hunts the Night",
+      "instruction": "Apresente-se a Crake após Where Loyalty Lies. Encontre o grupo à noite diante da igreja de St. Teotim.",
+      "phase": "night",
+      "requires": ["vale-05-04"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-01-check",
+          "title": "A investigação noturna terminou.",
+          "deadline": "vale-08-01",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-02",
+      "chapter": "08",
+      "title": "Examine o piso junto à chaminé",
+      "place": "Svartrau City",
+      "quest": "08.02 · O que move os mortos · What Moves the Dead",
+      "instruction": "Siga Crake e Mevasser. Examine a gravura e, ao chegar à casa, o piso perto da chaminé. Reserve de quatro a seis segmentos e registre o custo real. Confira se a ampulheta indica 4, 5 ou 6 segmentos.",
+      "phase": "both",
+      "requires": ["vale-08-01"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-02-check",
+          "title": "What Moves the Dead terminou e você voltou ao esconderijo.",
+          "deadline": "vale-08-02",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-03",
+      "chapter": "08",
+      "title": "Procure a cabana de Ascar",
+      "place": "Tantari Woods",
+      "quest": "08.03 · Sombras distantes · Distant Shadows",
+      "instruction": "Após What Moves the Dead, peça a tarefa a Crake no esconderijo. Vá a Tantari de dia e procure a cabana de Ascar. Acompanhe o retorno. Quando Drogos falar, escolha ir conversar com Marat.",
+      "phase": "day",
+      "requires": ["vale-08-02"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-03-alert",
+          "title": "Prazo de Marat",
+          "detail": "Quando Drogos pedir ajuda, aceite ir conversar imediatamente.",
+          "deadline": "vale-08-03",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-08-03-check",
+          "title": "Você voltou acompanhado e falou com Drogos.",
+          "deadline": "vale-08-03",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-04",
+      "chapter": "08",
+      "title": "Localize Marat imediatamente",
+      "place": "Svartrau City",
+      "quest": "08.04 · Um olhar mais atento · A Closer Look",
+      "instruction": "Fale com Drogos e procure Marat imediatamente. Prazo de 16 segmentos.",
+      "phase": "both",
+      "requires": ["vale-08-03"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-04-check",
+          "title": "A conversa ocorreu dentro do prazo de 16 segmentos.",
+          "deadline": "vale-08-04",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-05",
+      "chapter": "08",
+      "title": "Entre na torre de Aurelius",
+      "place": "The Silts",
+      "quest": "08.05 · Quem puxa os fios · Who Pulls the Strings",
+      "instruction": "Entre na torre de Aurelius e conclua a investigação. Preserve Crake. Rise at Dawn exige pelo menos 32 segmentos de espera. Adie o compromisso final.",
+      "phase": "both",
+      "requires": ["vale-08-02"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-05-alert",
+          "title": "Pendências no esconderijo",
+          "detail": "Conclua os pedidos de Vladimir e Drogos antes da conversa final.",
+          "deadline": "vale-08-05",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-08-05-check",
+          "title": "A missão terminou e o novo prazo foi anotado.",
+          "deadline": "vale-08-05",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-06",
+      "chapter": "08",
+      "title": "Suba pelo interior da torre",
+      "place": "The Silts",
+      "quest": "08.06 · Lar, doce lar · Home Sweet Home",
+      "instruction": "Entre pelo térreo da Silts Tower e suba por dentro. Salve antes de confirmar a porta do último andar.",
+      "phase": "both",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-06-alert",
+          "title": "Porta do último andar",
+          "detail": "Crie um save separado antes de confirmar os quatro segmentos.",
+          "deadline": "vale-08-06",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-08-06-check",
+          "title": "Você salvou e confirmou a porta superior.",
+          "deadline": "vale-08-06",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-06a",
+      "chapter": "08",
+      "title": "Conclua a primeira sequência",
+      "place": "Vale Sangora",
+      "quest": "08.06a · Home Sweet Home",
+      "instruction": "Fale com a família. Avance pelos dois grupos e pelo encontro final da sequência. Examine recipientes com Foco.",
+      "phase": "both",
+      "requires": ["vale-08-06"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-06a-check",
+          "title": "Você voltou ao início da sequência.",
+          "deadline": "vale-08-06a",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-06b",
+      "chapter": "08",
+      "title": "Examine o poço",
+      "place": "Vale Sangora",
+      "quest": "08.06b · Home Sweet Home",
+      "instruction": "No segundo grupo da repetição, use Foco no poço. Siga a voz e atravesse a caverna.",
+      "phase": "both",
+      "requires": ["vale-08-06a"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-06b-check",
+          "title": "A igreja ficou acessível.",
+          "deadline": "vale-08-06b",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-06c",
+      "chapter": "08",
+      "title": "Reconstrua o sermão",
+      "place": "Vale Sangora",
+      "quest": "08.06c · Home Sweet Home",
+      "instruction": "Interaja com Alin, Esme e Coen, nessa ordem. Passe pela porta liberada.",
+      "phase": "both",
+      "requires": ["vale-08-06b"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-06c-check",
+          "title": "A passagem foi aberta.",
+          "deadline": "vale-08-06c",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-06d",
+      "chapter": "08",
+      "title": "Retorne ao estudo da torre",
+      "place": "The Silts",
+      "quest": "08.06d · Silts Tower",
+      "instruction": "Examine o toco vermelho e avance até o rio. De volta à torre, conclua o encontro e procure o anel do astrólogo.",
+      "phase": "night",
+      "requires": ["vale-08-06c"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-06d-check",
+          "title": "Astrologer’s Ring foi conferido no retorno.",
+          "deadline": "vale-08-06d",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-07",
+      "chapter": "08",
+      "title": "Investigue a casa de Oghasti",
+      "place": "The Silts",
+      "quest": "08.07 · A erva do ouriço · The Hedgehog Herb",
+      "instruction": "Use Foco na casa, examine a caixa e as sementes, investigue o corpo e plante a semente no vaso. Alimente a planta e anote a ampulheta. Volte após 16 segmentos. Aproveite o intervalo para outros pedidos. Confira o custo de 2 ou 3 segmentos.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-07-check",
+          "title": "A semente foi plantada e alimentada. A colheita fica registrada separadamente.",
+          "deadline": "vale-08-07",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-08-08",
+      "chapter": "08",
+      "title": "Complete o ritual do círculo",
+      "place": "The Silts",
+      "quest": "08.08 · O preço da magia · The Price of Magic",
+      "instruction": "Use Foco no círculo de pedras e complete o ritual defensivo. Mantenha o bracelete sem equipar até visitar a livraria de Henrik.",
+      "phase": "both",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-08-08-alert",
+          "title": "Bracelete misterioso",
+          "detail": "Guarde o bracelete sem equipar até visitar a livraria de Henrik.",
+          "deadline": "vale-08-08",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-08-08-check",
+          "title": "O amuleto foi criado e o bracelete está guardado.",
+          "deadline": "vale-08-08",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-01",
+      "chapter": "09",
+      "title": "Confira a caixa no quintal",
+      "place": "Svartrau City",
+      "quest": "09.01 · Gosto de poder · Xanthe's Recruiters: Taste of Power",
+      "instruction": "No quintal da cidade, fale com a guarda e examine a caixa dourada. Nível 25 recomendado antes de Howling Keep.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-01-alert",
+          "title": "Relicário da guarda",
+          "detail": "Confira a opção de coletar o sangue antes de destruir o recipiente.",
+          "deadline": "vale-09-01",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-09-01-check",
+          "title": "A Corte registrou Taste of Power.",
+          "deadline": "vale-09-01",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-02",
+      "chapter": "09",
+      "title": "Visite o segundo recrutador",
+      "place": "The Silts",
+      "quest": "09.02 · Um pouco mais · Xanthe's Recruiters: Just a Bit More",
+      "instruction": "Fale com a guarda e confira a caixa ao terminar.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-02-alert",
+          "title": "Segundo relicário",
+          "detail": "Salve antes de escolher o destino do conteúdo.",
+          "deadline": "vale-09-02",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-09-02-check",
+          "title": "A Corte registrou Just a Bit More.",
+          "deadline": "vale-09-02",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-03",
+      "chapter": "09",
+      "title": "Recolha as anotações da escavação",
+      "place": "The Silts",
+      "quest": "09.03 · Segredos revelados · Xanthe's Excavations: Unsealed Secrets",
+      "instruction": "Use Foco e recolha as anotações amarelas da escavação.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-03-check",
+          "title": "O diário confirmou a leitura das pistas.",
+          "deadline": "vale-09-03",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-04",
+      "chapter": "09",
+      "title": "Procure o texto na sala final",
+      "place": "The Silts",
+      "quest": "09.04 · Presença malévola · Xanthe's Excavations: Malevolent Presence",
+      "instruction": "Siga pelas ruínas e procure o texto na sala do fantasma. Confira Mindbrace Amulet após a escavação.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-04-check",
+          "title": "A escavação acabou e o amuleto foi conferido.",
+          "deadline": "vale-09-04",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-05",
+      "chapter": "09",
+      "title": "Inspecione o acampamento",
+      "place": "The Silts",
+      "quest": "09.05 · Brecha · Xanthe's Blood Guards: Loophole",
+      "instruction": "Confira o acampamento e o registro da Corte.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-05-check",
+          "title": "A Corte registrou Loophole.",
+          "deadline": "vale-09-05",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-06",
+      "chapter": "09",
+      "title": "Examine a carga da patrulha",
+      "place": "The Silts",
+      "quest": "09.06 · Glória passada · Xanthe's Transports: Past Glory",
+      "instruction": "Siga a estrada e examine a carga da patrulha. Confira Ring of the Night nas recompensas.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-06-check",
+          "title": "O anel da noite foi conferido.",
+          "deadline": "vale-09-06",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-07",
+      "chapter": "09",
+      "title": "Sincronize a torre de Tantari",
+      "place": "The Silts",
+      "quest": "09.07 · Torre de Tantari · Tantari Tower",
+      "instruction": "Sincronize e marque o santuário próximo. Confira o mapa do tesouro de Tantari Woods. Manual Unholy Fervour no baú da torre e Knightly Ring na caça ao tesouro de Tantari Woods.",
+      "phase": "night",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-07-check",
+          "title": "O mapa da mata foi revelado.",
+          "deadline": "vale-09-07",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-08",
+      "chapter": "09",
+      "title": "Siga as pistas do mensageiro",
+      "place": "Tantari Woods",
+      "quest": "09.08 · Não mate o mensageiro · Don't Kill the Messenger",
+      "instruction": "Siga o rastro até o soldado e confira o diário após o encontro.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-08-check",
+          "title": "O encontro terminou e o diário foi atualizado.",
+          "deadline": "vale-09-08",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-09",
+      "chapter": "09",
+      "title": "Reúna o terceiro fragmento",
+      "place": "Tantari Woods",
+      "quest": "09.09 · Forjar de novo · Ordem executiva · Forge It Anew: Executive Order",
+      "instruction": "Recupere o componente da última pista. Confira se tem três fragmentos e a peça da catedral antes de visitar Nareh. Confira o total nas confirmações da forja. Evite cobrar duas vezes os mesmos segmentos. A coleta e a ação da Corte podem compartilhar o mesmo custo. Confira a ampulheta antes de registrar novamente em 09.11.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-09-check",
+          "title": "Os três componentes e a peça da catedral estão disponíveis.",
+          "deadline": "vale-09-09",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-09a",
+      "chapter": "09",
+      "title": "Entregue as peças a Nareh",
+      "place": "Briar Sloughs",
+      "quest": "09.09a · Forge It Anew",
+      "instruction": "Vá ao eremitério com a peça quebrada e os três fragmentos. Leia o nome da relíquia antes de confirmar.",
+      "phase": "both",
+      "requires": ["vale-04-04", "vale-06-09", "vale-09-09", "vale-05-03c"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-09a-alert",
+          "title": "Entrega permanente",
+          "detail": "Confira a relíquia escolhida e prefira a tíbia se estiver disponível.",
+          "deadline": "vale-09-09a",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-09-09a-check",
+          "title": "Nareh recebeu as peças e indicou a prova.",
+          "deadline": "vale-09-09a",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-09b",
+      "chapter": "09",
+      "title": "Conclua a prova da forja",
+      "place": "Vale Sangora",
+      "quest": "09.09b · Forge It Anew",
+      "instruction": "Suba atrás do eremitério, libere a passagem pelas vinhas e ative o orbe vermelho nas ruínas. Confira a recompensa de São Mihai.",
+      "phase": "both",
+      "requires": ["vale-09-09a"],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-09b-check",
+          "title": "A recompensa de Forge It Anew apareceu no inventário.",
+          "deadline": "vale-09-09b",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-10",
+      "chapter": "09",
+      "title": "Abra a caixa dourada",
+      "place": "Tantari Woods",
+      "quest": "09.10 · Volte para casa · Xanthe's Recruiters: Come Home",
+      "instruction": "Fale com a guarda e examine a caixa dourada. Salve antes de escolher o conteúdo.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-10-check",
+          "title": "A Corte registrou Come Home.",
+          "deadline": "vale-09-10",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-11",
+      "chapter": "09",
+      "title": "Solte o prisioneiro da árvore",
+      "place": "Tantari Woods",
+      "quest": "09.11 · Sede insaciável · Xanthe's Blood Guards: Unquenchable Thirst",
+      "instruction": "Verifique o prisioneiro preso à árvore antes de sair do acampamento.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-11-check",
+          "title": "O prisioneiro está livre.",
+          "deadline": "vale-09-11",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-12",
+      "chapter": "09",
+      "title": "Vasculhe o acampamento",
+      "place": "Tantari Woods",
+      "quest": "09.12 · Ensinar pela dor · Xanthe's Blood Guards: Teach with Pain",
+      "instruction": "Conclua o acampamento e recolha o saque.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-12-check",
+          "title": "A Corte registrou Teach with Pain.",
+          "deadline": "vale-09-12",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-13",
+      "chapter": "09",
+      "title": "Abra o baú das ruínas",
+      "place": "Tantari Woods",
+      "quest": "09.13 · Adaga ensanguentada · Xanthe's Excavations: Bloodied Dagger",
+      "instruction": "Após o chefe das ruínas, use Foco à esquerda e pegue o item ritual. Interaja com o corpo diante do baú para obter as botas lendárias. Confira Ancient Footwear no baú.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-13-check",
+          "title": "As botas antigas estão no inventário.",
+          "deadline": "vale-09-13",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-14",
+      "chapter": "09",
+      "title": "Procure a escolta móvel",
+      "place": "Tantari Woods",
+      "quest": "09.14 · A escolhida · Xanthe's Transports: Chosen One",
+      "instruction": "Procure o transporte móvel ao longo da estrada.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-14-check",
+          "title": "A Corte registrou Chosen One.",
+          "deadline": "vale-09-14",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-15",
+      "chapter": "09",
+      "title": "Localize a patrulha na estrada",
+      "place": "Tantari Woods",
+      "quest": "09.15 · Bela donzela · Xanthe's Transports: Fair Maiden",
+      "instruction": "Percorra a estrada marcada e confira os prisioneiros.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-15-check",
+          "title": "A Corte registrou Fair Maiden.",
+          "deadline": "vale-09-15",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-16",
+      "chapter": "09",
+      "title": "Confira a carga do último transporte",
+      "place": "Tantari Woods",
+      "quest": "09.16 · Dois cães · Xanthe's Transports: When Two Dogs...",
+      "instruction": "Verifique a carga da patrulha e o nível de ira. Confira Ancient Hero’s Vambraces.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": true,
+      "tasks": [
+        {
+          "id": "vale-09-16-check",
+          "title": "A Corte registrou When Two Dogs e você verificou a ira de Xanthe.",
+          "deadline": "vale-09-16",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-09-17",
+      "chapter": "09",
+      "title": "Entre na mansão de Howling Keep",
+      "place": "Tantari Woods",
+      "quest": "09.17 · O ciclo do amor · The Cycle of Love",
+      "instruction": "Com a ira de Xanthe no máximo, salve e acompanhe o objetivo até a mansão de Howling Keep. Procure The Relic of St. Dasius nos cômodos da mansão antes de sair.",
+      "phase": "unknown",
+      "requires": [],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-09-17-alert",
+          "title": "Último confronto regional",
+          "detail": "Confira as tarefas da Corte e as compras antes de entrar.",
+          "deadline": "vale-09-17",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-09-17-check",
+          "title": "Você concluiu o confronto de Xanthe e conferiu a relíquia.",
+          "deadline": "vale-09-17",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-10-01",
+      "chapter": "10",
+      "title": "Compareça à negociação",
+      "place": "Rockfalls",
+      "quest": "10.01 · Um pacto com o diabo · A Deal with the Devil",
+      "instruction": "Após os três confrontos e infâmia máxima, confira a mensagem do dia seguinte. Salve antes de confirmar a negociação em Shrike’s Crag. Priorize o final pelo acordo. Mantenha um save de mundo aberto. Reserve três dias para a conclusão.",
+      "phase": "both",
+      "requires": ["vale-04-14", "vale-07-14b", "vale-09-17"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-10-01-alert",
+          "title": "Save de mundo aberto",
+          "detail": "Conclua os pedidos restantes e mantenha um save separado antes de confirmar a partida.",
+          "deadline": "vale-10-01",
+          "timing": "alert"
+        },
+        {
+          "id": "vale-10-01-check",
+          "title": "O diário liberou o sinal noturno.",
+          "deadline": "vale-10-01",
+          "timing": "check"
+        }
+      ]
+    },
+    {
+      "id": "vale-10-02",
+      "chapter": "10",
+      "title": "Acenda o sinal à noite",
+      "place": "Rockfalls",
+      "quest": "10.02 · Sinal noturno · A Deal with the Devil",
+      "instruction": "Suba à torre à noite e use o braseiro. Para o acordo, peça a volta da família, diga que a oferta parece razoável e confirme que aceita. Evite as opções com espada. Retorne à entrada, consulte o diário e siga a indicação do esconderijo. Mantenha o save de mundo aberto.",
+      "phase": "night",
+      "requires": ["vale-10-01"],
+      "optional": false,
+      "tasks": [
+        {
+          "id": "vale-10-02-check",
+          "title": "A campanha chegou aos créditos.",
+          "deadline": "vale-10-02",
+          "timing": "check"
+        }
+      ]
+    }
+  ]
+}
