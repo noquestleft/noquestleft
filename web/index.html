@@ -9,7 +9,7 @@
     />
     <title>No Quest Left</title>
     <link rel="icon" href="logo.svg" />
-    <link rel="stylesheet" href="style.css?v=atlas2" />
+    <link rel="stylesheet" href="style.css?v=secret1" />
   </head>
   <body>
     <header>
@@ -58,7 +58,27 @@
           <p id="quest"></p>
           <div id="navigator">
             <select id="targets"></select>
+            <div id="modes" hidden>
+              <button id="eastereggMode"></button><button id="clueMode"></button
+              ><button id="mysteryMode"></button>
+            </div>
             <select id="layer" hidden></select>
+            <section id="mysteryBox" hidden>
+              <select id="mysterySelect"></select>
+              <b id="scene"></b>
+              <details id="prep">
+                <summary id="tipTitle"></summary>
+                <p id="tips"></p>
+              </details>
+              <p id="secretDetail"></p>
+              <span id="secretNoPin"></span>
+              <details id="solution">
+                <summary id="solutionTitle"></summary>
+                <p id="solutionText"></p>
+              </details>
+              <button id="mNext"></button><button id="mUndo"></button
+              ><button id="alt"></button>
+            </section>
             <div class="viewport">
               <button id="expand">⛶</button>
               <canvas id="chart" tabindex="0" role="img"></canvas>
@@ -127,8 +147,8 @@
         ><a href="https://x.com/NoQuestLeft">X</a>
       </aside>
     </main>
-    <script src="core.js?v=atlas2"></script>
-    <script src="navigation.js?v=atlas2"></script>
-    <script src="app.js?v=atlas2"></script>
+    <script src="core.js?v=secret1"></script>
+    <script src="navigation.js?v=secret1"></script>
+    <script src="app.js?v=secret1"></script>
   </body>
 </html>

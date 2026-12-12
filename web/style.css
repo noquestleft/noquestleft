@@ -555,3 +555,62 @@ aside a {
 #navigator:not(.expanded) #sourceMap {
   display: inline-block;
 }
+#modes {
+  display: flex;
+  gap: 5px;
+  margin: 8px 0;
+}
+#modes button {
+  flex: 1;
+  background: #112528;
+  color: #c3e4dd;
+  border-radius: 9px;
+  padding: 4px 2px;
+  font-size: 13px;
+}
+#modes [aria-pressed="true"] {
+  background: #a2f0cc;
+  color: #112528;
+}
+#modes #clueMode[aria-pressed="true"] {
+  background: #ffcf78;
+}
+#modes #mysteryMode[aria-pressed="true"],
+#mNext {
+  background: #d8b4fe;
+  color: #241934;
+}
+#mysteryBox {
+  padding: 12px;
+  background: #231d30;
+  border: 1px solid #695380;
+  border-radius: 12px;
+  margin: 8px 0;
+}
+#mysterySelect {
+  width: 100%;
+  font-size: 15px;
+}
+#mysteryBox b,
+#mysteryBox summary {
+  color: #e5c7ff;
+  display: block;
+  margin: 10px 0;
+}
+#mysteryBox summary {
+  display: list-item;
+  cursor: pointer;
+}
+#mysteryBox p,
+#secretNoPin {
+  font-size: 14px;
+  margin: 8px 0;
+  color: #eee7f6;
+}
+#mNext {
+  border-radius: 9px;
+}
+#secretNoPin {
+  display: block;
+  color: #ffd58b;
+}

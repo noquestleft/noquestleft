@@ -9,3 +9,4 @@
 - Added Portuguese text guides for GTA VI and The Blood of Dawnwalker with chapter reviews, prerequisite checks, edition-specific saves and separate progress exports.
 - Added interactive campaign charts, pending destinations and optional device-only tile packs.
 - Added optional hosted tiles, category icons, touch controls, visit tracking, campaign stops and map expansion.
+- Split Leonida discoveries into standalone Easter eggs, related clues and six chapter-aware mystery walkthroughs. Saved visits and step completion stay independent.

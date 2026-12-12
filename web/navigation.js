@@ -32,6 +32,145 @@ function navigation(game, key, redraw) {
     lookup = new Map(),
     groups = new Map(),
     shrine;
+  let routeId,
+    waypoint,
+    lastTarget,
+    checkedStory = [];
+  const guided = () => el("layer").value === "mystery";
+  const mark = (r, i) => "mystery/" + r.id + "/" + i;
+  function progress(r) {
+    const gap = r.steps.findIndex((_, i) => !visited.has(mark(r, i)));
+    return gap < 0 ? r.steps.length : gap;
+  }
+  function focusClue() {
+    if (!waypoint) return;
+    center = world(waypoint.slice(3));
+    scale = 0.85;
+    el("coordinates").textContent =
+      t.reference + " · " + waypoint.slice(3, 5).join(", ");
+    canvas.setAttribute("aria-label", el("scene").textContent);
+    refresh();
+  }
+  function selectMode(value) {
+    selected = [];
+    hit = [];
+    lastTarget = null;
+    el("layer").value = value;
+    loadLayer();
+    if (!guided()) {
+      locate(0);
+      el("homePin").textContent = t.homePin;
+    }
+    if (value === "easteregg" || value === "clue") fit();
+  }
+  function secrets() {
+    if (dw || !data) return;
+    const active = guided();
+    el("modes").hidden = false;
+    el("mysteryBox").hidden = !active;
+    el("targets").hidden = active;
+    el("coordinates").hidden = active && !waypoint;
+    el("stops").hidden = active;
+    for (const k of ["easteregg", "clue", "mystery"]) {
+      const b = el(k + "Mode");
+      b.textContent = t[k + "Tab"];
+      b.setAttribute("aria-pressed", String(el("layer").value === k));
+      b.onclick = () => selectMode(el("layer").value === k ? "near" : k);
+    }
+    el("homePin").disabled = active && !waypoint;
+    if (!active) {
+      waypoint = null;
+      lastTarget = null;
+      el("mapHint").textContent = t.onlineHint;
+      return;
+    }
+    const routes = game.mysteries.filter(
+      (r) => r.chapter <= Number(current.chapter),
+    );
+    const available = (r) =>
+      !r.requires ||
+      checkedStory.includes(r.requires) ||
+      routes.some(
+        (a) => a.side === r.requires && progress(a) === a.steps.length,
+      );
+    const route =
+      routes.find((r) => r.id === routeId && available(r)) ||
+      routes.find((r) => available(r) && progress(r) < r.steps.length) ||
+      routes[0];
+    routeId = route.id;
+    const n = progress(route),
+      step = route.steps[n];
+    const box = el("mysterySelect");
+    box.setAttribute("aria-label", t.mysteryTab);
+    box.replaceChildren(
+      ...routes.map((r) => {
+        const item = new Option(
+          r.title + " · " + progress(r) + "/" + r.steps.length,
+          r.id,
+        );
+        item.disabled = !available(r);
+        return item;
+      }),
+    );
+    box.value = route.id;
+    box.onchange = () => {
+      routeId = box.value;
+      lastTarget = null;
+      loadLayer();
+    };
+    el("layerCount").textContent =
+      t.mysteryTab +
+      " · " +
+      routes.filter((r) => progress(r) === r.steps.length).length +
+      " / " +
+      routes.length +
+      " · " +
+      t.suggestedChapter +
+      " " +
+      current.chapter;
+    el("scene").textContent = step
+      ? t.step + " " + (n + 1) + " · " + step[1]
+      : t.completeGuide;
+    el("secretDetail").textContent = step
+      ? step[2]
+      : route.side
+        ? t.checkStory
+        : t.completeText;
+    el("tips").textContent = route.note;
+    el("tipTitle").textContent = t.prep;
+    el("solution").hidden = !step?.[4];
+    el("solutionTitle").textContent = t.solution;
+    el("solutionText").textContent = step?.[4] || "";
+    el("mNext").hidden = !step;
+    el("mNext").textContent = t.completeStep;
+    el("mUndo").disabled = !n;
+    el("mUndo").textContent = t.undo;
+    el("mNext").onclick = () => {
+      if (step) toggle(mark(route, n));
+    };
+    el("mUndo").onclick = () => {
+      if (n) toggle(mark(route, n - 1));
+    };
+    const token = mark(route, n);
+    if (token !== lastTarget) {
+      el("solution").open = false;
+      el("prep").open = false;
+      waypoint = step && lookup.get(step[0]);
+      lastTarget = token;
+      if (waypoint) focusClue();
+    }
+    el("alt").hidden = !step?.[3];
+    el("alt").textContent = t.alt;
+    el("alt").onclick = () => {
+      waypoint = lookup.get(waypoint?.[0] === step[0] ? step[3] : step[0]);
+      focusClue();
+    };
+    el("coordinates").hidden = !waypoint;
+    el("secretNoPin").hidden = !!waypoint || !step;
+    el("secretNoPin").textContent = t.noPin;
+    el("homePin").disabled = !waypoint;
+    el("mapHint").textContent = t.separate;
+  }
   function toggle(id) {
     const next = new Set(visited);
     if (!next.delete(id)) next.add(id);
@@ -48,6 +187,26 @@ function navigation(game, key, redraw) {
       box.onchange = () => toggle(r[0]);
       label.append(box, t.kinds[r[1]] + " · " + r[2]);
       out.append(label);
+      if (r[1] === "clue") {
+        const route = game.mysteries.find(
+          (a) =>
+            a.steps.some(([id, , , alt]) => id === r[0] || alt === r[0]) ||
+            a.related?.includes(r[0]),
+        );
+        if (route) {
+          const button = document.createElement("button");
+          button.disabled = route.chapter > Number(current.chapter);
+          button.textContent = button.disabled
+            ? t.suggestedFrom + " " + route.chapter
+            : t.openMystery + " · " + route.title;
+          button.onclick = () => {
+            routeId = route.id;
+            selectMode("mystery");
+            el("mysteryBox").scrollIntoView({ block: "center" });
+          };
+          out.append(button);
+        }
+      }
     }
     out.hidden = !rows.length;
   }
@@ -59,12 +218,10 @@ function navigation(game, key, redraw) {
       ? count + " / " + rows.length + " · " + t.collected
       : "";
     listRows(selected);
+    secrets();
     refresh();
   }
-  el("layer").onchange = () => {
-    selected = [];
-    loadLayer();
-  };
+  el("layer").onchange = () => selectMode(el("layer").value);
   el("expand").onclick = () => {
     const full = el("navigator").classList.toggle("expanded");
     el("expand").textContent = full ? "×" : "⛶";
@@ -83,6 +240,10 @@ function navigation(game, key, redraw) {
     el("layer").lang = document.documentElement.lang;
     const type = el("layer").value || "near";
     const items = [new Option(t.near, "near"), new Option(t.only, "none")];
+    if (!dw)
+      items.push(
+        new Option(t.mysteryTab + " · " + game.mysteries.length, "mystery"),
+      );
     if (dw) items.push(new Option(t.boundaries, "regions"));
     for (const [k, rows] of [...groups].sort(([a], [b]) =>
       t.kinds[a].localeCompare(t.kinds[b]),
@@ -150,6 +311,12 @@ function navigation(game, key, redraw) {
   }
   function glyph(kind, x, y, r) {
     if (dw) return;
+    if (kind === "clue") {
+      ctx.fillStyle = "#ffd278";
+      ctx.font = "bold 17px system-ui";
+      ctx.fillText("?", x, y + 6);
+      return;
+    }
     if (!icons[kind]) {
       const img = new Image();
       img.onload = refresh;
@@ -316,7 +483,9 @@ function navigation(game, key, redraw) {
     .then(([index, pack]) => {
       if (tiles || !index || !Array.isArray(pack.rows)) return;
       data = pack;
+      const clues = new Set(game.clues);
       for (const r of data.rows) {
+        if (r[1] === "easteregg" && clues.has(r[0])) r[1] = "clue";
         lookup.set(r[0], r);
         if (!groups.has(r[1])) groups.set(r[1], []);
         groups.get(r[1]).push(r);
@@ -418,7 +587,7 @@ function navigation(game, key, redraw) {
   }
   el("plus").onclick = () => zoom(2);
   el("minus").onclick = () => zoom(0.5);
-  el("homePin").onclick = () => locate(0);
+  el("homePin").onclick = () => (guided() ? focusClue() : locate(0));
   el("wide").onclick = fit;
   el("targets").onchange = (e) => locate(Number(e.target.value));
   canvas.onwheel = (e) => {
@@ -463,6 +632,7 @@ function navigation(game, key, redraw) {
       (e) => fingers.delete(e.pointerId);
   canvas.onclick = (e) => {
     if (!tap || Math.hypot(e.offsetX - tap[0], e.offsetY - tap[1]) > 6) return;
+    if (guided()) return;
     for (const pin of hit.slice().reverse()) {
       if (Math.hypot(pin.x - e.offsetX, pin.y - e.offsetY) > 19) continue;
       if (pin.i != null) locate(pin.i);
@@ -470,6 +640,11 @@ function navigation(game, key, redraw) {
         selected = pin.rows;
         listRows(selected);
       }
+      return;
+    }
+    if (["easteregg", "clue"].includes(el("layer").value)) {
+      selected = [];
+      listRows([]);
       return;
     }
     const distances = points.map((p) => {
@@ -670,7 +845,10 @@ function navigation(game, key, redraw) {
           : prev && !dw
             ? [prev, current]
             : [];
-    if (path.length) {
+    const secretLayer = ["mystery", "easteregg", "clue"].includes(
+      el("layer").value,
+    );
+    if (!secretLayer && path.length) {
       ctx.beginPath();
       for (const p of path) ctx.lineTo(...screen(world(p.point)));
       ctx.setLineDash([7, 6]);
@@ -685,7 +863,15 @@ function navigation(game, key, redraw) {
       }
     }
     overlays(screen, dot, label);
-    routePins(screen, dot, label);
+    if (!secretLayer) routePins(screen, dot, label);
+    if (guided() && waypoint) {
+      const [x, y] = screen(world(waypoint.slice(3)));
+      dot(x, y, 22, "#20153588");
+      dot(x, y, 17, "#d8b4fe");
+      dot(x, y, 14, "#30184f");
+      ctx.font = "bold 21px system-ui";
+      label("?", x, y + 8, "#eddaff");
+    }
     label("N ↑", 25, 24);
     label(t.units + " · " + Math.round(65 / scale), width / 2, height - 13);
     ctx.fillStyle = "#d8e7e6";
@@ -743,6 +929,7 @@ function navigation(game, key, redraw) {
   new ResizeObserver(refresh).observe(canvas);
   let ready = false;
   return (index, active, checked, copy, visits, visit) => {
+    checkedStory = checked;
     visited = new Set(visits);
     onVisit = visit;
     el("expand").setAttribute("aria-label", copy.expandMap);
@@ -760,6 +947,10 @@ function navigation(game, key, redraw) {
     const last = points[chosen]?.id;
     current = step;
     if (reset) {
+      if (ready && el("layer").value === "mystery") {
+        el("layer").value = "near";
+        lastTarget = null;
+      }
       selected = [];
       hit = [];
     }
@@ -803,6 +994,15 @@ function navigation(game, key, redraw) {
       : hosted
         ? t.onlineHint
         : t.mapHint;
+    if (guided()) {
+      el("homePin").disabled = !waypoint;
+      el("mapHint").textContent = t.separate;
+      if (waypoint)
+        el("coordinates").textContent =
+          t.reference + " · " + waypoint.slice(3, 5).join(", ");
+      return;
+    }
+    el("homePin").disabled = false;
     const next = reset
       ? 0
       : Math.max(

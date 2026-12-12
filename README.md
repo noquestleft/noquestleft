@@ -56,3 +56,7 @@ The live site loads map imagery and category icons separately from the engine. C
 A host can supply its own authorized layers under `/cartography/v1/{leonida,vale}/`. The tile index in `index.json` maps zoom/column strings to row numbers. Images use zoom/column/row.jpg for Leonida and .webp for Vale. Define `layers.json` with rows of [id, category, display name, x, y], a colors dictionary, and category lists named near (Leonida) or places (Vale). Optional regions are arrays of polygons with rings in atlas coordinates. Render trusted category icons from icons/category.svg. Keep private saves and source directories outside the web root.
 
 On the live site choose a layer and tap a marker to review nearby entries. Marking a visit does not complete a quest. Visit IDs travel with the campaign export. Switching editions keeps progress separate.
+
+### Leonida discoveries
+
+Use **Easter eggs** for isolated sightings, **Clues** for references tied to other activities, and **Mysteries** for a guided sequence. This is an editorial classification of the current atlas. Some clues have no complete guide. Routes appear at their suggested chapter and show one step at a time. The active purple marker follows that step when a reference exists. Expand the preparation section before starting. Completing a mystery does not check off a side quest or a map visit. Export the campaign to carry all three records to another device.

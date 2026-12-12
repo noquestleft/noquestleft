@@ -245,3 +245,31 @@ test("Only current and eligible task locations are charted", async () => {
     }
   }
 });
+
+test("Leonida keeps clues distinct from route completion and gates related mysteries", async () => {
+  const { mysteries, clues, steps } = JSON.parse(
+    (await get("/leonida.json")).body,
+  );
+  const linked = new Set(clues);
+  assert.equal(linked.size, 41);
+  assert.equal(mysteries.length, 6);
+  assert.equal(mysteries.flatMap((r) => r.steps).length, 34);
+  const completed = new Set(),
+    keys = new Set();
+  for (const r of mysteries) {
+    if (r.requires) assert.ok(completed.has(r.requires));
+    if (r.side) {
+      assert.ok(steps.some((s) => s.tasks.some((t) => t.id === r.side)));
+      completed.add(r.side);
+    }
+    for (const id of r.related || []) assert.ok(linked.has(id));
+    for (const [i, [id, place, text]] of r.steps.entries()) {
+      if (id?.startsWith("easter-egg-")) assert.ok(linked.has(id));
+      assert.ok(text && place);
+      const key = "mystery/" + r.id + "/" + i;
+      assert.ok(!keys.has(key) && !linked.has(key));
+      keys.add(key);
+    }
+  }
+  assert.equal(completed.size, 3);
+});

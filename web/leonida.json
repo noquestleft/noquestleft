@@ -2178,5 +2178,292 @@
     ["Xero Gas Station", -6540, -186],
     ["Xero Gas Station", -6378, -6400],
     ["Xero Gas Station", -3634, 746]
+  ],
+  "mysteries": [
+    {
+      "id": "signal",
+      "title": "O sinal da torre",
+      "chapter": 1,
+      "source": "https://www.guiasgta6.com/en/easter-eggs/gta-6-vice-city-portal-tommy-vercetti/",
+      "note": "Rota longa · reserve um save antes de começar. Use Jason. Evite viagem rápida, troca de personagem, prisão ou morte durante a sequência. Se perder o progresso no jogo, reinicie a lista. O capítulo é uma sugestão, sem desbloqueio confirmado.",
+      "steps": [
+        [
+          "vice-city-portal-001",
+          "Key Lento · torre Badger R&D",
+          "Suba até a sala dos cartazes LPL e JoySystem. Ligue a caixa atrás da porta e aperte o botão junto à televisão. Só saia quando a TV mostrar o letreiro Malibu."
+        ],
+        [
+          "vice-city-portal-002",
+          "LPL 1/12 · L",
+          "Centro de Vice City, embaixo do entroncamento elevado. Confira a inscrição azul “L”. Acione apenas o comando D, uma única vez."
+        ],
+        [
+          "vice-city-portal-003",
+          "LPL 2/12 · iF",
+          "Balsero, junto ao posto Ron na divisa de South Kelly. Confira a inscrição azul “iF”. Acione apenas o comando D, uma única vez."
+        ],
+        [
+          "vice-city-portal-004",
+          "LPL 3/12 · Ei",
+          "Key Lento, ao norte da loja de mergulho. Entre no prédio. Pode disparar um alarme. Confira a inscrição azul “Ei”. Acione apenas o comando com um ponto, uma única vez."
+        ],
+        [
+          "vice-city-portal-005",
+          "LPL 4/12 · S",
+          "Penmarch Isle, prédio pequeno no lado norte. Confira a inscrição azul “S”. Acione apenas o comando A, uma única vez."
+        ],
+        [
+          "vice-city-portal-006",
+          "LPL 5/12 · P",
+          "Crosstown, a nordeste de Tyrone. Use a parede externa, não o painel de dentro. Confira a inscrição azul “P”. Acione apenas o comando com um ponto, uma única vez."
+        ],
+        [
+          "vice-city-portal-007",
+          "LPL 6/12 · A",
+          "Port Gellhorn, dois quarteirões ao norte da oficina de Moses. Use a alavanca externa. Confira a inscrição azul “A”. Acione apenas o comando A, uma única vez."
+        ],
+        [
+          "vice-city-portal-008",
+          "LPL 7/12 · Ss",
+          "Leste de Hamlet, atrás da Big Shots. Entre na pequena construção a leste da subestação. Confira a inscrição azul “Ss”. Acione apenas o comando A, uma única vez."
+        ],
+        [
+          "vice-city-portal-009",
+          "LPL 8/12 · iN",
+          "Estação de tratamento de Gloriana Key, prédio elétrico a sudeste. Confira a inscrição azul “iN”. Acione apenas o comando A, uma única vez."
+        ],
+        [
+          "vice-city-portal-010",
+          "LPL 9/12 · G",
+          "Oeste de Hamlet, ao norte de Boone Speedway. Procure nos fundos. Confira a inscrição azul “G”. Acione apenas o comando com um ponto, uma única vez."
+        ],
+        [
+          "vice-city-portal-011",
+          "LPL 10/12 · Me",
+          "Arredores de Gellhorn Raceway, a noroeste de Whisler Motorsport. Confira a inscrição azul “Me”. Acione apenas o comando W, uma única vez."
+        ],
+        [
+          "vice-city-portal-012",
+          "LPL 11/12 · B",
+          "Sul de Hamlet, a oeste do brechó e da loja de penhores. Painel externo. Confira a inscrição azul “B”. Acione apenas o comando D, uma única vez."
+        ],
+        [
+          "vice-city-portal-013",
+          "LPL 12/12 · Y",
+          "Norte de Mariana County, ao sul de Breakwater Quarry. Confira a inscrição azul “Y”. Acione apenas o comando W, uma única vez. Aguarde a mensagem U-235. Se ela não chegar, revise a sequência antes de continuar."
+        ],
+        [
+          "vice-city-portal-014",
+          "Hamlet · Reator 2",
+          "Depois da mensagem, vá à usina a leste de Hamlet entre 19h e 6h. Localize as faíscas e puxe a alavanca à esquerda do portão do Reator 2. Confira a passagem antes de sair."
+        ]
+      ],
+      "related": [
+        "easter-egg-054",
+        "easter-egg-081",
+        "easter-egg-082",
+        "easter-egg-083",
+        "easter-egg-085"
+      ]
+    },
+    {
+      "id": "lights",
+      "chapter": 2,
+      "title": "Luzes na estrada",
+      "side": "side-ufo-abduction",
+      "source": "https://gtavicecityhub.com/missions/ufo-abduction",
+      "note": "Capítulo 2 em diante · depois das 22h. Procure de carro em Kelly County. Se não ativar, tente a outra referência em uma noite diferente.",
+      "steps": [
+        [
+          "random-event-815",
+          "Arredores de Port Gellhorn",
+          "Procure um carro ligado, com portas abertas e faróis piscando. Desça quando ouvir o ruído. Use a lanterna e o foco para seguir as roupas pelo chão.",
+          "random-event-819"
+        ],
+        [
+          null,
+          "Fim da trilha",
+          "Ajude a pessoa quando puder interagir. Tente entrar novamente no carro. Guarde o nome do personagem que iniciou o encontro."
+        ],
+        [
+          null,
+          "Próximo descanso",
+          "Durma com o mesmo personagem. Quando o cenário mudar, atravesse a sala agachado, sem correr. Leia o globo para abrir a porta e resolva o painel de luzes. Marque ao voltar ao jogo livre."
+        ]
+      ]
+    },
+    {
+      "id": "beacon",
+      "chapter": 2,
+      "title": "O diário do farol",
+      "source": "https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/",
+      "note": "Sugestão de visita · tenha barco com equipamento de mergulho e binóculos. Tente sozinho. Salve antes da última observação, que pode ser única.",
+      "steps": [
+        [
+          "easter-egg-073",
+          "Little Hardin Island · nordeste de Leonard County",
+          "Depois das 22h, aproxime-se do farol. Ao ouvir vozes, olhe para o alto e acompanhe a cena até terminar."
+        ],
+        [
+          "easter-egg-074",
+          "Ilhota a noroeste do farol",
+          "Vá até a casa em ruínas, de preferência entre 22h e 4h. Procure o diário perto da lareira antiga e leia até o fim."
+        ],
+        [
+          "easter-egg-075",
+          "Mar aberto · a leste do farol",
+          "Siga de barco para leste. Quando a neblina chegar e o motor parar, mergulhe. Procure o objeto no pequeno naufrágio do fundo. O detector ajuda no escuro."
+        ],
+        [
+          "easter-egg-073",
+          "Volta ao farol",
+          "Salve antes de subir. Depois da 1h, observe o mar a nordeste com os binóculos. Marque só depois de presenciar o evento."
+        ]
+      ]
+    },
+    {
+      "id": "estate",
+      "chapter": 3,
+      "title": "Quatro bilhetes",
+      "source": "https://gtadojo.com/guides/how-to-find-killer-karen",
+      "note": "Lake Bonner, perto de Waning Sands · após meia-noite. Leve a ferramenta de corte (Cut-Off Tool) do capítulo 3. Em cada ponto examine a cena e leia o bilhete. Se amanhecer, volte na noite seguinte.",
+      "steps": [
+        [
+          "easter-egg-123",
+          "Extremo sul do condomínio",
+          "Procure a pista sobre a cor das paredes. Examine o bilhete antes de sair."
+        ],
+        [
+          "easter-egg-124",
+          "Garagem ao norte",
+          "Siga as marcas até o interior da garagem e leia a anotação sobre o jardim."
+        ],
+        [
+          "easter-egg-125",
+          "Piscina a sudoeste",
+          "Contorne a casa pelos fundos. Examine o bilhete junto à piscina para liberar a pista seguinte."
+        ],
+        [
+          "easter-egg-126",
+          "Canteiro de obras",
+          "Ache o contêiner amarelo junto às máquinas. Use a ferramenta de corte no cadeado e leia a quarta anotação."
+        ],
+        [
+          "easter-egg-127",
+          "Casa a noroeste",
+          "Salve em outro espaço. Entre pela porta lateral da garagem e examine o caderno na bancada. Se estiver fechada, confira os quatro bilhetes. Conclua o encontro antes de marcar."
+        ]
+      ]
+    },
+    {
+      "id": "memorial",
+      "chapter": 3,
+      "title": "As pistas de Jose",
+      "side": "side-president-russos-bunkers",
+      "source": "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-gta-6-presidential-bunker-and-brainwashing-secret-mission-to-get-a-permanent-max-focus-boost",
+      "note": "Capítulo 3 · leve uma lanterna. O último pino é uma referência do complexo, não a entrada exata.",
+      "steps": [
+        [
+          "strangers-012",
+          "Downtown · Friends of Freedom",
+          "Procure Jose Bermudez sentado diante do memorial. Ouça a conversa toda até receber um endereço em Little Cuba."
+        ],
+        [
+          "easter-egg-149",
+          "Little Cuba · apartamento com bandeira cubana",
+          "Suba pela escada à direita. Confira o rádio, o quadro acima dele, a planta projetada, as duas fotos e o telefone da cozinha. Ouça a gravação e identifique a ilha na foto."
+        ],
+        [
+          "easter-egg-151",
+          "Sharktooth Island · encosta norte",
+          "Passe a elevação e procure a entrada a norte. Ligue a energia à direita. Examine a gaveta da mesa, atenda o telefone e siga o som até o rádio. Ouça as gravações, consulte o protocolo 2 e vire a foto do cofre.",
+          null,
+          "Entrada 010317 · cofre 2975."
+        ],
+        [
+          "hidden-package-112",
+          "Big Pine · referência do complexo",
+          "Procure uma escotilha entre as árvores à direita da entrada principal. Use o teclado na árvore. Desça, ligue a energia no extremo esquerdo e siga os bipes até as gravações. Volte, siga reto, vire à direita e passe agachado para a sala de controle. Aperte o primeiro botão e confira a sala aberta.",
+          null,
+          "Teclado da árvore · 085355."
+        ]
+      ]
+    },
+    {
+      "id": "rumba",
+      "chapter": 3,
+      "title": "Project Rumba",
+      "side": "side-project-rumba",
+      "requires": "side-president-russos-bunkers",
+      "source": "https://www.gtafinder.com/gta-6/guides/presidential-bunker",
+      "note": "Depois de As pistas de Jose · escolha antes o personagem que deve receber o bônus de foco. Salve antes de sentar. As etapas internas não têm pinos separados.",
+      "steps": [
+        [
+          "hidden-package-112",
+          "Big Pine · sala de controle",
+          "Volte ao painel dentro do complexo. Aperte o segundo botão iluminado e siga pela esquerda até a sala com TV. Sente-se para começar."
+        ],
+        [
+          null,
+          "Primeiro circuito",
+          "Siga as placas de saída até retornar ao início. Atenda o telefone vermelho, passe por cima do balcão e interaja com o relógio. Siga até o escritório, entre pela janela, atenda e volte ao relógio."
+        ],
+        [
+          null,
+          "Recepção · porta à direita",
+          "Abra a porta com teclado e escolha Find the Source no computador. Siga para o laboratório, atenda o telefone e retorne ao relógio.",
+          null,
+          "Porta 090607 · senha do jogo President Russo 0612."
+        ],
+        [
+          null,
+          "Último circuito",
+          "No laboratório, amplie a foto até a tela mudar de cor e recolha o item. Use o relógio mais uma vez. No computador, escolha Break the Cycle. Passe pelas portas vermelhas e complete o objetivo até o fim do corredor."
+        ]
+      ]
+    }
+  ],
+  "clues": [
+    "easter-egg-073",
+    "easter-egg-074",
+    "easter-egg-075",
+    "easter-egg-123",
+    "easter-egg-124",
+    "easter-egg-125",
+    "easter-egg-126",
+    "easter-egg-127",
+    "easter-egg-149",
+    "easter-egg-151",
+    "easter-egg-027",
+    "easter-egg-028",
+    "easter-egg-037",
+    "easter-egg-043",
+    "easter-egg-047",
+    "easter-egg-048",
+    "easter-egg-054",
+    "easter-egg-059",
+    "easter-egg-077",
+    "easter-egg-081",
+    "easter-egg-082",
+    "easter-egg-083",
+    "easter-egg-085",
+    "easter-egg-089",
+    "easter-egg-090",
+    "easter-egg-097",
+    "easter-egg-107",
+    "easter-egg-120",
+    "easter-egg-140",
+    "easter-egg-146",
+    "easter-egg-162",
+    "easter-egg-169",
+    "easter-egg-171",
+    "easter-egg-192",
+    "easter-egg-196",
+    "easter-egg-210",
+    "easter-egg-217",
+    "easter-egg-220",
+    "easter-egg-223",
+    "easter-egg-227",
+    "hidden-package-022"
   ]
 }

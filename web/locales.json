@@ -124,7 +124,7 @@
       "vehicle": "Vehicle",
       "weapon": "Weapon",
       "stunt": "Stunt",
-      "easteregg": "Easter eggs",
+      "easteregg": "Standalone Easter eggs",
       "bottle": "Bottle",
       "safe": "Safe",
       "meteorite": "Meteorite",
@@ -181,8 +181,24 @@
       "towers": "Towers",
       "wisps": "Wisps",
       "witchcraft-vendors": "Witchcraft Vendors",
-      "quests": "Quests"
-    }
+      "quests": "Quests",
+      "clue": "Mission and mystery clues"
+    },
+    "eastereggTab": "Easter eggs",
+    "clueTab": "Clues",
+    "mysteryTab": "Mysteries",
+    "standalone": "Standalone Easter eggs",
+    "linked": "Mission and mystery clues",
+    "suggestedChapter": "Through chapter",
+    "checkStory": "Confirm the side quest separately on your campaign checklist.",
+    "prep": "Preparation and timing",
+    "solution": "Show solution",
+    "completeStep": "Finish step",
+    "alt": "Other location",
+    "noPin": "No separate pin. Follow the in-game instructions.",
+    "separate": "Mystery progress is separate from visits and campaign progress.",
+    "openMystery": "Open mystery",
+    "suggestedFrom": "Suggested from chapter"
   },
   "pt-BR": {
     "headline": "Cada missão. Nada perdido.",
@@ -309,7 +325,7 @@
       "vehicle": "Veículos",
       "weapon": "Armas",
       "stunt": "Saltos",
-      "easteregg": "Easter eggs",
+      "easteregg": "Easter eggs avulsos",
       "bottle": "Garrafas",
       "safe": "Cofres",
       "meteorite": "Meteoritos",
@@ -366,8 +382,24 @@
       "towers": "Torres",
       "wisps": "Fogos-fátuos",
       "witchcraft-vendors": "Mercadores de magia",
-      "quests": "Missões"
-    }
+      "quests": "Missões",
+      "clue": "Pistas ligadas a missões e mistérios"
+    },
+    "eastereggTab": "Easter eggs",
+    "clueTab": "Pistas",
+    "mysteryTab": "Mistérios",
+    "standalone": "Easter eggs avulsos",
+    "linked": "Pistas ligadas a missões e mistérios",
+    "suggestedChapter": "Até o capítulo",
+    "checkStory": "Confira a secundária no roteiro e marque a conclusão no jogo separadamente.",
+    "prep": "Preparação e horário",
+    "solution": "Mostrar solução",
+    "completeStep": "Concluir etapa",
+    "alt": "Outro local",
+    "noPin": "Etapa sem pino próprio. Siga as instruções no jogo.",
+    "separate": "O progresso do mistério é independente das visitas e da campanha.",
+    "openMystery": "Abrir mistério",
+    "suggestedFrom": "Sugerido a partir do capítulo"
   },
   "es": {
     "headline": "Cada misión. Sin perderte nada.",
@@ -494,7 +526,7 @@
       "vehicle": "Vehículos",
       "weapon": "Armas",
       "stunt": "Saltos",
-      "easteregg": "Easter eggs",
+      "easteregg": "Easter eggs sueltos",
       "bottle": "Botellas",
       "safe": "Cajas fuertes",
       "meteorite": "Meteoritos",
@@ -551,7 +583,23 @@
       "towers": "Torres",
       "wisps": "Fuegos fatuos",
       "witchcraft-vendors": "Mercaderes de magia",
-      "quests": "Misiones"
-    }
+      "quests": "Misiones",
+      "clue": "Pistas de misiones y misterios"
+    },
+    "eastereggTab": "Easter eggs",
+    "clueTab": "Pistas",
+    "mysteryTab": "Misterios",
+    "standalone": "Easter eggs sueltos",
+    "linked": "Pistas de misiones y misterios",
+    "suggestedChapter": "Hasta el capítulo",
+    "checkStory": "Confirma la misión secundaria por separado en la lista de campaña.",
+    "prep": "Preparativos y horario",
+    "solution": "Ver solución",
+    "completeStep": "Completar paso",
+    "alt": "Otro lugar",
+    "noPin": "Sin marcador propio. Sigue las instrucciones del juego.",
+    "separate": "El progreso del misterio es independiente de las visitas y la campaña.",
+    "openMystery": "Abrir misterio",
+    "suggestedFrom": "Sugerido desde el capítulo"
   }
 }

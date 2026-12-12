@@ -10,7 +10,9 @@ async function start() {
     [guide ? choice + ".json" : "demo.json", "games.json", "locales.json"].map(
       async (path) => {
         const response = await fetch(
-          guide && path === "locales.json" ? path + "?v=atlas2" : path,
+          guide && ["locales.json", "leonida.json"].includes(path)
+            ? path + "?v=secret1"
+            : path,
         );
         if (!response.ok) throw Error(path);
         return response.json();
