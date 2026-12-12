@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs>
+ <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#477377" opacity=".45"/></pattern>
+ <path id="land" d="M-20 20L108 48 165 103 248 71 330 135 316 178 352 204 305 271 354 298 412 360 350 400 309 372 258 432 205 422 182 471 88 493 60 564-20 570Z M678 65L757 117 728 166 756 250 722 302 654 320 612 293 596 335 534 306 509 239 570 215 562 166 613 103Z M512 464L543 441 600 478 544 530 491 509Z"/>
+ <g id="tree" fill="#315e50"><path d="M0 0l10-25 10 25zM14 8l12-31 12 31z"/></g>
+ <g id="peak" fill="#92a581" stroke="#436b57" stroke-width="3"><path d="M0 0l40-60 40 60M48 0l35-43 30 43"/><path fill="#ece2c0" d="M23-34L40-60 56-36 42-40 34-32Z"/></g>
+</defs>
+<rect width="800" height="600" fill="#163940"/><rect width="800" height="600" fill="url(#grid)"/>
+<g stroke-linejoin="round"><use href="#land" stroke="#275559" stroke-width="46"/><use href="#land" stroke="#397776" stroke-width="22"/><use href="#land" stroke="#dfcd95" stroke-width="8" fill="#799977"/></g>
+<path d="M0 126L103 166 203 151 256 218 184 256 282 308 223 375 131 359 66 426 0 412M613 185l57-38 31 99-91 18Z" fill="#578364"/>
+<path d="M0 320Q105 225 160 292T343 297M610 294L694 212" stroke="#397776" stroke-width="10" fill="none"/>
+<use href="#peak" x="44" y="202"/><use href="#peak" x="132" y="238"/><use href="#peak" x="620" y="228"/>
+<use href="#tree" x="82" y="353"/><use href="#tree" x="146" y="390"/><use href="#tree" x="240" y="351"/><use href="#tree" x="260" y="221"/><use href="#tree" x="564" y="270"/><use href="#tree" x="530" y="490"/>
+<g stroke="#c7e6d9" fill="none" transform="translate(442 100)"><circle r="33"/><path d="M0-47L7-6 38 0 7 6 0 47-7 6-38 0-7-6Z" fill="#9ccdc2"/><path d="M0-47V0L7-6Z" fill="#163940"/></g>
+<g text-anchor="middle" fill="#b6d8d1" font-family="Georgia" font-size="20" letter-spacing="5"><text x="442" y="39">N</text><text x="360" y="495" transform="rotate(-15 360 495)">NQL</text></g>
+</svg>

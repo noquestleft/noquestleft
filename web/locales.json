@@ -1,0 +1,179 @@
+{
+  "en": {
+    "headline": "Every quest. Nothing missed.",
+    "lead": "Follow one step at a time. Check missable items before leaving each chapter.",
+    "demo": "Interactive demo",
+    "campaign": "Sea of Glass",
+    "advance": "Complete and continue",
+    "undo": "Undo",
+    "export": "Export",
+    "import": "Restore",
+    "host": "Self-host",
+    "language": "Language",
+    "games": "Local games",
+    "status": "Progress on this device",
+    "saved": "Saved in this browser",
+    "error": "Save paused. Export before leaving.",
+    "count": "steps completed",
+    "chapter": "Chapter",
+    "step": "Step",
+    "last": "Last step",
+    "end": "Route complete",
+    "done": "Chart complete",
+    "finish": "All steps and missable items are complete.",
+    "pending": "Before you start · Remaining",
+    "checked": "Checklist complete",
+    "replace": "Replace current progress? Completed steps",
+    "invalid": "Invalid file for this campaign.",
+    "steps": {
+      "cais": {
+        "title": "Meet the cartographer",
+        "place": "Amber Pier",
+        "instruction": "Follow the pier to the striped tent. Talk to Lia and check your journal for the nautical chart."
+      },
+      "torre": {
+        "title": "Climb the lighthouse",
+        "place": "North Point",
+        "instruction": "Take the trail left of the bridge. Turn the lens toward the buoy, then climb down the outside ladder."
+      },
+      "barco": {
+        "title": "Set sail for the island",
+        "place": "Shell Harbor",
+        "instruction": "Save in a separate slot before calling the boatman. Confirm departure when you finish exploring.",
+        "checks": [
+          "Pick up the blue seal on the bench by the pier.",
+          "Give Lia the letter before boarding."
+        ]
+      },
+      "ponte": {
+        "title": "Cross the suspension bridge",
+        "place": "Wind Island",
+        "instruction": "Leave the dock through the stone arch and follow the flags to the far bank."
+      },
+      "cume": {
+        "title": "Finish the nautical chart",
+        "place": "Sun Lookout",
+        "instruction": "Mount the lens on the tripod and sketch the coastline in your journal.",
+        "checks": ["Copy the engraving at the base of the lookout."]
+      }
+    }
+  },
+  "pt-BR": {
+    "headline": "Cada missão. Nada perdido.",
+    "lead": "Siga uma etapa por vez. Confira o que pode perder antes de sair de cada capítulo.",
+    "demo": "Demonstração interativa",
+    "campaign": "Mar de Vidro",
+    "advance": "Concluir e avançar",
+    "undo": "Desfazer",
+    "export": "Exportar",
+    "import": "Restaurar",
+    "host": "Hospede você mesmo",
+    "language": "Idioma",
+    "games": "Jogos locais",
+    "status": "Progresso neste dispositivo",
+    "saved": "Salvo neste navegador",
+    "error": "Gravação pausada. Exporte antes de sair.",
+    "count": "etapas concluídas",
+    "chapter": "Capítulo",
+    "step": "Etapa",
+    "last": "Última etapa",
+    "end": "Rota completa",
+    "done": "Carta concluída",
+    "finish": "Você concluiu todas as etapas e conferiu os itens perdíveis.",
+    "pending": "Antes de iniciar · Pendências",
+    "checked": "Itens conferidos",
+    "replace": "Substituir o progresso atual? Etapas concluídas",
+    "invalid": "Arquivo inválido para esta campanha.",
+    "steps": {
+      "cais": {
+        "title": "Encontre a cartógrafa",
+        "place": "Cais de Âmbar",
+        "instruction": "Siga o píer até a barraca listrada. Fale com Lia e confira se o diário recebeu a carta náutica."
+      },
+      "torre": {
+        "title": "Suba até o farol",
+        "place": "Ponta Norte",
+        "instruction": "Pegue a trilha à esquerda da ponte. Gire a lente até iluminar a boia e desça pela escada externa."
+      },
+      "barco": {
+        "title": "Embarque para a ilha",
+        "place": "Porto das Conchas",
+        "instruction": "Salve em outro espaço antes de chamar o barqueiro. Confirme a partida quando tiver terminado a exploração.",
+        "checks": [
+          "Recolha o selo azul no banco junto ao píer.",
+          "Entregue a carta a Lia antes de embarcar."
+        ]
+      },
+      "ponte": {
+        "title": "Cruze a ponte suspensa",
+        "place": "Ilha do Vento",
+        "instruction": "Saia do ancoradouro pelo arco de pedra e siga as bandeiras até a outra margem."
+      },
+      "cume": {
+        "title": "Complete a carta náutica",
+        "place": "Mirante do Sol",
+        "instruction": "Encaixe a lente no tripé e registre o contorno da costa no diário.",
+        "checks": ["Faça uma cópia da gravura na base do mirante."]
+      }
+    }
+  },
+  "es": {
+    "headline": "Cada misión. Sin perderte nada.",
+    "lead": "Avanza paso a paso. Revisa lo que podrías perder antes de cerrar cada capítulo.",
+    "demo": "Demostración interactiva",
+    "campaign": "Mar de Cristal",
+    "advance": "Completar y avanzar",
+    "undo": "Deshacer",
+    "export": "Exportar",
+    "import": "Restaurar",
+    "host": "Alojamiento propio",
+    "language": "Idioma",
+    "games": "Juegos locales",
+    "status": "Progreso en este dispositivo",
+    "saved": "Guardado en este navegador",
+    "error": "Guardado en pausa. Exporta antes de salir.",
+    "count": "etapas completadas",
+    "chapter": "Capítulo",
+    "step": "Paso",
+    "last": "Último paso",
+    "end": "Ruta completa",
+    "done": "Carta completada",
+    "finish": "Completaste todos los pasos y revisaste los objetos que podías perder.",
+    "pending": "Antes de empezar · Pendientes",
+    "checked": "Lista completa",
+    "replace": "¿Reemplazar el progreso actual? Pasos completados",
+    "invalid": "Archivo no válido para esta campaña.",
+    "steps": {
+      "cais": {
+        "title": "Busca a la cartógrafa",
+        "place": "Muelle de Ámbar",
+        "instruction": "Sigue el muelle hasta la tienda de rayas. Habla con Lia y comprueba que la carta náutica aparece en el diario."
+      },
+      "torre": {
+        "title": "Sube al faro",
+        "place": "Punta Norte",
+        "instruction": "Toma el sendero a la izquierda del puente. Gira la lente hacia la boya y baja por la escalera exterior."
+      },
+      "barco": {
+        "title": "Zarpa hacia la isla",
+        "place": "Puerto de las Conchas",
+        "instruction": "Guarda la partida en otra ranura antes de llamar al barquero. Confirma la salida cuando termines de explorar.",
+        "checks": [
+          "Recoge el sello azul del banco junto al muelle.",
+          "Entrega la carta a Lia antes de embarcar."
+        ]
+      },
+      "ponte": {
+        "title": "Cruza el puente colgante",
+        "place": "Isla del Viento",
+        "instruction": "Sal del embarcadero por el arco de piedra y sigue las banderas hasta la otra orilla."
+      },
+      "cume": {
+        "title": "Completa la carta náutica",
+        "place": "Mirador del Sol",
+        "instruction": "Monta la lente en el trípode y dibuja la costa en el diario.",
+        "checks": ["Copia el grabado al pie del mirador."]
+      }
+    }
+  }
+}

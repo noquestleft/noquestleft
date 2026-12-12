@@ -1,0 +1,14 @@
+**
+!web/
+!web/index.html
+!web/style.css
+!web/map.svg
+!web/app.js
+!web/demo.json
+!server.mjs
+!core.js
+!llms.txt
+!LICENSE
+
+!web/logo.svg
+!web/locales.json

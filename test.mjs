@@ -1,0 +1,163 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { serve } from "./server.mjs";
+import { Writable } from "node:stream";
+import vm from "node:vm";
+const site = serve(),
+  local = serve(true);
+function get(url, server = site) {
+  return new Promise((resolve, reject) => {
+    let body = "";
+    const response = new Writable({
+      write(chunk, _, cb) {
+        body += chunk;
+        cb();
+      },
+    });
+    response.setHeader = () => {};
+    response.writeHead = (code) => {
+      response.statusCode = code;
+      return response;
+    };
+    response
+      .on("error", reject)
+      .on("finish", () => resolve({ code: response.statusCode || 200, body }));
+    server.emit("request", { method: "GET", url }, response);
+  });
+}
+test("Serve only public files and keep companion ports local", async () => {
+  for (const path of [
+    "/",
+    "/style.css",
+    "/map.svg",
+    "/core.js",
+    "/app.js",
+    "/demo.json",
+    "/llms.txt",
+    "/LICENSE",
+  ])
+    assert.ok((await get(path)).body.length);
+  for (const path of [
+    "/../LOCAL.md",
+    "/LOCAL.md",
+    "/server.mjs",
+    "/constructor",
+    "/data/state.json",
+  ])
+    assert.equal((await get(path)).code, 404);
+  assert.deepEqual(JSON.parse((await get("/games.json")).body), []);
+  assert.deepEqual(
+    JSON.parse((await get("/games.json", local)).body).map((x) => x[2]),
+    [8080, 4747],
+  );
+});
+test("Keep chapter gates, undo, imports and reloads consistent across languages", async () => {
+  class Element {
+    children = [];
+    append(...items) {
+      this.children.push(...items);
+    }
+    replaceChildren() {
+      this.children = [];
+    }
+    setAttribute() {}
+    focus() {}
+    querySelectorAll() {
+      return this.children.slice(1).map((label) => label.children[0]);
+    }
+  }
+  const ids = Object.fromEntries(
+    [...(await get("/")).body.matchAll(/id="([^"]+)"/g)].map((m) => [
+      m[1],
+      new Element(),
+    ]),
+  );
+  let raw = null;
+  const context = vm.createContext({
+    document: {
+      documentElement: {},
+      createElement: () => new Element(),
+      createElementNS: () => new Element(),
+      getElementById: (id) => ids[id],
+      querySelector: () => ids.progress,
+    },
+    confirm: () => true,
+    localStorage: {
+      getItem: (k) => (k === "nql.language" ? null : raw),
+      setItem: (k, s) => {
+        if (k !== "nql.language") raw = s;
+      },
+    },
+    fetch: async (p) => ({
+      ok: true,
+      json: async () => JSON.parse((await get("/" + p)).body),
+    }),
+  });
+  ids.progress = new Element();
+  await vm.runInContext(
+    (await get("/core.js")).body + ";\n" + (await get("/app.js")).body,
+    context,
+  );
+  const next = () => ids.advance.onclick();
+  const check = () => {
+    const box = ids.tasks.querySelectorAll().find((x) => !x.checked);
+    box.checked = true;
+    box.onchange();
+  };
+  next();
+  next();
+  assert.match(ids.chapter.textContent, /Last step/);
+  function changeLanguage(lang) {
+    ids.language.value = lang;
+    ids.language.onchange();
+  }
+  changeLanguage("pt-BR");
+  assert.match(ids.chapter.textContent, /Última/);
+  next();
+  assert.equal(JSON.parse(raw).cursor, 2);
+  check();
+  const previous = raw;
+  changeLanguage("es");
+  assert.equal(raw, previous);
+  assert.equal(ids.tasks.querySelectorAll()[0].checked, true);
+  assert.equal(ids.advance.disabled, true);
+  check();
+  next();
+  assert.equal(JSON.parse(raw).cursor, 3);
+  const backup = raw;
+  next();
+  check();
+  next();
+  assert.equal(ids.advance.hidden, true);
+  ids.undo.onclick();
+  ids.undo.onclick();
+  assert.equal(raw, backup);
+  next();
+  const restore = (s) =>
+    ids.file.onchange({ target: { files: [{ text: async () => s }] } });
+  await restore(JSON.stringify({ ...JSON.parse(backup), checked: [] }));
+  assert.equal(JSON.parse(raw).cursor, 4);
+  await restore(backup);
+  assert.equal(raw, backup);
+  await vm.runInContext("start()", context);
+  assert.match(ids.chapter.textContent, /02/);
+});
+test("Translations cover every step and preserve checklist positions", async () => {
+  const { steps } = JSON.parse((await get("/demo.json")).body);
+  const locales = JSON.parse((await get("/locales.json")).body);
+  assert.equal(new Set(steps.map((s) => s.id)).size, steps.length);
+  for (const lang of ["en", "es", "pt-BR"]) {
+    const copy = locales[lang];
+    assert.deepEqual(Object.keys(copy).sort(), Object.keys(locales.en).sort());
+    assert.deepEqual(
+      Object.keys(copy.steps),
+      steps.map((s) => s.id),
+    );
+    for (const { id } of steps) {
+      const step = copy.steps[id];
+      for (const k of ["title", "place", "instruction"])
+        assert.ok(step[k]?.trim());
+      assert.equal(step.checks?.length, locales.en.steps[id].checks?.length);
+    }
+  }
+});

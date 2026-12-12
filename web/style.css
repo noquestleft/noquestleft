@@ -1,0 +1,276 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+  color: #f4f4ec;
+  background: #101719;
+  --mint: #a2f0cc;
+  --line: #334144;
+  --soft: #b3c5c5;
+}
+body {
+  margin: 0;
+}
+header,
+main {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+header,
+.heading,
+footer,
+nav,
+strong {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+header {
+  height: 84px;
+  border-bottom: 1px solid var(--line);
+}
+strong {
+  font-size: 25px;
+  letter-spacing: -1px;
+}
+a,
+button {
+  color: var(--mint);
+  text-decoration: none;
+  font: bold 14px system-ui;
+  cursor: pointer;
+}
+nav {
+  margin-top: 24px;
+}
+nav[hidden] {
+  display: none;
+}
+nav a {
+  flex: 1;
+  padding: 16px 22px;
+  border: 1px solid #4a7268;
+  border-radius: 14px;
+  background: #1b3330;
+  font-size: 19px;
+}
+nav a:hover {
+  border-color: var(--mint);
+}
+nav small {
+  display: block;
+  color: #cadbd6;
+}
+.heading {
+  margin: 34px 0 22px;
+  flex-wrap: wrap;
+}
+small {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.7px;
+  color: var(--mint);
+  font-weight: 650;
+}
+h1,
+h2 {
+  font:
+    normal clamp(36px, 5vw, 56px)/1.07 Georgia,
+    serif;
+  letter-spacing: -1px;
+  margin: 5px 0;
+}
+h2 {
+  font-size: clamp(30px, 3.5vw, 44px);
+  margin: 14px 0;
+}
+progress {
+  display: block;
+  height: 8px;
+  margin-top: 10px;
+  accent-color: var(--mint);
+  width: 210px;
+}
+article {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  border-radius: 20px;
+  background: #192326;
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+.atlas {
+  position: relative;
+  background: #163940;
+  display: grid;
+  align-items: center;
+}
+svg {
+  width: 100%;
+  display: block;
+}
+#place {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  background: #0d2026eb;
+  border-radius: 8px;
+  padding: 7px 14px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.panel {
+  padding: clamp(20px, 3vw, 42px);
+  align-self: center;
+}
+p,
+footer,
+#count {
+  color: var(--soft);
+}
+button {
+  border: none;
+  background: none;
+  min-height: 44px;
+  padding: 0 10px;
+}
+#advance {
+  background: var(--mint);
+  color: #0e2521;
+  border-radius: 10px;
+  margin: 12px 8px 0 0;
+  padding: 14px 18px;
+  font-size: 16px;
+}
+button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+#tasks b {
+  color: #ffcb89;
+}
+label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 5px 0;
+  cursor: pointer;
+  font-size: 15px;
+}
+input {
+  accent-color: var(--mint);
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+footer {
+  padding: 14px 0 40px;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+@media (max-width: 820px) {
+  article {
+    grid-template-columns: 1fr;
+  }
+  header {
+    height: 68px;
+  }
+  header a {
+    font-size: 12px;
+  }
+  nav a {
+    font-size: 16px;
+    padding: 12px;
+  }
+  nav small {
+    font-size: 10px;
+  }
+  nav {
+    align-items: stretch;
+  }
+  .heading {
+    margin: 18px 0;
+  }
+  .heading > div + div,
+  progress {
+    width: 100%;
+  }
+  svg {
+    max-height: 43vh;
+  }
+  .panel {
+    padding: 20px;
+  }
+  #place {
+    bottom: 7px;
+    left: 7px;
+    font-size: 12px;
+  }
+  footer {
+    gap: 4px;
+  }
+}
+select {
+  font: inherit;
+  background: #192326;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px;
+  min-height: 44px;
+}
+.intro {
+  padding-top: 36px;
+}
+.intro h1 {
+  font-family: system-ui;
+  font-weight: 760;
+  letter-spacing: -0.045em;
+}
+.intro p {
+  margin: 12px 0 0;
+  max-width: 65ch;
+}
+aside {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+aside a {
+  padding: 12px 0;
+}
+@media (max-width: 550px) {
+  strong {
+    font-size: 19px;
+    gap: 5px;
+  }
+  strong img {
+    width: 30px;
+    height: 30px;
+  }
+  select {
+    font-size: 14px;
+  }
+  .intro {
+    padding-top: 20px;
+  }
+  .intro h1 {
+    font-size: 30px;
+  }
+  .intro p {
+    font-size: 15px;
+  }
+  .heading h2 {
+    font-size: 26px;
+  }
+  header {
+    gap: 4px;
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "noquestleft",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "local": "node local.mjs",
+    "test": "node --test test.mjs",
+    "release": "node release.mjs",
+    "format": "prettier --write .",
+    "check": "prettier --check . && npm test",
+    "build": "node build.mjs"
+  },
+  "description": "Open-source, spoiler-aware campaign guides with portable progress.",
+  "devDependencies": {
+    "prettier": "3.10.2"
+  }
+}

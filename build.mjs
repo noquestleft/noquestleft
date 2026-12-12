@@ -1,0 +1,33 @@
+import fs from "node:fs";
+process.chdir(import.meta.dirname);
+const output = "dist";
+if (fs.existsSync(output)) {
+  if (
+    fs.lstatSync(output).isSymbolicLink() ||
+    !fs.existsSync("dist/.nql-build")
+  )
+    throw Error("Refusing to replace an unknown output directory");
+  fs.rmSync(output, { recursive: true });
+}
+fs.mkdirSync(output);
+fs.writeFileSync("dist/.nql-build", "");
+for (const name of [
+  "index.html",
+  "logo.svg",
+  "style.css",
+  "app.js",
+  "map.svg",
+  "demo.json",
+  "locales.json",
+  "core.js",
+  "llms.txt",
+  "LICENSE",
+]) {
+  const source = ["core.js", "llms.txt", "LICENSE"].includes(name)
+    ? name
+    : "web/" + name;
+  if (!fs.lstatSync(source).isFile() || fs.lstatSync("web").isSymbolicLink())
+    throw Error(source);
+  fs.copyFileSync(source, "dist/" + name);
+}
+fs.writeFileSync("dist/games.json", "[]");

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Follow a campaign one step at a time and check missable items before moving on."
+    />
+    <title>No Quest Left</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <strong
+        ><img src="logo.svg" alt="" width="42" height="42" />No Quest
+        Left</strong
+      >
+      <select id="language" aria-label="Language">
+        <option value="en">English</option>
+        <option value="pt-BR">Português</option>
+        <option value="es">Español</option>
+      </select>
+    </header>
+    <main>
+      <nav id="games" hidden></nav>
+      <section class="intro">
+        <h1 id="headline">Every quest. Nothing missed.</h1>
+        <p id="lead">
+          Follow one step at a time. Check missable items before leaving each
+          chapter.
+        </p>
+      </section>
+      <section class="heading">
+        <div>
+          <small id="demo">Interactive demo</small>
+          <h2 id="campaign">Sea of Glass</h2>
+        </div>
+        <div>
+          <span id="count"></span
+          ><progress aria-labelledby="count" max="5" value="0"></progress>
+        </div>
+      </section>
+      <article>
+        <div class="atlas">
+          <svg
+            id="atlas"
+            viewBox="0 0 800 600"
+            role="img"
+            aria-labelledby="place"
+          >
+            <image href="map.svg" width="800" height="600" />
+            <g id="route"></g></svg
+          ><span id="place"></span>
+        </div>
+        <div class="panel" aria-live="polite">
+          <small id="chapter"></small>
+          <h2 id="title">Loading…</h2>
+          <p id="instruction"></p>
+          <div id="tasks"></div>
+          <button id="advance" disabled>Complete and continue</button
+          ><button class="minor" id="undo" disabled>Undo</button>
+        </div>
+      </article>
+      <footer>
+        <span id="status" role="status"></span>
+        <div>
+          <button id="export">Export</button><button id="import">Restore</button
+          ><input id="file" hidden type="file" accept=".json" />
+        </div>
+      </footer>
+      <aside>
+        <a href="llms.txt" id="host">Self-host</a
+        ><a href="https://github.com/noquestleft">GitHub</a
+        ><a href="https://www.instagram.com/noquestleft/">Instagram</a
+        ><a href="https://x.com/NoQuestLeft">X</a>
+      </aside>
+    </main>
+    <script src="core.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "id": "mar-de-vidro-v1",
+  "steps": [
+    {
+      "id": "cais",
+      "chapter": "01",
+      "x": 19,
+      "y": 72
+    },
+    {
+      "id": "torre",
+      "chapter": "01",
+      "x": 33,
+      "y": 27,
+      "requires": ["cais"]
+    },
+    {
+      "id": "barco",
+      "chapter": "01",
+      "x": 48,
+      "y": 61,
+      "requires": ["torre"]
+    },
+    {
+      "id": "ponte",
+      "chapter": "02",
+      "x": 72,
+      "y": 49,
+      "requires": ["barco"]
+    },
+    {
+      "id": "cume",
+      "chapter": "02",
+      "x": 82,
+      "y": 22,
+      "requires": ["ponte"]
+    }
+  ]
+}
