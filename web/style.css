@@ -657,6 +657,8 @@ main {
   color: var(--mint);
 }
 .mast p {
+  max-width: 68ch;
+  text-wrap: pretty;
   font-size: 18px;
   margin: 0;
 }

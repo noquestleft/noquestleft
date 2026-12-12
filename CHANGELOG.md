@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Explained how to use the map, progress checklist and missable alerts on the library page in all three languages.
+
 - Added optional accounts, cross-device sync, separate guest saves and individual conflict exports for each guide and edition.
 
 - Added a campaign library with original artwork, edition-specific resume links, new icons and a sharing card. Existing saves keep their original keys.

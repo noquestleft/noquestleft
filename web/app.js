@@ -12,7 +12,7 @@ async function start() {
       async (path) => {
         const response = await fetch(
           ["locales.json", "leonida.json"].includes(path)
-            ? path + "?v=account1"
+            ? path + "?v=intro1"
             : path,
         );
         if (!response.ok) throw Error(path);
