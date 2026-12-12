@@ -334,3 +334,10 @@ test("The launch manifest and library art are on the public allowlist", async ()
     assert.equal((await get("/" + name)).code, 200);
   }
 });
+
+test("Only the browser client is public on standalone installations", async () => {
+  assert.equal((await get("/account.js")).code, 200);
+  for (const path of ["/api/session", "/sync/service.py", "/sync/schema.sql"]) {
+    assert.equal((await get(path)).code, 404);
+  }
+});

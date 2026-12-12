@@ -14,7 +14,9 @@ With Docker, run `docker compose up -d --build`. Stop it with `docker compose do
 
 ## Your data
 
-Progress stays in the current browser under the current site address. Export before switching devices, clearing browser data or changing domains. Back up the destination before restoring. The demo retains the original storage key for existing users. No account or analytics service is required.
+On hosts with [optional account sync](sync/README.md), choose **Sign in → Create account**. Open a guide and choose **Account → Copy guest progress** to copy that edition from this browser. Keep your password safe. There is no email reset. Export both versions before resolving conflicts.
+
+Guest progress stays in the current browser under the current site address. Export before switching devices, clearing browser data or changing domains. Back up the destination before restoring. The demo retains the original storage key for existing users. No account or analytics service is required.
 
 ## Hosting and local games
 

@@ -4,6 +4,7 @@ Help the player self-host the guide. Ask which installation they use, preserve e
 
 - Read README.md. Use Node.js 22 or later. Run npm test and npm start from the project directory. Alternatively, use docker compose up -d --build.
 - Open http://localhost:4173/?game=demo in a disposable profile. Advance twice. Check that both tasks must be completed to advance. Change languages and verify that checked items persist.
+- Optional accounts require a separate same-origin HTTPS API. See sync/README.md. Keep guest saves independent and export both versions before resolving conflicts. Never copy production accounts to a test installation.
 - Before moving devices, export from the original browser. Export any existing destination progress separately. Restore, verify the step and reload before discarding any copy.
 - For static hosting, run npm run build and serve only dist/. Do not publish private companion directories or saves.
 - The demo and locally installed games have independent save formats. Do not import one into another.

@@ -1,0 +1,27 @@
+[Unit]
+Description=No Quest Left player sync
+After=postgresql@17-main.service
+Wants=postgresql@17-main.service
+
+[Service]
+User=nqlsync
+Group=nqlsync
+WorkingDirectory=/srv/nql/sync
+Environment=NQL_ORIGIN=https://noquestleft.com
+Environment=NQL_WEB=/srv/nql/app/web
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/gunicorn --bind 127.0.0.1:4174 --workers 3 --timeout 20 --limit-request-line 1024 service:app
+Restart=on-failure
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+NoNewPrivileges=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_UNIX AF_INET
+IPAddressDeny=any
+IPAddressAllow=localhost
+MemoryMax=640M
+UMask=0077
+[Install]
+WantedBy=multi-user.target

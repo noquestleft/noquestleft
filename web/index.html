@@ -20,24 +20,79 @@
     <meta property="og:image" content="https://noquestleft.com/share.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@NoQuestLeft" />
-    <link rel="icon" href="logo.svg?v=library1" />
-    <link rel="stylesheet" href="style.css?v=library1" />
+    <link rel="icon" href="logo.svg?v=account1" />
+    <link rel="stylesheet" href="style.css?v=account1" />
   </head>
   <body>
     <header>
       <a href="./" id="brand"
         ><strong
-          ><img src="logo.svg?v=library1" alt="" width="42" height="42" />No
+          ><img src="logo.svg?v=account1" alt="" width="42" height="42" />No
           Quest Left</strong
         ></a
       ><a href="./" id="back" hidden></a>
-      <select id="language" aria-label="Language">
+      <button id="accountButton" hidden></button
+      ><select id="language" aria-label="Language">
         <option value="en">English</option>
         <option value="pt-BR">Português</option>
         <option value="es">Español</option>
       </select>
     </header>
+    <dialog id="profile" aria-labelledby="accountName">
+      <button id="profileClose" type="button">×</button>
+      <h2 id="accountName"></h2>
+      <form method="dialog" id="authForm">
+        <label for="user" id="userLabel"></label
+        ><input
+          autocomplete="username"
+          autocapitalize="none"
+          id="user"
+          pattern="[a-zA-Z0-9_\-]{3,32}"
+          required
+          minlength="3"
+          maxlength="32"
+        />
+        <label for="pass" id="passLabel"></label
+        ><input
+          type="password"
+          id="pass"
+          autocomplete="current-password"
+          required
+          minlength="15"
+          maxlength="128"
+        />
+        <p id="authHelp"></p>
+        <button id="authSubmit"></button
+        ><button type="button" id="authSwitch"></button>
+      </form>
+      <section id="member" hidden>
+        <p id="cloudHelp"></p>
+        <button type="button" id="importGuest" hidden></button>
+        <button type="button" id="signOut"></button>
+        <details>
+          <summary id="deleteTitle"></summary>
+          <form id="deleteForm" method="dialog">
+            <p id="deleteHint"></p>
+            <label for="deletePass" id="deletePassLabel"></label
+            ><input
+              type="password"
+              required
+              autocomplete="current-password"
+              id="deletePass"
+            />
+            <button id="deleteAccount"></button>
+          </form>
+        </details>
+      </section>
+      <p id="authAlert" role="alert"></p>
+    </dialog>
     <main>
+      <p id="syncLine" role="status" hidden></p>
+      <section id="conflictBox" hidden role="alert">
+        <p id="versions"></p>
+        <button id="backupAction"></button><button id="backupCloud"></button
+        ><button id="localAction"></button><button id="cloudAction"></button>
+      </section>
       <p id="loadError" role="alert" hidden></p>
       <section id="shelf" hidden>
         <div class="mast">
@@ -189,8 +244,9 @@
         ><a href="https://x.com/NoQuestLeft">X</a>
       </aside>
     </main>
-    <script src="core.js?v=library1"></script>
-    <script src="navigation.js?v=library1"></script>
-    <script src="app.js?v=library1"></script>
+    <script src="core.js?v=account1"></script>
+    <script src="navigation.js?v=account1"></script>
+    <script src="account.js?v=account1"></script>
+    <script src="app.js?v=account1"></script>
   </body>
 </html>

@@ -11,8 +11,8 @@ async function start() {
     [guide ? choice + ".json" : "demo.json", "games.json", "locales.json"].map(
       async (path) => {
         const response = await fetch(
-          (home || guide) && ["locales.json", "leonida.json"].includes(path)
-            ? path + "?v=library1"
+          ["locales.json", "leonida.json"].includes(path)
+            ? path + "?v=account1"
             : path,
         );
         if (!response.ok) throw Error(path);
@@ -41,6 +41,9 @@ async function start() {
   } catch {}
   if (!Object.hasOwn(locales, lang)) lang = "en";
   let t = locales[lang];
+  const cloud = globalThis.accountSync
+    ? await accountSync(game.id, home, () => t)
+    : null;
   let steps;
   let message = "status";
   function report(key) {
@@ -95,7 +98,9 @@ async function start() {
         el(id).textContent = t[id];
       const label = (id, total) => {
         try {
-          const save = JSON.parse(localStorage.getItem("questlyn:" + id));
+          const save = cloud?.account
+            ? cloud.source(id)
+            : JSON.parse(localStorage.getItem("questlyn:" + id));
           if (
             save?.campaign === id &&
             save.version === 1 &&
@@ -132,6 +137,7 @@ async function start() {
       el("castleStart").textContent = label("vale", 163);
       el("covers").setAttribute("aria-label", t.library);
     }
+    cloud?.translate();
     report(message);
   }
   localize();
@@ -161,7 +167,10 @@ async function start() {
     el("games").append(a);
     el("games").hidden = false;
   }
-  if (home) return;
+  if (home) {
+    if (cloud) cloud.update = localize;
+    return;
+  }
   function validate(data) {
     if (
       data?.campaign !== game.id ||
@@ -207,13 +216,38 @@ async function start() {
   let state = { campaign: game.id, version: 1, cursor: 0, checked: [] };
   let raw;
   try {
-    raw = localStorage.getItem(key);
+    raw = cloud?.account
+      ? JSON.stringify(cloud.source(game.id) || null)
+      : localStorage.getItem(key);
+    if (raw === "null") raw = null;
     if (raw) state = validate(JSON.parse(raw));
   } catch {
     report("error");
     raw = undefined;
   }
+  if (cloud?.account && raw !== undefined)
+    cloud.attach({
+      validate,
+      report,
+      getLocal: () => state,
+      apply: (data) => {
+        state = data;
+        draw();
+      },
+    });
   function save(next) {
+    if (cloud?.account) {
+      try {
+        if (raw === undefined) throw Error();
+        const valid = validate(next);
+        cloud.save(valid);
+        state = valid;
+      } catch {
+        report("error");
+      }
+      draw();
+      return;
+    }
     validate(next);
     try {
       if (raw === undefined || localStorage.getItem(key) !== raw) throw Error();

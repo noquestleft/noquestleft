@@ -869,3 +869,95 @@ aside a:hover {
     transform: none;
   }
 }
+#profile {
+  width: min(430px, 94%);
+  color: #f5f8f4;
+  background: #152024;
+  border: 1px solid #47655e;
+  border-radius: 18px;
+  padding: 24px;
+}
+#profile::backdrop {
+  background: #020910c9;
+}
+#profile h2 {
+  font: 700 24px system-ui;
+  overflow-wrap: anywhere;
+}
+#profile label {
+  min-height: 36px;
+  font-weight: 600;
+}
+#profile input {
+  border: 1px solid #638881;
+  background: #0e171b;
+  width: 100%;
+  height: 46px;
+  border-radius: 9px;
+  padding: 10px;
+  font-size: 16px;
+}
+#profileClose {
+  float: right;
+  width: 44px;
+  font-size: 25px;
+}
+#profile p {
+  font-size: 14px;
+}
+#authAlert,
+#deleteAccount,
+#syncLine,
+#versions {
+  color: #ffd19e;
+}
+#profile summary {
+  cursor: pointer;
+  padding: 18px 0;
+  color: var(--soft);
+}
+#accountButton,
+#authSubmit,
+#importGuest,
+#conflictBox button {
+  border: 1px solid #457364;
+  border-radius: 10px;
+}
+#authSubmit {
+  background: var(--mint);
+  color: #0b2521;
+}
+#conflictBox {
+  margin: 16px 0;
+  background: #28241e;
+  border: 1px solid #a78455;
+  padding: 12px;
+  border-radius: 12px;
+}
+#conflictBox button {
+  margin: 3px;
+}
+#syncLine {
+  font-size: 14px;
+}
+@media (max-width: 530px) {
+  #brand:has(+ #back:not([hidden])) strong {
+    font-size: 0;
+    gap: 0;
+  }
+  #brand strong {
+    font-size: 16px;
+  }
+  #accountButton {
+    font-size: 13px;
+    padding: 0 8px;
+  }
+}
+@media (max-width: 375px) {
+  #brand strong {
+    font-size: 14px;
+  }
+  #language {
+    max-width: 84px;
+  }
+}

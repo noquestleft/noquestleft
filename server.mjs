@@ -6,6 +6,7 @@ export function serve(local = false) {
     "/index.html": "web/index.html",
     "/style.css": "web/style.css",
     "/navigation.js": "web/navigation.js",
+    "/account.js": "web/account.js",
     "/app.js": "web/app.js",
     "/map.svg": "web/map.svg",
     "/vale.json": "web/vale.json",

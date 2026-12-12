@@ -1,0 +1,6 @@
+[Unit]
+Description=Expire old sessions and rate limits
+[Service]
+Type=oneshot
+User=nqlsync
+ExecStart=/usr/bin/psql -v ON_ERROR_STOP=1 noquestleft -c "DELETE FROM player.sessions WHERE expires<=now(); DELETE FROM player.limits WHERE expires<=now()"
