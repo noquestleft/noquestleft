@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Highlighted the open-source guide in all three languages and linked directly to the repository.
+
 - Explained how to use the map, progress checklist and missable alerts on the library page in all three languages.
 
 - Added optional accounts, cross-device sync, separate guest saves and individual conflict exports for each guide and edition.
