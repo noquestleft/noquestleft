@@ -11,8 +11,8 @@ async function start() {
     [guide ? choice + ".json" : "demo.json", "games.json", "locales.json"].map(
       async (path) => {
         const response = await fetch(
-          ["locales.json", "leonida.json"].includes(path)
-            ? path + "?v=mit1"
+          ["locales.json", "leonida.json", "vale.json"].includes(path)
+            ? path + "?v=guide3"
             : path,
         );
         if (!response.ok) throw Error(path);
@@ -33,6 +33,7 @@ async function start() {
       : "?game=leonida&edition=ultimate";
   }
 
+  const source = { ...game };
   // Keep the original storage key so existing players can resume.
   let lang = globalThis.navigator?.language?.split("-")[0] || "en";
   if (lang === "pt") lang = "pt-BR";
@@ -52,6 +53,7 @@ async function start() {
   }
   function localize() {
     t = locales[lang];
+    if (guide) Object.assign(game, Companion.localizedGuide(source, lang));
     steps = game.steps.map((s) => ({ ...s, ...t.steps[s.id] }));
     document.documentElement.lang = lang;
     el("language").value = lang;

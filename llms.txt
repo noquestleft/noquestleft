@@ -6,7 +6,9 @@ Help the player self-host the guide. Ask which installation they use, preserve e
 - Open http://localhost:4173/?game=demo in a disposable profile. Advance twice. Check that both tasks must be completed to advance. Change languages and verify that checked items persist.
 - Optional accounts require a separate same-origin HTTPS API. See sync/README.md. Keep guest saves independent and export both versions before resolving conflicts. Never copy production accounts to a test installation.
 - Before moving devices, export from the original browser. Export any existing destination progress separately. Restore, verify the step and reload before discarding any copy.
-- For static hosting, run npm run build and serve only dist/. Do not publish private companion directories or saves.
+- For static hosting, run npm run build and serve only dist/. Do not publish local companion directories or saves.
 - The demo and locally installed games have independent save formats. Do not import one into another.
-- Select ?game=vale or ?game=leonida for the PT-BR text guides. GTA VI Ultimate uses ?game=leonida&edition=ultimate and has independent progress. Keep the exact campaign and edition when restoring.
+- Select ?game=vale or ?game=leonida for the multilingual campaign guides. GTA VI Ultimate uses ?game=leonida&edition=ultimate and has independent progress. Keep the exact campaign and edition when restoring.
 - Read the Campaign maps section of README.md for private .nqlmap creation. Never upload the tile directory or map pack. The reference chart works without either.
+
+- For the original standalone Portuguese companions, follow https://github.com/noquestleft/game-packs and use the pinned revision of https://github.com/noquestleft/assets. Keep the local services private.

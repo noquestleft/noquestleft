@@ -78,7 +78,46 @@
         ),
     };
   }
-  const api = { review, available, plan, budget, nearby, audit };
+  // Always start from the original language. IDs and coordinates never come from translations.
+  function localizedGuide(source, lang) {
+    const copy = source.translations?.[lang];
+    if (!copy)
+      return {
+        steps: source.steps,
+        mysteries: source.mysteries,
+        stopLabels: {},
+      };
+    const steps = source.steps.map((s) => ({
+      ...s,
+      ...copy.steps[s.id],
+      tasks: s.tasks.map((task) => ({ ...task, ...copy.tasks[task.id] })),
+    }));
+    const mysteries = source.mysteries?.map((route) => {
+      const text = copy.mysteries[route.id];
+      return {
+        ...route,
+        title: text.title,
+        note: text.note,
+        steps: route.steps.map(([id, , , ...extra], index) => [
+          id,
+          text.steps[index][0],
+          text.steps[index][1],
+          ...extra.slice(0, 1),
+          ...(extra.length > 1 ? [text.steps[index][2]] : []),
+        ]),
+      };
+    });
+    return { steps, mysteries, stopLabels: copy.stops || {} };
+  }
+  const api = {
+    localizedGuide,
+    review,
+    available,
+    plan,
+    budget,
+    nearby,
+    audit,
+  };
   if (typeof module === "object") module.exports = api;
   else root.Companion = api;
 })(globalThis);

@@ -22,7 +22,7 @@ Guest progress stays in the current browser under the current site address. Expo
 
 Run `npm run build` to create a standalone static site in `dist/`. Serve that directory at the site root over HTTPS. For Cloudflare Pages, use Node 22, build command `npm run build` and output directory `dist`. Keep secrets outside the source tree.
 
-The public package includes the engine, demo and two text guides. Open `?game=vale` for The Blood of Dawnwalker or `?game=leonida` for GTA VI. Add `&edition=ultimate` to use a separate Ultimate save. Guide text is in Brazilian Portuguese. The demo and interface support three languages. Locations are approximate. Chapter reviews are editorial recommendations and can include activities still available later. Progress measures the guide, not in-game completion. Verify deadlines in your journal and keep a separate save. No third-party map tiles or player data are included. If you already have both private companion projects installed as sibling directories named `gta6-map-data` and `dawnwalker-companion`, run `npm run local`. This starts a launcher linking to the separate apps on ports 8080 and 4747. Keep those services private. Their content, translations and progress are independent.
+The public package includes the engine, demo and two text guides. Open `?game=vale` for The Blood of Dawnwalker or `?game=leonida` for GTA VI. Add `&edition=ultimate` to use a separate Ultimate save. Both guides support Brazilian Portuguese, English and Spanish. English and Spanish include machine-assisted translations. Original mission names, locations and atlas labels may stay in their source language. Locations are approximate. Chapter reviews are editorial recommendations and can include activities still available later. Progress measures the guide, not in-game completion. Verify deadlines in your journal and keep a separate save. No third-party map tiles or player data are included. If you already have both standalone companion projects installed as sibling directories named `gta6-map-data` and `dawnwalker-companion`, run `npm run local`. This starts a launcher linking to the separate apps on ports 8080 and 4747. Keep those services private. Their content, translations and progress are independent.
 
 ## Development
 
@@ -42,7 +42,7 @@ These unofficial checklists draw on our local playthrough notes. The following e
 
 The public chart plots the current reference, a straight line from the previous stop and numbered side stops when coordinates are available. Use the destination selector for overlapping markers. Drag to pan, pinch to zoom, or use the zoom buttons and arrow keys. Coordinates use separate atlas units for each game. A reference is not a verified mission trigger. The opening Dawnwalker markers fall on the atlas margin.
 
-For a detailed background, use tiles you are authorized to use. Run one of these commands with Node 22 or later from your private checkout. Keep output files outside any public folder.
+For a detailed background, use tiles you are authorized to use. Run one of these commands with Node 22 or later from your local checkout. Keep output files outside any public folder.
 
 ```sh
 node pack-map.mjs vale /path/to/tiles ~/Vale.nqlmap
@@ -62,3 +62,11 @@ On the live site choose a layer and tap a marker to review nearby entries. Marki
 ### Leonida discoveries
 
 Use **Easter eggs** for isolated sightings, **Clues** for references tied to other activities, and **Mysteries** for a guided sequence. This is an editorial classification of the current atlas. Some clues have no complete guide. Routes appear at their suggested chapter and show one step at a time. The active purple marker follows that step when a reference exists. Expand the preparation section before starting. Completing a mystery does not check off a side quest or a map visit. Export the campaign to carry all three records to another device.
+
+## Games and attribution
+
+No Quest Left is an independent fan project. The official game sites are [Grand Theft Auto VI by Rockstar Games](https://www.rockstargames.com/VI) and [The Blood of Dawnwalker by Rebel Wolves and Bandai Namco](https://www.bandainamcoent.com/games/dawnwalker).
+
+Community sources include [Gator Map](https://gatormap.com/), [Dawnwalker Game Guide](https://dawnwalkergameguide.wiki/map) and [Dawnwalker.org](https://dawnwalker.org/maps/vale-sangora). The engine’s MIT license does not cover third-party artwork, map layers, icons or guide materials. Redistribution permissions for those materials remain unverified. Check the terms of each source before reuse. For attribution corrections or removal requests, contact noquestleft@gmail.com.
+
+See [game packs and installation](https://github.com/noquestleft/game-packs) and [map assets](https://github.com/noquestleft/assets) for the original local companions.

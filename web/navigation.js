@@ -285,7 +285,7 @@ function navigation(game, key, redraw) {
             {
               id: "stop-" + current.id + "-" + id,
               visit: id,
-              title,
+              title: game.stopLabels?.[current.id]?.[id] ?? title,
               point: row.slice(3),
             },
           ]
@@ -982,6 +982,10 @@ function navigation(game, key, redraw) {
       : tiles
         ? t.localMap
         : t.schematic;
+    el("official").href = dw
+      ? "https://www.bandainamcoent.com/games/dawnwalker"
+      : "https://www.rockstargames.com/VI";
+    el("official").textContent = t.official;
     el("sourceMap").href = dw
       ? "https://dawnwalkergameguide.wiki/map?marker=" +
         encodeURIComponent(step.marker)

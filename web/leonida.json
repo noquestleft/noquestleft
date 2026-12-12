@@ -2465,5 +2465,1985 @@
     "easter-egg-223",
     "easter-egg-227",
     "hidden-package-022"
-  ]
+  ],
+  "translations": {
+    "en": {
+      "steps": {
+        "1-1": {
+          "instruction": "Follow Lucia through Hamlet prison until she meets the counselor. The next scenes alternate between the interview and her memories."
+        },
+        "1-2": {
+          "instruction": "Help Jason make a delivery in the Keys. Find the packages in the water, then use the binoculars at camp to spot Donnie. Check the optional objective for Brian’s cash before boarding the seaplane."
+        },
+        "1-3": {
+          "instruction": "Brian sends Jason to Chuck’s shop to buy a long gun. Stop at Jason’s house on the way to make repairs and pick up both books."
+        },
+        "1-4": {
+          "instruction": "Take Ganado to Coastal Auto Care. Talk to Joey outside, get in the car and check the workshop menu for painting and engine repairs."
+        },
+        "1-5": {
+          "instruction": "Jason goes to Moonstone Boutique to collect rent from Brian. Look for orders in the store and track delivery to the warehouse."
+        },
+        "1-6": {
+          "instruction": "Find Cal at the fishing spot next to the bridge and follow him to Hamlet to resolve Brian's request."
+        },
+        "1-7": {
+          "instruction": "Meet Brian and visit Mandy. Go in with her and check out the repairs in each room of the house."
+        },
+        "1-8": {
+          "instruction": "Brian and Cal need help locating a broker. The radar station is a reference for the route."
+        },
+        "1-9": {
+          "instruction": "Visit the Kenton store and follow the boat departure. The mission features the search for submerged objects."
+        },
+        "1-10": {
+          "instruction": "Find Cal at Jason's house. Get the drink from the kitchen and help arrange the furniture."
+        },
+        "1-11": {
+          "instruction": "Wait for Lucia's call and drive to Hamlet penitentiary to pick her up."
+        },
+        "1-12": {
+          "instruction": "Meet Lucia at the Fleeca branch in Key Lento to open an account and try mobile banking."
+        },
+        "1-13": {
+          "instruction": "Find Donnie’s package. Go to the west side of Hamlet and follow the in-game signal to the fishing spot."
+        },
+        "1-14": {
+          "instruction": "Reúna-se com Cal e Donnie na marina de Brian para outra entrega. The visit to the balcony is for later."
+        },
+        "1-15": {
+          "instruction": "Atenda à chamada de Brian e encontre Donnie em Sherwin Boatworks. You will deal with the motorcyclists."
+        },
+        "1-16": {
+          "instruction": "Meet the group at the Rusty Anchor in Key Lento and order a drink to start the outing with Mattia."
+        },
+        "1-17": {
+          "instruction": "Brian asks Jason to meet with the Kingfishers. Go to Brian's marker and follow the group."
+        },
+        "1-18": {
+          "instruction": "Go to Donnie's trailer in Key Lento. Check the trunk of the red car while it is still accessible."
+        },
+        "1-19": {
+          "instruction": "Return to Jason's house and talk to Lucia. Follow the meeting with Cal."
+        },
+        "1-20": {
+          "instruction": "Jason and Lucia accept a pickup service. Find Lucia on the beach south of Key Lento. The visitor center is a reference point on the route."
+        },
+        "1-21": {
+          "instruction": "Return to the house in Key Lento and look for Jason's hiding place. Check the indicated item before leaving."
+        },
+        "1-22": {
+          "instruction": "As Lucia, ask for information at the hospital reception. Go up to the infirmary and follow the signs to Jason's room."
+        },
+        "2-1": {
+          "instruction": "In the Starlet Motel room, examine the bag and inspect both objects before continuing."
+        },
+        "2-2": {
+          "instruction": "Lucia needs to remove the ambulance from the motel. Get behind the wheel and follow the indicated destination."
+        },
+        "2-3": {
+          "instruction": "Leave the motel and go to the Alpha convenience store to buy supplies."
+        },
+        "2-4": {
+          "instruction": "Lucia meets a new company in Port Gellhorn. Delights is one of the places linked to the meeting."
+        },
+        "2-5": {
+          "instruction": "Take a vehicle to Moses' workshop and talk to him to learn about the car opening tool."
+        },
+        "2-6": {
+          "instruction": "Moses asks for a Crawler. Locate the vehicle in Port Gellhorn and make delivery."
+        },
+        "2-7": {
+          "instruction": "Wait for Dunk's call. As Lucia, meet him in the trailer for duo work."
+        },
+        "2-8": {
+          "instruction": "Follow Jason and Lucia to Hank’s Waffles in Port Gellhorn for breakfast."
+        },
+        "2-9": {
+          "instruction": "Meet Jason and Lucia at the motel to talk about next steps."
+        },
+        "2-10": {
+          "instruction": "Vicki asks Delights for help. Go to the nightclub and follow the objective with the character who started the mission."
+        },
+        "2-11": {
+          "instruction": "Return to the Starlet Motel room and interact with the bathroom door when you are ready to move forward."
+        },
+        "3-1": {
+          "instruction": "After Dre'Quan's call, look for the Jack of Hearts side entrance to find him."
+        },
+        "3-2": {
+          "instruction": "Go up to Jack of Hearts' studio. Wait for Dre’Quan to finish recording and follow the delivery."
+        },
+        "3-3": {
+          "instruction": "After Brian's invitation, look for the clothes bag in the room of the Bayside apartment and get ready for dinner."
+        },
+        "3-4": {
+          "instruction": "Look for the bag in the apartment closet and take the piece to the antiques store in Capri for evaluation."
+        },
+        "3-5": {
+          "instruction": "As Lucia, meet Mia and follow her tour of the property in Hamlet. Check the rooms before returning to the entrance."
+        },
+        "3-6": {
+          "instruction": "Look for the Caminos Associates office in Hamlet and follow Lucia's work."
+        },
+        "3-7": {
+          "instruction": "As Jason, go to Tyrone's apartment in La Perle and knock on the door to ask about work."
+        },
+        "3-8": {
+          "instruction": "Look for clues about Charles in Rockridge. Examine the apartment and listen to what the neighbor has to say."
+        },
+        "3-9": {
+          "instruction": "As Lucia, locate the Schafter V12 under the cover and take the vehicle to Leonida Auto World."
+        },
+        "3-10": {
+          "instruction": "Meet Dre’Quan at Jack of Hearts to watch Real Dimez perform."
+        },
+        "3-11": {
+          "instruction": "Look for Boobie at the club and take the wheel to take him to his appointments."
+        },
+        "3-12": {
+          "instruction": "Take the car to Raul. The boarding stage is in the south of Ocean Beach."
+        },
+        "3-13": {
+          "instruction": "Return to the Bayside apartment with Jason and Lucia. Examine the door and follow the objectives to retrieve the bags."
+        },
+        "3-14": {
+          "instruction": "The approach depends on the character. With Lucia, look for Raul at the Courtyard Bar. With Jason, find Karim near the La Perle docks."
+        },
+        "3-15": {
+          "instruction": "Raul wants to find the pair. Look for the intercom near Vice Vinyl and follow the visit to the place."
+        },
+        "3-16": {
+          "instruction": "Go to the Hathaway Apartments in Ocean Beach and look for the Zorruso commissioned by Randy."
+        },
+        "3-17": {
+          "instruction": "Meet the group outside the bank in Tequesta to prepare the hit."
+        },
+        "3-18": {
+          "instruction": "Look for Nicole in Waning Sands. Follow Jason around the house and check out the indicated room."
+        },
+        "3-19": {
+          "instruction": "As Jason, find Dre'Quan outside the club to help you."
+        },
+        "3-20": {
+          "instruction": "Find Brian in Hamlet. Then, follow the loading at the airfield and help load the boxes into the truck."
+        },
+        "3-21": {
+          "instruction": "As Lucia, go to Sloppy Molly’s in Watson Bay and meet Andrea before heading to the event."
+        },
+        "3-22": {
+          "instruction": "Talk to Nicole in Stockyard and follow her training for her next job."
+        },
+        "3-23": {
+          "instruction": "Meet Dre’Quan in Crosstown to participate in a music video shoot."
+        },
+        "3-24": {
+          "instruction": "Return to Bayside when Boobie gets in touch. The service's next stop is in Rockridge."
+        },
+        "3-25": {
+          "instruction": "Meet Karim in the Stockyard to take care of some more heist preparation."
+        },
+        "3-26": {
+          "instruction": "Complete the preparations, gather the team and wait for Karim's signal at the bank."
+        },
+        "4-1": {
+          "instruction": "Leave your Bayside apartment and hand over your car to the Y Hotel concierge. Look for Valentina at reception."
+        },
+        "4-2": {
+          "instruction": "Pick up the phone in the hotel suite and follow Lucia's memory. Observe the controls next to the radio."
+        },
+        "4-3": {
+          "instruction": "Talk to Santino in the hotel lobby and visit the dealership to choose your car."
+        },
+        "4-4": {
+          "instruction": "Go to the law office in Downtown. Speak to reception before going up to see Abe."
+        },
+        "4-5": {
+          "instruction": "Follow Andrés' security service. The route passes by the airport, Little Cuba and the Megamundo building."
+        },
+        "4-6": {
+          "instruction": "Collect the device from the warehouse and deliver it to Raul's boat. The Ajax academy is another stop on this mission."
+        },
+        "4-7": {
+          "instruction": "Accept Dre’Quan’s invitation in Tequesta. Go up to the terrace and use Lucia's camera to photograph the Dimez."
+        },
+        "4-8": {
+          "instruction": "As Lucia, find Raul in the planning room. At Ajax Gym, look for Nate on the weight bench floor."
+        },
+        "4-9": {
+          "instruction": "Look for Dre’Quan in Washington Beach to deal with a club owner. In the garage, follow the ramps to the roof."
+        },
+        "4-10": {
+          "instruction": "Talk to Nate at Muscle Beach. When he asks, get the bag from the trunk."
+        },
+        "4-11": {
+          "instruction": "Look for Francisco at Ajax Gym to accompany you to an arrangement with a director."
+        },
+        "4-12": {
+          "instruction": "Find Raul in the planning room in Stockyard. The service takes the pair to a motel in Tequesta."
+        },
+        "4-13": {
+          "instruction": "As Jason, look for the staff entrance at the airport's north gate and watch them work on the luggage."
+        },
+        "4-14": {
+          "instruction": "Meet Andrés on Starfish Island and join security at the club."
+        },
+        "4-15": {
+          "instruction": "Find Dre’Quan to search for blackmail material. The stage at the Starfish Island mansion takes place at night."
+        },
+        "4-16": {
+          "instruction": "Find Kordell in Salton and see the water department front desk for information."
+        },
+        "4-17": {
+          "instruction": "Find Andrés at Megamundo headquarters to help you. Follow the commands on the rails stage."
+        },
+        "4-18": {
+          "instruction": "Meet Dre’Quan at Club VYB in Washington Beach to prepare for the performance."
+        },
+        "4-19": {
+          "instruction": "As Jason, find Karim at Ocean Beach. Use the drone to track surveillance targets."
+        },
+        "4-20": {
+          "instruction": "Find Andrea and follow the undercover operation. At the office, check the indicated terminals."
+        },
+        "4-21": {
+          "instruction": "As Lucia, meet Kordell at the Ajax Gym and watch the team train."
+        },
+        "4-22": {
+          "instruction": "Search the hangars north of the airport and locate the catering truck."
+        },
+        "4-23": {
+          "instruction": "Meet in the planning room in Stockyard to begin airport operations."
+        },
+        "4-24": {
+          "instruction": "Stop by the Y Hotel reception and collect the letter. Afterwards, visit Raul's boat at the marina."
+        },
+        "4-25": {
+          "instruction": "Meet Andrea at Aqua Stadium for the service that closes this part of the campaign."
+        },
+        "5-1": {
+          "instruction": "Change clothes on the rooftop and meet up with the group near the elevators for the aerial inspection."
+        },
+        "5-2": {
+          "instruction": "On the rooftop, meet Giorgio at the spa near the gym. Follow him to the office."
+        },
+        "5-3": {
+          "instruction": "Talk to Kat and Mattia at the penthouse. The response in the elevator decides whether you participate in the car ride."
+        },
+        "5-4": {
+          "instruction": "Find Vinny near the rooftop pool and follow the search for the merchandise."
+        },
+        "5-5": {
+          "instruction": "Look for Vinny on the top floor of the penthouse. Accompany the active character during charge recovery."
+        },
+        "5-6": {
+          "instruction": "Go to Abe's office after agreeing on the rate. Before proceeding through the door, check the activities you want to complete."
+        },
+        "5-7": {
+          "instruction": "The mission starts in sequence. Follow the active character through the hangar and rooftop. Cal's house is a reference point on the subsequent route."
+        }
+      },
+      "tasks": {
+        "cash-trailer": {
+          "title": "Brian's Money",
+          "detail": "At the campsite, look for the money in the trailer before boarding the seaplane."
+        },
+        "repairs": {
+          "title": "Home repairs",
+          "detail": "Fix the stairs, handrail, roof and bedroom wall. Paint the wall before picking up Lucia."
+        },
+        "rum": {
+          "title": "Get Shirley's Rum",
+          "detail": "Talk to Shirley next to Jason's house."
+        },
+        "scooter": {
+          "title": "Steal the Scooter",
+          "detail": "Return to Shirley after the first order."
+        },
+        "groceries": {
+          "title": "Pick Up Groceries",
+          "detail": "After Feng Shui, buy three marked items at Mini Mart and take the bag home."
+        },
+        "flowers": {
+          "title": "Buy Flowers",
+          "detail": "After Feng Shui, look for the stall in the south of Key Lento."
+        },
+        "necklace": {
+          "title": "Buy Lucia a Necklace",
+          "detail": "With Jason, visit the jewelry store."
+        },
+        "haircut": {
+          "title": "Get The Chop",
+          "detail": "Stop by the barbershop with Jason."
+        },
+        "andy-clothes": {
+          "title": "Get Lucia's Clothes",
+          "detail": "After Feng Shui, answer the unknown call. At Manatee’s Rest, ask for Andy and leave your clothes in the trunk until the prison."
+        },
+        "side-search-the-dive-sites": {
+          "title": "Search the Dive Sites · first three shipwrecks",
+          "detail": "After Island Dreams, look for the first three purple chests. Check out the sets on Kenton's menu."
+        },
+        "side-check-in-with-kenton": {
+          "title": "Check in with Kenton",
+          "detail": "After all three sets, return to Kenton's store with Jason."
+        },
+        "side-catch-a-bigger-fish": {
+          "title": "Catch a Bigger Fish",
+          "detail": "After Feng Shui, play as Jason, read Cal’s challenge and head to Gambit Bay."
+        },
+        "side-the-final-flush": {
+          "title": "The Final Flush",
+          "detail": "In the evening, look for the contact at the restaurant."
+        },
+        "side-skunk-apeology-101": {
+          "title": "Skunk Apeology 101",
+          "detail": "Read the poster at the bar in Hamlet and call Kirk at night."
+        },
+        "side-search-for-tree-effigies": {
+          "title": "Search for Tree Effigies",
+          "detail": "Follow Kirk's tracks in the trees."
+        },
+        "balcony": {
+          "title": "Meditate with Lucia",
+          "detail": "Return to the porch in the morning."
+        },
+        "side-find-the-lost-drugs": {
+          "title": "Find the Lost Drugs",
+          "detail": "Play as Jason and check Donnie and Brian’s task."
+        },
+        "side-scarlet-sun": {
+          "title": "Scarlet Sun",
+          "detail": "Look for the fortune teller's tent. She can change location."
+        },
+        "yacht-glasses": {
+          "title": "Glasses for Lucia",
+          "detail": "Talk to the couple on the middle deck before leaving the yacht."
+        },
+        "clockout": {
+          "title": "Clock Out",
+          "detail": "Prioritize the call and check the time."
+        },
+        "bell": {
+          "title": "Ring the Bell!",
+          "detail": "Read Cal's message before Swamped."
+        },
+        "side-retest-freddies-defenses": {
+          "title": "Retest Freddie's Defenses",
+          "detail": "Enter the complex and wait for Freddie's new message. It could take days."
+        },
+        "revolver": {
+          "title": "Donnie's unique revolver",
+          "detail": "Open the trunk of the red car and collect the H&L .38 before destroying the vehicle."
+        },
+        "side-donnies-lost-drugs": {
+          "title": "Donnie's Lost Drugs",
+          "detail": "Check with Brian for Donnie's follow-up request."
+        },
+        "mandy": {
+          "title": "Cigar box",
+          "detail": "After Pipework, look for the box on Mandy’s lawn before leaving the Keys."
+        },
+        "reading": {
+          "title": "House readings",
+          "detail": "Review books and magazines about the furniture in the house before starting Tourist Trap."
+        },
+        "savings": {
+          "title": "Keys money and garage",
+          "detail": "Check your stash and transfer any money you want to keep to Family Savings. The garage does not carry over to the next chapter."
+        },
+        "enduro": {
+          "title": "Dinka Enduro",
+          "detail": "Use Jason's motorbike while the first garage is accessible."
+        },
+        "kayak": {
+          "title": "Crest Kayak",
+          "detail": "Try kayaking while you have access to the Key Lento house."
+        },
+        "ganado": {
+          "title": "Ganado Retro Build",
+          "detail": "Check out Ganado's unique setup before the chapter change."
+        },
+        "andy-jacket": {
+          "title": "Andy's jacket",
+          "detail": "When leaving the house, get to Andy's car without being seen. Make a separate save before Tourist Trap, when you can still explore freely."
+        },
+        "side-pick-up-a-gun": {
+          "title": "Pick Up a Gun",
+          "detail": "After Girls’ Trip, check out Lucia’s order at Gellhorn Outfitters."
+        },
+        "side-check-out-mckittrick-farm": {
+          "title": "Check Out McKittrick Farm",
+          "detail": "Read the advertisement outside the motel reception desk and call Kyle."
+        },
+        "side-gellhorns-missing-tourists": {
+          "title": "Gellhorn's Missing Tourists",
+          "detail": "Examine the poster in Linda's office."
+        },
+        "side-new-look": {
+          "title": "New Look",
+          "detail": "After Girls’ Trip, get a hairstyle at the Port Gellhorn salon."
+        },
+        "side-how-do-i-look": {
+          "title": "How Do I Look?",
+          "detail": "Return to the motel with the new look."
+        },
+        "side-behind-on-payments": {
+          "title": "Behind on Payments",
+          "detail": "With Lucia, check the order attached to the necklace before leaving the motel."
+        },
+        "ambulance": {
+          "title": "Ambulance Chaser",
+          "detail": "Remove the ambulance from the motel before starting Slam Dunk."
+        },
+        "side-collect-chemicals-for-kyle": {
+          "title": "Collect Chemicals for Kyle",
+          "detail": "Check Kyle's message and return to the farm."
+        },
+        "side-steal-vehicles-for-moses": {
+          "title": "Steal Vehicles for Moses",
+          "detail": "Check the order list in Moses' contact details."
+        },
+        "side-ufo-abduction": {
+          "title": "UFO Abduction",
+          "detail": "After 10pm, examine the abandoned car and follow the trail."
+        },
+        "side-defeat-satan": {
+          "title": "Defeat Satan",
+          "detail": "Look for the garage open between 10pm and 1am in Port Gellhorn."
+        },
+        "side-help-kirk-find-mr-mangrove": {
+          "title": "Help Kirk Find Mr. Mangrove",
+          "detail": "In the evening, check out Kirk's last call."
+        },
+        "side-collect-moses-gift": {
+          "title": "Collect Moses' Gift",
+          "detail": "After the deliveries, check out Moses' message."
+        },
+        "side-missing-persons": {
+          "title": "Missing Persons",
+          "detail": "Return alone to the shed in front of Moses' shop."
+        },
+        "side-manhunt-hyde-island": {
+          "title": "Manhunt (Hyde Island)",
+          "detail": "Check out the meeting in Hyde Island."
+        },
+        "side-find-cars-for-wyman": {
+          "title": "Find Cars for Wyman",
+          "detail": "Check Wyman's order at the motel."
+        },
+        "veteran": {
+          "title": "Veteran Hunted",
+          "detail": "Use Jason alone after Coffee Break."
+        },
+        "side-thrillbillies": {
+          "title": "Thrillbillies",
+          "detail": "Visit the mud club and look for Billy."
+        },
+        "side-twist-wrist-smash-grab": {
+          "title": "Twist Wrist, Smash, Grab",
+          "detail": "Wait for Billy's invitation after the club visit."
+        },
+        "side-hit-avery-pawn": {
+          "title": "Hit Avery Pawn",
+          "detail": "Check out Lucia's order at Avery Pawn."
+        },
+        "side-hit-kingpin-bowling": {
+          "title": "Hit Kingpin Bowling",
+          "detail": "With Lucia, follow the order at the bowling alley."
+        },
+        "side-impounded-vehicle": {
+          "title": "Impounded Vehicle",
+          "detail": "After Coffee Break, follow the green car near Port Gellhorn Police Station."
+        },
+        "side-brets-hunting-decks": {
+          "title": "Bret's Hunting Decks",
+          "detail": "Use the journal areas for each of the 15 decks. The reference is the delivery point."
+        },
+        "vicki": {
+          "title": "Vicki Letter",
+          "detail": "Check out the Starlet Motel reception bathroom."
+        },
+        "bryson": {
+          "title": "Bryson Powers Letter",
+          "detail": "Look for the letter in the motel laundry room."
+        },
+        "victor": {
+          "title": "Letter Victor Maravilla",
+          "detail": "Look for the letter on the refrigerator in the motel kitchen."
+        },
+        "motel-reads": {
+          "title": "Reading and chores at the motel",
+          "detail": "Please review room printouts and orders still active in Port Gellhorn before using the bathroom door."
+        },
+        "side-join-a-street-race": {
+          "title": "Join the Street Race",
+          "detail": "After Dealer’s Choice, follow the SMS to the Salton race."
+        },
+        "side-get-your-wheels": {
+          "title": "Get Your Wheels",
+          "detail": "After Dealer’s Choice, open Scooter Bros in Bayside and check the cost to recover the vehicle."
+        },
+        "statue": {
+          "title": "Halifax Statue",
+          "detail": "To open the sequel to Dubious Provenance, keep the statue in the first part. Save before choosing."
+        },
+        "side-buddy": {
+          "title": "Buddy?",
+          "detail": "Return to the farm when Kyle gets in touch."
+        },
+        "side-yasmanis-jewelry-jobs": {
+          "title": "Yasmani's Jewelry Jobs",
+          "detail": "Check out Yasmani's first list."
+        },
+        "side-yasmanis-atm-jobs": {
+          "title": "Yasmani's ATM Jobs",
+          "detail": "Check the cashiers on the list before changing services."
+        },
+        "side-bumper-to-bumper": {
+          "title": "Bumper to Bumper",
+          "detail": "With Jason, check out Yago's invitation in the afternoon or evening."
+        },
+        "side-yasmanis-payday-loans-jobs": {
+          "title": "Yasmani's Payday Loans Jobs",
+          "detail": "Consult the list of finance companies."
+        },
+        "side-take-out-kitty-litter": {
+          "title": "Take Out Kitty Litter",
+          "detail": "Check out the laboratories recommended by Tyrone."
+        },
+        "side-spin-on-this": {
+          "title": "Spin On This",
+          "detail": "Return to Tyrone after the labs."
+        },
+        "side-dunks-robbery-tips": {
+          "title": "Dunk's Robbery Tips",
+          "detail": "Check out the tips that Dunk sent on his cell phone."
+        },
+        "side-maritime-disputes": {
+          "title": "Maritime Disputes",
+          "detail": "When Kenton calls again, go to the store with Jason."
+        },
+        "side-the-unknown-stuntman": {
+          "title": "The Unknown Stuntman",
+          "detail": "Read the poster in the Bayside lobby and visit the park in south Ocean Beach."
+        },
+        "side-kenton-remaining": {
+          "title": "Search the Dive Sites · Complete all seven shipwrecks",
+          "detail": "Complete all seven sets and check Kenton's counter."
+        },
+        "side-climbing-the-cellerichain": {
+          "title": "Climbing the Cellerichain",
+          "detail": "Wait for Andy's SMS with the address in Belville and make the three deliveries with Lucia."
+        },
+        "side-pay-the-cellerica-fee": {
+          "title": "Pay the Cellerica Fee",
+          "detail": "With Lucia, check the fee charge."
+        },
+        "side-sisters-of-the-sea": {
+          "title": "Sisters of the Sea",
+          "detail": "Look for the protest in the oceanarium. Return at night for the night stage."
+        },
+        "side-peach": {
+          "title": "Peach!",
+          "detail": "With Lucia, wait for Andy's SMS and sit on the bench in Belville."
+        },
+        "side-bring-out-the-chimp": {
+          "title": "Bring Out the Chimp",
+          "detail": "Take the boat trip after dark."
+        },
+        "side-trial-by-tire": {
+          "title": "Trial by Tire",
+          "detail": "Find your AudaCity engineer."
+        },
+        "side-read-the-label": {
+          "title": "Read the Label",
+          "detail": "With Lucia, wait for Cecilia to contact you and look for the van in La Perle."
+        },
+        "side-president-russos-bunkers": {
+          "title": "President Russo's Bunkers",
+          "detail": "Look for Jose by the memorial."
+        },
+        "side-puff-puff-pass": {
+          "title": "Puff Puff Pass",
+          "detail": "With Lucia, go to the meeting at the warehouse."
+        },
+        "side-by-invitation-only": {
+          "title": "By Invitation Only",
+          "detail": "On Capri, look for the golden artist near the Bean Machine. The activity begins when the local police arrest the character."
+        },
+        "side-quit-your-job-sell-your-house": {
+          "title": "Quit Your Job, Sell Your House",
+          "detail": "Fulfill Papa Audacity's request."
+        },
+        "yago": {
+          "title": "Race Against Yago",
+          "detail": "Respond to the invitation immediately."
+        },
+        "side-steal-the-gold-blammer": {
+          "title": "Steal the Gold Blammer",
+          "detail": "Check the offer before continuing Yasmani's work."
+        },
+        "side-twin-flames": {
+          "title": "Twin Flames",
+          "detail": "Check out the protesters' new request."
+        },
+        "side-audacity-stunts": {
+          "title": "AudaCity Stunts",
+          "detail": "Check out AudaCity's list of stunts."
+        },
+        "side-yasmanis-bank-jobs": {
+          "title": "Yasmani's Bank Jobs",
+          "detail": "Check the list of banks with Yasmani."
+        },
+        "side-randys-wish-list": {
+          "title": "Randy's Wish List",
+          "detail": "Check out Randy's list. Look for the Banshee during the day."
+        },
+        "side-dodo-rise": {
+          "title": "Dodo, Rise!",
+          "detail": "Find the contact after group actions."
+        },
+        "side-steal-the-coquette-d10": {
+          "title": "Steal the Coquette D10",
+          "detail": "Check out the model requested by Randy."
+        },
+        "side-dale-mamba": {
+          "title": "Dale Mamba",
+          "detail": "Check out the Mamba GT order."
+        },
+        "side-project-rumba": {
+          "title": "Project Rumba",
+          "detail": "In the Big Pine complex, return to the control room and use the second button."
+        },
+        "side-mall-rats": {
+          "title": "Mall Rats",
+          "detail": "After Billy's phone call, go alone to the back of the Malibu in Ocean Beach."
+        },
+        "side-mansion-thrax": {
+          "title": "Mansion Thrax",
+          "detail": "See message about Thrax."
+        },
+        "side-brother-to-brother": {
+          "title": "Brother to Brother",
+          "detail": "After the message, take Jason to the back door of El Rincón Notorio."
+        },
+        "side-the-impaler": {
+          "title": "The Impaler",
+          "detail": "Look for Billy's package."
+        },
+        "side-delivery-day": {
+          "title": "Delivery Day",
+          "detail": "Meet Randy after the orders."
+        },
+        "side-no-paws-clause": {
+          "title": "No Paws Clause",
+          "detail": "In Crosstown, look for the man in the fox costume at night, between 9pm and 4am. Offer a ride."
+        },
+        "side-catching-a-whale": {
+          "title": "Catching a Whale",
+          "detail": "Wait for roll call at Waning Sands after the stunts."
+        },
+        "side-hometown-heroes": {
+          "title": "Hometown Heroes",
+          "detail": "Return to Billy after the Impaler service."
+        },
+        "side-collect-the-tempesta": {
+          "title": "Collect the Tempesta",
+          "detail": "After Randy's call, look for the marked garage in Balsero. Choose to register the Tempesta to keep it."
+        },
+        "monty": {
+          "title": "Monty's pistol",
+          "detail": "In the photo room, examine the floor and pick up the 1992 pistol before leaving."
+        },
+        "gil": {
+          "title": "Kalinga .50 from Gil",
+          "detail": "In vault training with Lucia, continue practicing after the mandatory objective. Open the safe and remove the weapon before ending the session."
+        },
+        "side-the-audacity": {
+          "title": "The Audacity",
+          "detail": "Wait about a day for the invitation in Tequesta."
+        },
+        "red-bag": {
+          "title": "Boobie's red bag",
+          "detail": "In Bricked Up, grab the bag at the end of the table before leaving the room."
+        },
+        "halifax": {
+          "title": "Continuation of Dubious Provenance",
+          "detail": "If you saved the statue, make the optional connection and complete the following jobs before the strike."
+        },
+        "growler": {
+          "title": "Vanessa's Pink Pfister Growler",
+          "detail": "In the Bayside apartment, check the laptop. Stop by Auntie’s Place for the clue and pick up the car at the Del Rio Boulevard garage before The Cartel Heist."
+        },
+        "bayside": {
+          "title": "Apartment Readings",
+          "detail": "Check out both prints in the Bayside apartment while the interior is accessible."
+        },
+        "shayna": {
+          "title": "Pick Up Shayna",
+          "detail": "After Lawyer Up, go through Hamlet with Lucia."
+        },
+        "side-its-a-date": {
+          "title": "It's a Date!",
+          "detail": "After Heavy Lifting, follow the invitation in Stockyard."
+        },
+        "felipe": {
+          "title": "Bad Driver!",
+          "detail": "Make a save before making the decision."
+        },
+        "eddie": {
+          "title": "Attend Eddie Acosta's Party",
+          "detail": "Visit the Y Hotel pool. After the SMS, go alone to Heathcliff Heights."
+        },
+        "impaler": {
+          "title": "Collect Felipe's Gift",
+          "detail": "Check Felipe's message and the car at the indicated point."
+        },
+        "side-drequans-gift": {
+          "title": "Dre'Quan's Gift",
+          "detail": "A few days after Photo/Shoot, check the message and look for the bike in the alley behind the workshop in La Perle. Prefer to stay with her."
+        },
+        "side-the-last-mile-passing-the-torch": {
+          "title": "The Last Mile: Passing the Torch",
+          "detail": "After Pete's call, meet him and Jason in the hangar."
+        },
+        "side-the-last-mile-backseat-pilot": {
+          "title": "The Last Mile: Backseat Pilot",
+          "detail": "With Jason, set aside about two game hours for the seven deliveries."
+        },
+        "side-petes-deliveries-southpoint-airfield": {
+          "title": "Pete's Deliveries: Southpoint Airfield",
+          "detail": "With Jason, finish deliveries before 8pm."
+        },
+        "side-petes-deliveries-avery-allen-co": {
+          "title": "Pete's Deliveries: Avery Allen & Co.",
+          "detail": "With Jason, complete before 2pm."
+        },
+        "side-deliver-packages": {
+          "title": "Delivery Packages",
+          "detail": "After the previous two deliveries, wait for Pete's message. With Jason, complete before 8am."
+        },
+        "side-thats-where-the-money-is": {
+          "title": "That's Where the Money Is",
+          "detail": "After VCIA Takedown, check out Yasmani's message and wait in the cafe."
+        },
+        "side-tail-the-security-van": {
+          "title": "Tail the Security Van",
+          "detail": "The tip has a deadline. Check the message as soon as it arrives."
+        },
+        "francisco": {
+          "title": "Francisco's LMG-6",
+          "detail": "In Jason's step, examine the ground next to the crashed truck. Grab the gun before entering Andrea's van."
+        },
+        "squalo": {
+          "title": "Shitzu Squalo Speedboat",
+          "detail": "Experience the watercraft in Washington Beach during Chapter 4."
+        },
+        "mattia": {
+          "title": "Optional route with Mattia",
+          "detail": "In the elevator, agree to accompany Mattia."
+        },
+        "end-save": {
+          "title": "Save for incompatible choices",
+          "detail": "Check the objectives you want to achieve and make a separate manual save before confirming entry to Abe's office. Choose to postpone if there is still something missing."
+        }
+      },
+      "mysteries": {
+        "signal": {
+          "title": "The tower signal",
+          "note": "Long route · reserve a save before starting. Use Jason. Avoid fast travel, character switching, arrest, or death during the sequence. If you lose game progress, reset the playlist. The chapter is a suggestion, with no confirmed unlock.",
+          "steps": [
+            [
+              "Key Lento · Badger R&D tower",
+              "Go up to the room with the LPL and JoySystem posters. Turn on the box behind the door and press the button next to the television. Only leave when the TV shows the Malibu sign."
+            ],
+            [
+              "LPL 1/12 · L",
+              "Downtown Vice City, underneath the elevated junction. Check out the blue “L” inscription. Only activate command D once."
+            ],
+            [
+              "LPL 2/12 · iF",
+              "Balsero, next to the Ron station on the border of South Kelly. Check out the blue “iF” inscription. Only activate command D once."
+            ],
+            [
+              "LPL 3/12 · Ei",
+              "Key Lento, north of the dive shop. Enter the building. It may trigger an alarm. Check out the blue “Hey” inscription. Only activate the command with a dot, once."
+            ],
+            [
+              "LPL 4/12 · S",
+              "Penmarch Isle, small building on the north side. Check out the blue “S” inscription. Only activate command A once."
+            ],
+            [
+              "LPL 5/12 · P",
+              "Crosstown, northeast of Tyrone. Use the outside wall, not the inside panel. Check out the blue “P” inscription. Only activate the command with a dot, once."
+            ],
+            [
+              "LPL 6/12 · A",
+              "Port Gellhorn, two blocks north of Moses' workshop. Use the external lever. Check out the blue “A” inscription. Only activate command A once."
+            ],
+            [
+              "LPL 7/12 · Ss",
+              "East of Hamlet, behind Big Shots. Enter the small building east of the substation. Check out the blue “Ss” inscription. Only activate command A once."
+            ],
+            [
+              "LPL 8/12 · iN",
+              "Gloriana Key Treatment Plant, southeast electrical building. Check out the blue “iN” inscription. Only activate command A once."
+            ],
+            [
+              "LPL 9/12 · G",
+              "West of Hamlet, north of Boone Speedway. Look in the back. Check out the blue “G” inscription. Only activate the command with a dot, once."
+            ],
+            [
+              "LPL 10/12 · Me",
+              "Around Gellhorn Raceway, northwest of Whisler Motorsport. Check out the blue “Me” inscription. Only activate the W command once."
+            ],
+            [
+              "LPL 11/12 · B",
+              "South of Hamlet, west of the thrift store and pawn shop. External panel. Check out the blue “B” inscription. Only activate command D once."
+            ],
+            [
+              "LPL 12/12 · Y",
+              "Northern Mariana County, south of Breakwater Quarry. Check out the blue “Y” inscription. Only activate the W command once. Wait for message U-235. If it doesn't arrive, review the sequence before continuing."
+            ],
+            [
+              "Hamlet · Reactor 2",
+              "After the message, go to the power plant east of Hamlet between 7pm and 6am. Locate the sparks and pull the lever to the left of the Reactor 2 gate. Check the passage before leaving."
+            ]
+          ]
+        },
+        "lights": {
+          "title": "Lights on the road",
+          "note": "Chapter 2 onwards · after 10pm. Search by car in Kelly County. If it doesn't activate, try the other reference on a different night.",
+          "steps": [
+            [
+              "Port Gellhorn surroundings",
+              "Look for a car that is running, with doors open and headlights flashing. Get down when you hear the noise. Use the flashlight and spotlight to follow the clothes across the floor."
+            ],
+            [
+              "End of the trail",
+              "Help the person when you can interact. Try getting into the car again. Keep the name of the character who initiated the encounter."
+            ],
+            [
+              "Next rest",
+              "Sleep with the same character. When the scene changes, cross the room crouched, without running. Read the globe to open the door and solve the light panel. Score when returning to free play."
+            ]
+          ]
+        },
+        "beacon": {
+          "title": "The lighthouse diary",
+          "note": "Visit suggestion · have a boat with diving equipment and binoculars. Try it alone. Save before the last observation, which may be unique.",
+          "steps": [
+            [
+              "Little Hardin Island · northeast Leonard County",
+              "After 10pm, approach the lighthouse. When you hear voices, look up and follow the scene until it ends."
+            ],
+            [
+              "Islet northwest of the lighthouse",
+              "Go to the dilapidated house, preferably between 10pm and 4am. Look for the diary near the old fireplace and read to the end."
+            ],
+            [
+              "Open sea east of the lighthouse",
+              "Take the boat east. When the fog arrives and the engine stops, dive. Look for the object in the small wreck at the bottom. The detector helps in the dark."
+            ],
+            [
+              "Return to the lighthouse",
+              "Save before going up. After 1am, observe the sea to the northeast with binoculars. Book only after witnessing the event."
+            ]
+          ]
+        },
+        "estate": {
+          "title": "Four tickets",
+          "note": "Lake Bonner, near Waning Sands · after midnight. Take the Cut-Off Tool from chapter 3. At each point examine the scene and read the note. If it dawns, come back the next night.",
+          "steps": [
+            [
+              "South end of the condominium",
+              "Look for the clue about the color of the walls. Examine the ticket before leaving."
+            ],
+            [
+              "North garage",
+              "Follow the markings into the garage and read the note about the garden."
+            ],
+            [
+              "Southwest swimming pool",
+              "Go around the house to the back. Examine the note by the pool to unlock the next clue."
+            ],
+            [
+              "Construction site",
+              "Find the yellow container next to the machines. Use the cutting tool on the lock and read the fourth note."
+            ],
+            [
+              "Northwest house",
+              "Save in a separate slot. Enter through the side door of the garage and inspect the notebook on the workbench. If the door is locked, check all four notes. Finish the encounter before checking it off."
+            ]
+          ]
+        },
+        "memorial": {
+          "title": "Jose's clues",
+          "note": "Chapter 3 · Bring a flashlight. The final pin marks the complex, not the exact entrance.",
+          "steps": [
+            [
+              "Downtown · Friends of Freedom",
+              "Look for Jose Bermudez sitting in front of the memorial. Listen to the entire conversation until you receive an address in Little Cuba."
+            ],
+            [
+              "Little Cuba · apartment with Cuban flag",
+              "Climb the stairs on the right. Check out the radio, the painting above it, the projected floor plan, the two photos and the kitchen phone. Listen to the recording and identify the island in the photo."
+            ],
+            [
+              "Sharktooth Island · north slope",
+              "Pass the rise and look for the entrance to the north. Turn on the power on the right. Examine the desk drawer, answer the phone and follow the sound to the radio. Listen to the recordings, see protocol 2 and flip the photo of the safe.",
+              "Entrance 010317 · safe 2975."
+            ],
+            [
+              "Big Pine · complex reference",
+              "Look for a hatch in the trees to the right of the main entrance. Use the keyboard on the tree. Go down, turn on the power on the far left and follow the beeps to the recordings. Go back, go straight, turn right and crouch to the control room. Press the first button and check out the open room.",
+              "Tree keypad · 085355."
+            ]
+          ]
+        },
+        "rumba": {
+          "title": "Project Rumba",
+          "note": "After Jose's Clues · first choose the character who should receive the focus bonus. Save before sitting down. Internal steps do not have separate pins.",
+          "steps": [
+            [
+              "Big Pine · control room",
+              "Return to the panel inside the complex. Press the second illuminated button and go left to the room with the TV. Sit down to get started."
+            ],
+            [
+              "First circuit",
+              "Follow the exit signs until you return to the start. Answer the red phone, go over the counter and interact with the clock. Go to the office, enter through the window, answer and return to the clock."
+            ],
+            [
+              "Reception · door on the right",
+              "Open the keypad door and choose Find the Source on the computer. Head to the lab, answer the phone and return to the clock.",
+              "Door 090607 · President Russo game password 0612."
+            ],
+            [
+              "Last circuit",
+              "In the laboratory, enlarge the photo until the screen changes color and collect the item. Use the watch once more. On your computer, choose Break the Cycle. Go through the red doors and complete the objective to the end of the hallway."
+            ]
+          ]
+        }
+      },
+      "stops": {
+        "1-2": {
+          "landmark-002": "Brian's Marina · reference for the seaplane return."
+        },
+        "1-3": {
+          "safehouse-001": "Jason’s house · Fix the railing, stairs, roof and wall. Then paint the wall.",
+          "magazine-045": "Pick up Orca on the sideboard next to the lamp.",
+          "magazine-041": "Check the dining table for Lethal by Design.",
+          "ammu-nation-006": "Head to Chuck’s shop when you’re done."
+        },
+        "1-14": {
+          "safehouse-001": "Optional return to the balcony after the mission."
+        },
+        "1-20": {
+          "safehouse-001": "Final inspection of the house before the mission."
+        },
+        "1-21": {
+          "magazine-058": "While leaving, look for Passion B.C. in the corner of the counter. Use the description to find the object within the scenario."
+        },
+        "2-11": {
+          "safehouse-003": "Review the Starlet Motel."
+        },
+        "3-15": {
+          "magazine-109": "During Credit Check, look for the book on the table upstairs."
+        },
+        "3-26": {
+          "safehouse-007": "Del Rio Boulevard Garage · check the laptop in the apartment for the code."
+        }
+      }
+    },
+    "es": {
+      "steps": {
+        "1-1": {
+          "instruction": "Acompaña a Lucia por la prisión de Hamlet hasta la entrevista con la consejera. Las escenas alternan entre la entrevista y sus recuerdos."
+        },
+        "1-2": {
+          "instruction": "Ayuda a Jason con una entrega en los Keys. Busca los paquetes en el agua y usa los binoculares en el campamento para localizar a Donnie. Antes de subir al hidroavión, revisa el objetivo opcional del dinero de Brian."
+        },
+        "1-3": {
+          "instruction": "Brian envía a Jason a la tienda de Chuck para comprar un arma larga. De camino, pasa por la casa de Jason para hacer las reparaciones y recoger los dos libros."
+        },
+        "1-4": {
+          "instruction": "Lleve a Ganado a Coastal Auto Care. Habla con Joey afuera, súbete al auto y consulta el menú del taller para ver pintura y reparación de motor."
+        },
+        "1-5": {
+          "instruction": "Jason va a Moonstone Boutique para cobrarle el alquiler a Brian. Busque pedidos en la tienda y realice un seguimiento de la entrega hasta el almacén."
+        },
+        "1-6": {
+          "instruction": "Encuentra a Cal en el lugar de pesca al lado del puente y síguelo hasta Hamlet para resolver la solicitud de Brian."
+        },
+        "1-7": {
+          "instruction": "Conoce a Brian y visita a Mandy. Entra con ella y comprueba las reparaciones de cada estancia de la casa."
+        },
+        "1-8": {
+          "instruction": "Brian y Cal necesitan ayuda para localizar un corredor. La estación de radar es una referencia para la ruta."
+        },
+        "1-9": {
+          "instruction": "Visita la tienda Kenton y sigue la salida del barco. La misión consiste en la búsqueda de objetos sumergidos."
+        },
+        "1-10": {
+          "instruction": "Encuentra a Cal en la casa de Jason. Consigue la bebida de la cocina y ayuda a arreglar los muebles."
+        },
+        "1-11": {
+          "instruction": "Espera la llamada de Lucia y conduce hasta la penitenciaría de Hamlet para recogerla."
+        },
+        "1-12": {
+          "instruction": "Reúnete con Lucia en la sucursal de Fleeca en Key Lento para abrir la cuenta y conocer el banco en tu celular."
+        },
+        "1-13": {
+          "instruction": "Busque el paquete de Donnie. Ve al lado oeste de Hamlet y sigue las señales del juego hasta el lugar de pesca."
+        },
+        "1-14": {
+          "instruction": "Reúnete con Cal y Donnie en el puerto deportivo de Brian para otra entrega. La visita al balcón queda para más tarde."
+        },
+        "1-15": {
+          "instruction": "Responde la llamada de Brian y reúnete con Donnie en Sherwin Boatworks. Te ocuparás de los motociclistas."
+        },
+        "1-16": {
+          "instruction": "Reúnete con el grupo en Rusty Anchor en Key Lento y pide una bebida para comenzar tu excursión con Mattia."
+        },
+        "1-17": {
+          "instruction": "Brian le pide a Jason que se reúna con los Kingfishers. Ve al marcador de Brian y sigue al grupo."
+        },
+        "1-18": {
+          "instruction": "Ve al tráiler de Donnie en Key Lento. Revisa el maletero del coche rojo mientras aún sea accesible."
+        },
+        "1-19": {
+          "instruction": "Regresa a la casa de Jason y habla con Lucia. Sigue la reunión con Cal."
+        },
+        "1-20": {
+          "instruction": "Jason y Lucia aceptan un servicio de recogida. Encuentra a Lucia en la playa al sur de Key Lento. El centro de visitantes es un punto de referencia en la ruta."
+        },
+        "1-21": {
+          "instruction": "Regresa a la casa en Key Lento y busca el escondite de Jason. Verifique el elemento indicado antes de partir."
+        },
+        "1-22": {
+          "instruction": "Como Lucia, pide información en la recepción del hospital. Sube a la enfermería y sigue las indicaciones hasta la habitación de Jason."
+        },
+        "2-1": {
+          "instruction": "En la habitación del Starlet Motel, examina la bolsa e inspecciona ambos objetos antes de continuar."
+        },
+        "2-2": {
+          "instruction": "Lucia necesita sacar la ambulancia del motel. Ponte al volante y sigue el destino indicado."
+        },
+        "2-3": {
+          "instruction": "Sal del motel y ve a la tienda Alpha para comprar suministros."
+        },
+        "2-4": {
+          "instruction": "Lucia conoce una nueva empresa en Port Gellhorn. Delicias es uno de los lugares vinculados al encuentro."
+        },
+        "2-5": {
+          "instruction": "Lleva un vehículo al taller de Moisés y habla con él para conocer la herramienta de apertura de automóviles."
+        },
+        "2-6": {
+          "instruction": "Moisés pide un rastreador. Localice el vehículo en Port Gellhorn y realice la entrega."
+        },
+        "2-7": {
+          "instruction": "Espere la llamada de Dunk. Como Lucia, encuéntralo en el tráiler del trabajo en dúo."
+        },
+        "2-8": {
+          "instruction": "Sigue a Jason y Lucia hasta Hank's Waffles en Port Gellhorn para desayunar."
+        },
+        "2-9": {
+          "instruction": "Reúnete con Jason y Lucia en el motel para hablar sobre los próximos pasos."
+        },
+        "2-10": {
+          "instruction": "Vicki le pide ayuda a Delights. Ve a la discoteca y sigue el objetivo con el personaje que inició la misión."
+        },
+        "2-11": {
+          "instruction": "Regresa a la habitación del Starlet Motel e interactúa con la puerta del baño cuando estés listo para seguir adelante."
+        },
+        "3-1": {
+          "instruction": "Después de la llamada de Dre'Quan, busca la entrada lateral de Jack of Hearts para encontrarlo."
+        },
+        "3-2": {
+          "instruction": "Sube al estudio de Jack of Hearts. Espere a que Dre'Quan termine de grabar y siga la entrega."
+        },
+        "3-3": {
+          "instruction": "Tras la invitación de Brian, busca la bolsa de ropa en la habitación del apartamento de Bayside y prepárate para cenar."
+        },
+        "3-4": {
+          "instruction": "Busca la bolsa en el armario del apartamento y lleva la pieza a la tienda de antigüedades de Capri para que la evalúen."
+        },
+        "3-5": {
+          "instruction": "Como Lucia, conoce a Mia y sigue su recorrido por la propiedad en Hamlet. Revisa las habitaciones antes de regresar a la entrada."
+        },
+        "3-6": {
+          "instruction": "Busca la oficina de Caminos Associates en Hamlet y sigue el trabajo de Lucia."
+        },
+        "3-7": {
+          "instruction": "Como Jason, ve al apartamento de Tyrone en La Perle y llama a la puerta para preguntar sobre el trabajo."
+        },
+        "3-8": {
+          "instruction": "Busque pistas sobre Charles en Rockridge. Examina el apartamento y escucha lo que el vecino tiene que decir."
+        },
+        "3-9": {
+          "instruction": "Como Lucia, localiza el Schafter V12 debajo de la cubierta y lleva el vehículo a Leonida Auto World."
+        },
+        "3-10": {
+          "instruction": "Reúnete con Dre'Quan en Jack of Hearts para ver la actuación de Real Dimez."
+        },
+        "3-11": {
+          "instruction": "Busca a Boobie en el club y toma el volante para llevarlo a sus citas."
+        },
+        "3-12": {
+          "instruction": "Lleva el auto a Raúl. La etapa de embarque se encuentra al sur de Ocean Beach."
+        },
+        "3-13": {
+          "instruction": "Regresa al apartamento de Bayside con Jason y Lucia. Examina la puerta y sigue los objetivos para recuperar las bolsas."
+        },
+        "3-14": {
+          "instruction": "El enfoque depende del personaje. Con Lucia, busca a Raúl en el Courtyard Bar. Con Jason, encuentra a Karim cerca de los muelles de La Perle."
+        },
+        "3-15": {
+          "instruction": "Raúl quiere encontrar a la pareja. Busca el interfono cerca de Vice Vinyl y sigue la visita al lugar."
+        },
+        "3-16": {
+          "instruction": "Ve a los Hathaway Apartments en Ocean Beach y busca el Zorruso encargado por Randy."
+        },
+        "3-17": {
+          "instruction": "Reúnete con el grupo fuera del banco en Tequesta para preparar el golpe."
+        },
+        "3-18": {
+          "instruction": "Busque a Nicole en Waning Sands. Sigue a Jason por la casa y revisa la habitación indicada."
+        },
+        "3-19": {
+          "instruction": "Como Jason, busca a Dre'Quan fuera del club para que te ayude."
+        },
+        "3-20": {
+          "instruction": "Encuentra a Brian en Hamlet. Luego, sigue la carga en el aeródromo y ayuda a cargar las cajas en el camión."
+        },
+        "3-21": {
+          "instruction": "Como Lucia, ve a Sloppy Molly's en Watson Bay y conoce a Andrea antes de dirigirte al evento."
+        },
+        "3-22": {
+          "instruction": "Habla con Nicole en Stockyard y sigue su formación para su próximo trabajo."
+        },
+        "3-23": {
+          "instruction": "Reúnete con Dre'Quan en Crosstown para participar en la filmación de un video musical."
+        },
+        "3-24": {
+          "instruction": "Regresa a Bayside cuando Boobie se ponga en contacto. La próxima parada del servicio es Rockridge."
+        },
+        "3-25": {
+          "instruction": "Reúnete con Karim en Stockyard para encargarte de más preparativos para el atraco."
+        },
+        "3-26": {
+          "instruction": "Completa los preparativos, reúne al equipo y espera la señal de Karim en el banco."
+        },
+        "4-1": {
+          "instruction": "Salga de su apartamento en Bayside y entregue su coche al conserje del Y Hotel. Busque a Valentina en recepción."
+        },
+        "4-2": {
+          "instruction": "Levanta el teléfono en la suite del hotel y sigue el recuerdo de Lucia. Observe los controles al lado de la radio."
+        },
+        "4-3": {
+          "instruction": "Habla con Santino en el lobby del hotel y visita el concesionario para elegir tu auto."
+        },
+        "4-4": {
+          "instruction": "Vaya a la oficina de abogados en el centro. Habla con recepción antes de subir a ver a Abe."
+        },
+        "4-5": {
+          "instruction": "Sigue el servicio de seguridad de Andrés. La ruta pasa por el aeropuerto, la Little Cuba y el edificio Megamundo."
+        },
+        "4-6": {
+          "instruction": "Recoge el dispositivo del almacén y entrégalo en el barco de Raúl. La academia del Ajax es otra parada en esta misión."
+        },
+        "4-7": {
+          "instruction": "Acepta la invitación de Dre'Quan en Tequesta. Sube a la terraza y usa la cámara de Lucia para fotografiar al Dimez."
+        },
+        "4-8": {
+          "instruction": "Como Lucia, encuentra a Raúl en la sala de planificación. En el Ajax Gym, busca a Nate en el suelo del banco de pesas."
+        },
+        "4-9": {
+          "instruction": "Busque a Dre'Quan en Washington Beach para tratar con el dueño de un club. En el garaje, sigue las rampas hasta el tejado."
+        },
+        "4-10": {
+          "instruction": "Habla con Nate en Muscle Beach. Cuando te lo pida, saca la bolsa del baúl."
+        },
+        "4-11": {
+          "instruction": "Busca a Francisco en el Ajax Gym para que te acompañe a un arreglo con un director."
+        },
+        "4-12": {
+          "instruction": "Encuentra a Raúl en la sala de planificación de Stockyard. El servicio lleva a la pareja a un motel en Tequesta."
+        },
+        "4-13": {
+          "instruction": "Como Jason, busca la entrada del personal en la puerta norte del aeropuerto y observa cómo trabajan con el equipaje."
+        },
+        "4-14": {
+          "instruction": "Reúnete con Andrés en Starfish Island y únete a la seguridad del club."
+        },
+        "4-15": {
+          "instruction": "Encuentra a Dre'Quan para buscar material de chantaje. La actuación en la mansión Starfish Island se desarrolla de noche."
+        },
+        "4-16": {
+          "instruction": "Encuentre a Kordell en Salton y consulte con la recepción del departamento de agua para obtener información."
+        },
+        "4-17": {
+          "instruction": "Encuentra a Andrés en la sede de Megamundo para que te ayude. Sigue las órdenes en el escenario de los rieles."
+        },
+        "4-18": {
+          "instruction": "Reúnete con Dre'Quan en el Club VYB en Washington Beach para prepararte para la actuación."
+        },
+        "4-19": {
+          "instruction": "Como Jason, encuentra a Karim en Ocean Beach. Utilice el dron para rastrear objetivos de vigilancia."
+        },
+        "4-20": {
+          "instruction": "Encuentra a Andrea y sigue la operación encubierta. En oficina consultar los terminales indicados."
+        },
+        "4-21": {
+          "instruction": "Como Lucia, reúnete con Kordell en el gimnasio del Ajax y observa cómo entrena el equipo."
+        },
+        "4-22": {
+          "instruction": "Busque en los hangares al norte del aeropuerto y localice el camión de catering."
+        },
+        "4-23": {
+          "instruction": "Reúnase en la sala de planificación de Stockyard para comenzar las operaciones del aeropuerto."
+        },
+        "4-24": {
+          "instruction": "Pasa por la recepción del Y Hotel y recoge la carta. Luego, visite el barco de Raúl en el puerto deportivo."
+        },
+        "4-25": {
+          "instruction": "Reúnete con Andrea en Aqua Stadium para el servicio que cierra esta parte de la campaña."
+        },
+        "5-1": {
+          "instruction": "Cámbiate de ropa en la azotea y reúnete con el grupo cerca de los ascensores para la inspección aérea."
+        },
+        "5-2": {
+          "instruction": "En la azotea, reúnete con Giorgio en el spa cerca del gimnasio. Síguelo a la oficina."
+        },
+        "5-3": {
+          "instruction": "Habla con Kat y Mattia en el ático. La respuesta en el ascensor decide si participas en el viaje en coche."
+        },
+        "5-4": {
+          "instruction": "Encuentra a Vinny cerca de la piscina de la azotea y sigue la búsqueda de la mercancía."
+        },
+        "5-5": {
+          "instruction": "Busque a Vinny en el último piso del ático. Acompaña al personaje activo durante la recuperación de carga."
+        },
+        "5-6": {
+          "instruction": "Ve a la oficina de Abe después de acordar la tarifa. Antes de cruzar la puerta, marque las actividades que desea completar."
+        },
+        "5-7": {
+          "instruction": "La misión comienza en secuencia. Sigue al personaje activo a través del hangar y la azotea. La casa de Cal es un punto de referencia en el siguiente recorrido."
+        }
+      },
+      "tasks": {
+        "cash-trailer": {
+          "title": "El dinero de Brian",
+          "detail": "En el camping, busca el dinero en el remolque antes de subir al hidroavión."
+        },
+        "repairs": {
+          "title": "Reparaciones en casa",
+          "detail": "Repara las escaleras, la barandilla, el techo y la pared del dormitorio. Pinta la pared antes de recoger a Lucia."
+        },
+        "rum": {
+          "title": "Consigue el ron Shirley",
+          "detail": "Habla con Shirley al lado de la casa de Jason."
+        },
+        "scooter": {
+          "title": "robar la scooter",
+          "detail": "Regresa con Shirley después del primer pedido."
+        },
+        "groceries": {
+          "title": "Recoger comestibles",
+          "detail": "Después del Feng Shui, compre tres artículos marcados en Mini Mart y llévese la bolsa a casa."
+        },
+        "flowers": {
+          "title": "comprar flores",
+          "detail": "Después del Feng Shui, busque el puesto en el sur de Key Lento."
+        },
+        "necklace": {
+          "title": "Comprarle un collar a Lucia",
+          "detail": "Con Jason, visita la joyería."
+        },
+        "haircut": {
+          "title": "conseguir la chuleta",
+          "detail": "Pasa por la barbería con Jason."
+        },
+        "andy-clothes": {
+          "title": "Consigue la ropa de Lucia",
+          "detail": "Después del Feng Shui, responde a la llamada desconocida. En Manatee’s Rest, pregunta por Andy y deja tu ropa en el baúl hasta la prisión."
+        },
+        "side-search-the-dive-sites": {
+          "title": "Buscar en los sitios de buceo · primeros tres naufragios",
+          "detail": "Después de Island Dreams, busca los primeros tres cofres morados. Echa un vistazo a los sets del menú de Kenton."
+        },
+        "side-check-in-with-kenton": {
+          "title": "Consulte con Kenton",
+          "detail": "Después de las tres series, regresa a la tienda de Kenton con Jason."
+        },
+        "side-catch-a-bigger-fish": {
+          "title": "Atrapa un pez más grande",
+          "detail": "Después del Feng Shui, lee el desafío de Cal con Jason y dirígete a Gambit Bay."
+        },
+        "side-the-final-flush": {
+          "title": "El rubor final",
+          "detail": "Por la noche, busca el contacto en el restaurante."
+        },
+        "side-skunk-apeology-101": {
+          "title": "Apeología del zorrillo 101",
+          "detail": "Lee el cartel en el bar de Hamlet y llama a Kirk por la noche."
+        },
+        "side-search-for-tree-effigies": {
+          "title": "Búsqueda de efigies de árboles",
+          "detail": "Sigue las huellas de Kirk en los árboles."
+        },
+        "balcony": {
+          "title": "Medita con lucia",
+          "detail": "Regrese al porche por la mañana."
+        },
+        "side-find-the-lost-drugs": {
+          "title": "Encuentra las drogas perdidas",
+          "detail": "Juega con Jason y comprueba la tarea de Donnie y Brian."
+        },
+        "side-scarlet-sun": {
+          "title": "sol escarlata",
+          "detail": "Busque la tienda de la adivina. Puede cambiar de ubicación."
+        },
+        "yacht-glasses": {
+          "title": "Gafas para lucía",
+          "detail": "Mientras esté en el yate, hable con la pareja en la cubierta intermedia antes de partir."
+        },
+        "clockout": {
+          "title": "Reloj de salida",
+          "detail": "Prioriza la llamada y consulta el tiempo."
+        },
+        "bell": {
+          "title": "¡Tocar el timbre!",
+          "detail": "Lee el mensaje de Cal antes de Swamped."
+        },
+        "side-retest-freddies-defenses": {
+          "title": "Vuelva a probar las defensas de Freddie",
+          "detail": "Ingrese al complejo y espere el nuevo mensaje de Freddie. Podrían pasar días."
+        },
+        "revolver": {
+          "title": "El revólver único de Donnie",
+          "detail": "Abre el maletero del coche rojo y recoge el H&L .38 antes de destruir el vehículo."
+        },
+        "side-donnies-lost-drugs": {
+          "title": "Las drogas perdidas de Donnie",
+          "detail": "Consulte con Brian para conocer la solicitud de seguimiento de Donnie."
+        },
+        "mandy": {
+          "title": "caja de cigarros",
+          "detail": "Después de Pipework, busca la caja en el césped de Mandy antes de que se vayan los Keys."
+        },
+        "reading": {
+          "title": "lecturas de la casa",
+          "detail": "Revise libros y revistas sobre los muebles de la casa antes de comenzar con Tourist Trap."
+        },
+        "savings": {
+          "title": "Llaves dinero y garaje.",
+          "detail": "Revisa el escondite y transfiere el dinero que quieras conservar a Family Savings. El garaje no se conserva al cambiar de capítulo."
+        },
+        "enduro": {
+          "title": "Enduro Dinka",
+          "detail": "Utilice la moto de Jason mientras se pueda acceder al primer garaje."
+        },
+        "kayak": {
+          "title": "Kayak de cresta",
+          "detail": "Prueba el kayak mientras tienes acceso a la casa de Key Lento."
+        },
+        "ganado": {
+          "title": "Construcción retro de Ganado",
+          "detail": "Echa un vistazo a la configuración única de Ganado antes del cambio de capítulo."
+        },
+        "andy-jacket": {
+          "title": "la chaqueta de andy",
+          "detail": "Al salir de casa, llega al coche de Andy sin que te vean. Guarda por separado antes de Tourist Trap, cuando aún puedas explorar libremente."
+        },
+        "side-pick-up-a-gun": {
+          "title": "Recoge un arma",
+          "detail": "Después de Girls’ Trip, mira el pedido de Lucia en Gellhorn Outfitters."
+        },
+        "side-check-out-mckittrick-farm": {
+          "title": "Echa un vistazo a la granja McKittrick",
+          "detail": "Lea el anuncio afuera de la recepción del motel y llame a Kyle."
+        },
+        "side-gellhorns-missing-tourists": {
+          "title": "Los turistas desaparecidos de Gellhorn",
+          "detail": "Examina el cartel en la oficina de Linda."
+        },
+        "side-new-look": {
+          "title": "Nueva apariencia",
+          "detail": "Después de Girls’ Trip, hazte un peinado en el salón de Port Gellhorn."
+        },
+        "side-how-do-i-look": {
+          "title": "¿Cómo me veo?",
+          "detail": "Regresa al motel con el nuevo look."
+        },
+        "side-behind-on-payments": {
+          "title": "Atrasados en los pagos",
+          "detail": "Con Lucia, revisa el pedido adjunto al collar antes de salir del motel."
+        },
+        "ambulance": {
+          "title": "Cazador de ambulancias",
+          "detail": "Retire la ambulancia del motel antes de comenzar Slam Dunk."
+        },
+        "side-collect-chemicals-for-kyle": {
+          "title": "Recoge productos químicos para Kyle",
+          "detail": "Revisa el mensaje de Kyle y regresa a la granja."
+        },
+        "side-steal-vehicles-for-moses": {
+          "title": "Robar vehículos para Moisés",
+          "detail": "Consulte la lista de pedidos en los datos de contacto de Moisés."
+        },
+        "side-ufo-abduction": {
+          "title": "Abducción OVNI",
+          "detail": "Después de las 22:00 horas, examina el coche abandonado y sigue el rastro."
+        },
+        "side-defeat-satan": {
+          "title": "Derrota a satanás",
+          "detail": "Busque el garaje abierto entre las 22:00 y la 1:00 horas en Port Gellhorn."
+        },
+        "side-help-kirk-find-mr-mangrove": {
+          "title": "Ayuda a Kirk a encontrar al Sr. Mangrove",
+          "detail": "Por la noche, consulte la última llamada de Kirk."
+        },
+        "side-collect-moses-gift": {
+          "title": "Recoge el regalo de Moisés",
+          "detail": "Después de las entregas, revisa el mensaje de Moisés."
+        },
+        "side-missing-persons": {
+          "title": "Personas Desaparecidas",
+          "detail": "Regresa solo al cobertizo frente a la tienda de Moses."
+        },
+        "side-manhunt-hyde-island": {
+          "title": "Caza humana (Isla Hyde)",
+          "detail": "Vea la reunión en Hyde Island."
+        },
+        "side-find-cars-for-wyman": {
+          "title": "Buscar autos para Wyman",
+          "detail": "Consulta el pedido de Wyman en el motel."
+        },
+        "veteran": {
+          "title": "Veterano cazado",
+          "detail": "Utilice Jason solo después del Coffee Break."
+        },
+        "side-thrillbillies": {
+          "title": "Thrillbillies",
+          "detail": "Visita el club de barro y busca a Billy."
+        },
+        "side-twist-wrist-smash-grab": {
+          "title": "Girar la muñeca, aplastar, agarrar",
+          "detail": "Espere la invitación de Billy después de la visita al club."
+        },
+        "side-hit-avery-pawn": {
+          "title": "Golpea al peón de Avery",
+          "detail": "Echa un vistazo al pedido de Lucia en Avery Pawn."
+        },
+        "side-hit-kingpin-bowling": {
+          "title": "Golpea a Kingpin Bowling",
+          "detail": "Con Lucia, sigue el orden en la bolera."
+        },
+        "side-impounded-vehicle": {
+          "title": "Vehículo confiscado",
+          "detail": "Después del Coffee Break, siga el coche verde cerca de la comisaría de policía de Port Gellhorn."
+        },
+        "side-brets-hunting-decks": {
+          "title": "Mazos de caza de Bret",
+          "detail": "Utilice las áreas de diario para cada una de las 15 barajas. La referencia es el punto de entrega."
+        },
+        "vicki": {
+          "title": "Carta de Vicki",
+          "detail": "Echa un vistazo al baño de la recepción del Starlet Motel."
+        },
+        "bryson": {
+          "title": "Carta de Bryson Powers",
+          "detail": "Busque la carta en la lavandería del motel."
+        },
+        "victor": {
+          "title": "Carta Víctor Maravilla",
+          "detail": "Busque la carta en el refrigerador de la cocina del motel."
+        },
+        "motel-reads": {
+          "title": "Lectura y tareas domésticas en el motel.",
+          "detail": "Revise las impresiones de las habitaciones y los pedidos aún activos en Port Gellhorn antes de usar la puerta del baño."
+        },
+        "side-join-a-street-race": {
+          "title": "Únete a la carrera callejera",
+          "detail": "Después de Dealer's Choice, siga el SMS hasta la carrera de Salton."
+        },
+        "side-get-your-wheels": {
+          "title": "Consigue tus ruedas",
+          "detail": "Después de Dealer's Choice, abre Scooter Bros en Bayside y verifica el costo de recuperar el vehículo."
+        },
+        "statue": {
+          "title": "Estatua de Halifax",
+          "detail": "Para abrir la secuela de Dubious Provenance, mantén la estatua en la primera parte. Ahorra antes de elegir."
+        },
+        "side-buddy": {
+          "title": "¿Compañero?",
+          "detail": "Regrese a la granja cuando Kyle se ponga en contacto."
+        },
+        "side-yasmanis-jewelry-jobs": {
+          "title": "Trabajos de joyería de Yasmani",
+          "detail": "Consulte la primera lista de Yasmani."
+        },
+        "side-yasmanis-atm-jobs": {
+          "title": "Empleos de cajero automático de Yasmani",
+          "detail": "Consulta los cajeros de la lista antes de cambiar de servicio."
+        },
+        "side-bumper-to-bumper": {
+          "title": "De parachoques a parachoques",
+          "detail": "Con Jason, consulta la invitación de Yago por la tarde o por la noche."
+        },
+        "side-yasmanis-payday-loans-jobs": {
+          "title": "Empleos de Payday Loans de Yasmani",
+          "detail": "Consulta el listado de entidades financieras."
+        },
+        "side-take-out-kitty-litter": {
+          "title": "Sacar la arena para gatos",
+          "detail": "Consulte los laboratorios recomendados por Tyrone."
+        },
+        "side-spin-on-this": {
+          "title": "Gira sobre esto",
+          "detail": "Regresa con Tyrone después de los laboratorios."
+        },
+        "side-dunks-robbery-tips": {
+          "title": "Consejos de robo de Dunk",
+          "detail": "Mira los consejos que envió Dunk a su celular."
+        },
+        "side-maritime-disputes": {
+          "title": "Disputas marítimas",
+          "detail": "Cuando Kenton vuelva a llamar, ve a la tienda con Jason."
+        },
+        "side-the-unknown-stuntman": {
+          "title": "El especialista desconocido",
+          "detail": "Lea el cartel en el lobby de Bayside y visite el parque en South Ocean Beach."
+        },
+        "side-kenton-remaining": {
+          "title": "Busca en los sitios de buceo · Completa los siete naufragios",
+          "detail": "Completa los siete conjuntos y comprueba el contador de Kenton."
+        },
+        "side-climbing-the-cellerichain": {
+          "title": "Subiendo a la Cellerichain",
+          "detail": "Espera el SMS de Andy con la dirección en Belville y haz las tres entregas con Lucia."
+        },
+        "side-pay-the-cellerica-fee": {
+          "title": "Pagar la tarifa Cellerica",
+          "detail": "Con Lucia, consulta el cobro de honorarios."
+        },
+        "side-sisters-of-the-sea": {
+          "title": "hermanas del mar",
+          "detail": "Busque la protesta en el oceanario. Regreso por la noche para la etapa nocturna."
+        },
+        "side-peach": {
+          "title": "¡Durazno!",
+          "detail": "Con Lucia, espera el SMS de Andy y siéntate en el banco de Belville."
+        },
+        "side-bring-out-the-chimp": {
+          "title": "Saca al chimpancé",
+          "detail": "Realice el viaje en barco después del anochecer."
+        },
+        "side-trial-by-tire": {
+          "title": "Prueba de Tiro",
+          "detail": "Encuentra tu ingeniero de AudaCity."
+        },
+        "side-read-the-label": {
+          "title": "Leer la etiqueta",
+          "detail": "Con Lucia, espera a que Cecilia te contacte y busca la furgoneta en La Perle."
+        },
+        "side-president-russos-bunkers": {
+          "title": "Los búnkeres del presidente Russo",
+          "detail": "Busque a José junto al monumento."
+        },
+        "side-puff-puff-pass": {
+          "title": "Pase de hojaldre",
+          "detail": "Con Lucia, ve a la reunión en el almacén."
+        },
+        "side-by-invitation-only": {
+          "title": "Sólo por invitación",
+          "detail": "En Capri, busque al artista dorado cerca de Bean Machine. La actividad comienza cuando la policía local detiene al personaje."
+        },
+        "side-quit-your-job-sell-your-house": {
+          "title": "Deja tu trabajo, vende tu casa",
+          "detail": "Cumple el pedido de Papa Audacity."
+        },
+        "yago": {
+          "title": "Carrera contra Yago",
+          "detail": "Responda a la invitación de inmediato."
+        },
+        "side-steal-the-gold-blammer": {
+          "title": "Roba el culpable del oro",
+          "detail": "Consulta la oferta antes de continuar con el trabajo de Yasmani."
+        },
+        "side-twin-flames": {
+          "title": "Llamas gemelas",
+          "detail": "Vea la nueva petición de los manifestantes."
+        },
+        "side-audacity-stunts": {
+          "title": "Acrobacias de AudaCity",
+          "detail": "Consulta la lista de acrobacias de AudaCity."
+        },
+        "side-yasmanis-bank-jobs": {
+          "title": "Empleos de Yasmani's Bank",
+          "detail": "Consulta la lista de bancos con Yasmani."
+        },
+        "side-randys-wish-list": {
+          "title": "La lista de deseos de Randy",
+          "detail": "Mira la lista de Randy. Busque el Banshee durante el día."
+        },
+        "side-dodo-rise": {
+          "title": "¡Dodo, levántate!",
+          "detail": "Encuentra el contacto después de las acciones grupales."
+        },
+        "side-steal-the-coquette-d10": {
+          "title": "Robar la Coqueta D10",
+          "detail": "Mira el modelo solicitado por Randy."
+        },
+        "side-dale-mamba": {
+          "title": "Dale Mamba",
+          "detail": "Consulte el pedido de Mamba GT."
+        },
+        "side-project-rumba": {
+          "title": "Proyecto Rumba",
+          "detail": "En el complejo Big Pine, regresa a la sala de control y usa el segundo botón."
+        },
+        "side-mall-rats": {
+          "title": "Ratas del centro comercial",
+          "detail": "Después de la llamada telefónica de Billy, ve solo a la parte trasera del Malibu en Ocean Beach."
+        },
+        "side-mansion-thrax": {
+          "title": "Mansión Thrax",
+          "detail": "Ver mensaje sobre Thrax."
+        },
+        "side-brother-to-brother": {
+          "title": "Hermano a hermano",
+          "detail": "Después del mensaje, lleva a Jason a la puerta trasera de El Rincón Notorio."
+        },
+        "side-the-impaler": {
+          "title": "El empalador",
+          "detail": "Busque el paquete de Billy."
+        },
+        "side-delivery-day": {
+          "title": "Día de entrega",
+          "detail": "Conoce a Randy después de las órdenes."
+        },
+        "side-no-paws-clause": {
+          "title": "Cláusula sin patas",
+          "detail": "En Crosstown, busque al hombre disfrazado de zorro por la noche, entre las 9 p.m. y las 4 a.m. Ofrezca un aventón."
+        },
+        "side-catching-a-whale": {
+          "title": "atrapar una ballena",
+          "detail": "Espere a que pasen lista en Waning Sands después de las acrobacias."
+        },
+        "side-hometown-heroes": {
+          "title": "Héroes locales",
+          "detail": "Regresa con Billy después del servicio del Empalador."
+        },
+        "side-collect-the-tempesta": {
+          "title": "Recoge la tempestad",
+          "detail": "Después de la llamada de Randy, busca el garaje marcado en Balsero. Elige registrar el Tempesta para conservarlo."
+        },
+        "monty": {
+          "title": "la pistola de monty",
+          "detail": "En la sala de fotografías, examina el suelo y recoge la pistola de 1992 antes de salir."
+        },
+        "gil": {
+          "title": "Kalinga .50 de Gil",
+          "detail": "En el entrenamiento de salto con Lucia, continúa practicando después del objetivo obligatorio. Abre la caja fuerte y retira el arma antes de finalizar la sesión."
+        },
+        "side-the-audacity": {
+          "title": "La audacia",
+          "detail": "Espera alrededor de un día para recibir la invitación en Tequesta."
+        },
+        "red-bag": {
+          "title": "El bolso rojo de Boobie",
+          "detail": "En Bricked Up, toma la bolsa al final de la mesa antes de salir de la habitación."
+        },
+        "halifax": {
+          "title": "Continuación de procedencia dudosa",
+          "detail": "Si salvaste la estatua, realiza la conexión opcional y completa los siguientes trabajos antes de la huelga."
+        },
+        "growler": {
+          "title": "Growler Pfister rosa de Vanessa",
+          "detail": "En el apartamento de Bayside, revisa la computadora portátil. Pase por Auntie's Place para obtener una pista y recoja el auto en el garaje de Del Rio Boulevard antes de The Cartel Heist."
+        },
+        "bayside": {
+          "title": "Lecturas del apartamento",
+          "detail": "Vea ambas impresiones en el departamento de Bayside mientras se puede acceder al interior."
+        },
+        "shayna": {
+          "title": "Recoger a Shayna",
+          "detail": "Después de Lawyer Up, recorre Hamlet con Lucia."
+        },
+        "side-its-a-date": {
+          "title": "¡Es una cita!",
+          "detail": "Después de Heavy Lifting, sigue la invitación en Stockyard."
+        },
+        "felipe": {
+          "title": "¡Mal conductor!",
+          "detail": "Haz una salva antes de tomar la decisión."
+        },
+        "eddie": {
+          "title": "Asiste a la fiesta de Eddie Acosta",
+          "detail": "Visita la piscina del Y Hotel. Después del SMS, ve solo a Heathcliff Heights."
+        },
+        "impaler": {
+          "title": "Recoge el regalo de Felipe",
+          "detail": "Consulta el mensaje de Felipe y el coche en el punto indicado."
+        },
+        "side-drequans-gift": {
+          "title": "El regalo de Dre'Quan",
+          "detail": "Unos días después de la sesión fotográfica, revisa el mensaje y busca la bicicleta en el callejón detrás del taller en La Perle. Prefiero quedarme con ella."
+        },
+        "side-the-last-mile-passing-the-torch": {
+          "title": "La última milla: pasar la antorcha",
+          "detail": "Después de la llamada de Pete, reúnete con él y Jason en el hangar."
+        },
+        "side-the-last-mile-backseat-pilot": {
+          "title": "La última milla: piloto del asiento trasero",
+          "detail": "Con Jason, reserva unas dos horas de juego para las siete entregas."
+        },
+        "side-petes-deliveries-southpoint-airfield": {
+          "title": "Entregas de Pete: Aeródromo de Southpoint",
+          "detail": "Con Jason, finaliza las entregas antes de las 8 p.m."
+        },
+        "side-petes-deliveries-avery-allen-co": {
+          "title": "Entregas de Pete: Avery Allen & Co.",
+          "detail": "Con Jason, complétalo antes de las 2 p.m."
+        },
+        "side-deliver-packages": {
+          "title": "Paquetes de entrega",
+          "detail": "Después de las dos entregas anteriores, espera el mensaje de Pete. Con Jason, complétalo antes de las 8 a.m."
+        },
+        "side-thats-where-the-money-is": {
+          "title": "Ahí es donde está el dinero",
+          "detail": "Después de VCIA Takedown, revisa el mensaje de Yasmani y espera en el café."
+        },
+        "side-tail-the-security-van": {
+          "title": "Siga la furgoneta de seguridad",
+          "detail": "La denuncia tiene fecha límite. Revisa el mensaje tan pronto como llegue."
+        },
+        "francisco": {
+          "title": "LMG-6 de Francisco",
+          "detail": "Siguiendo el paso de Jason, examina el suelo junto al camión accidentado. Coge el arma antes de entrar a la camioneta de Andrea."
+        },
+        "squalo": {
+          "title": "Lancha rápida Shitzu Squalo",
+          "detail": "Experimente la moto acuática en Washington Beach durante el Capítulo 4."
+        },
+        "mattia": {
+          "title": "Ruta opcional con Mattia.",
+          "detail": "En el ascensor, acepta acompañar a Mattia."
+        },
+        "end-save": {
+          "title": "Guardar para opciones incompatibles",
+          "detail": "Marque los objetivos que desea alcanzar y guarde manualmente por separado antes de confirmar la entrada a la oficina de Abe. Elija posponer si todavía falta algo."
+        }
+      },
+      "mysteries": {
+        "signal": {
+          "title": "La señal de la torre",
+          "note": "Ruta larga · reservar una parada antes de empezar. Usa a Jason. Evite viajes rápidos, cambios de personajes, arrestos o muerte durante la secuencia. Si pierdes el progreso del juego, reinicia la lista de reproducción. El capítulo es una sugerencia, sin desbloqueo confirmado.",
+          "steps": [
+            [
+              "Key Lento · Torre de I+D Badger",
+              "Sube a la sala con los carteles de LPL y JoySystem. Enciende la caja detrás de la puerta y presiona el botón al lado del televisor. Salga sólo cuando en la televisión aparezca el cartel de Malibú."
+            ],
+            [
+              "LPL 1/12 · L",
+              "El centro de Vice City, debajo del cruce elevado. Mira la inscripción azul \"L\". Active el comando D sólo una vez."
+            ],
+            [
+              "LPL 2/12 · iF",
+              "Balsero, al lado de la estación Ron en el límite de South Kelly. Mira la inscripción azul \"iF\". Active el comando D sólo una vez."
+            ],
+            [
+              "LPL 3/12 · Ei",
+              "Key Lento, al norte de la tienda de buceo. Ingrese al edificio. Puede activar una alarma. Mira la inscripción azul \"Hola\". Active el comando con un punto solo una vez."
+            ],
+            [
+              "LPL 4/12 · S",
+              "Isla Penmarch, pequeño edificio en el lado norte. Mira la inscripción azul \"S\". Active el comando A solo una vez."
+            ],
+            [
+              "LPL 5/12 · P",
+              "Crosstown, al noreste de Tyrone. Utilice la pared exterior, no el panel interior. Mira la inscripción azul \"P\". Active el comando con un punto solo una vez."
+            ],
+            [
+              "LPL 6/12 · A",
+              "Port Gellhorn, dos cuadras al norte del taller de Moses. Utilice la palanca externa. Mira la inscripción azul \"A\". Active el comando A solo una vez."
+            ],
+            [
+              "LPL 7/12 · Ss",
+              "Al este de Hamlet, detrás de Big Shots. Ingrese al pequeño edificio al este de la subestación. Mira la inscripción azul \"Ss\". Active el comando A solo una vez."
+            ],
+            [
+              "LPL 8/12 · iN",
+              "Planta de Tratamiento Cayo Gloriana, edificio eléctrico sureste. Mira la inscripción azul \"iN\". Active el comando A solo una vez."
+            ],
+            [
+              "LPL 9/12 · G",
+              "Al oeste de Hamlet, al norte de Boone Speedway. Mira atrás. Mira la inscripción azul \"G\". Active el comando con un punto solo una vez."
+            ],
+            [
+              "LPL 10/12 · Me",
+              "Alrededor de Gellhorn Raceway, al noroeste de Whisler Motorsport. Mira la inscripción azul \"Yo\". Active el comando W solo una vez."
+            ],
+            [
+              "LPL 11/12 · B",
+              "Al sur de Hamlet, al oeste de la tienda de segunda mano y de la casa de empeño. Panel externo. Mira la inscripción azul \"B\". Active el comando D sólo una vez."
+            ],
+            [
+              "LPL 12/12 · Y",
+              "Condado de Mariana del Norte, al sur de Breakwater Quarry. Mira la inscripción azul \"Y\". Active el comando W solo una vez. Espere el mensaje U-235. Si no llega, revisa la secuencia antes de continuar."
+            ],
+            [
+              "Aldea · Reactor 2",
+              "Después del mensaje, dirígete a la central eléctrica al este de Hamlet entre las 7 p. m. y las 6 a. m. Localice las chispas y tire de la palanca a la izquierda de la puerta del Reactor 2. Verifique el pasaje antes de partir."
+            ]
+          ]
+        },
+        "lights": {
+          "title": "Luces en el camino",
+          "note": "Capítulo 2 en adelante · después de las 22 h. Búsqueda en coche en el condado de Kelly. Si no se activa, prueba con la otra referencia en una noche diferente.",
+          "steps": [
+            [
+              "Alrededores de Puerto Gellhorn",
+              "Busque un automóvil que esté en marcha, con las puertas abiertas y los faros parpadeando. Bájate cuando escuches el ruido. Usa la linterna y el foco para seguir la ropa por el suelo."
+            ],
+            [
+              "Fin del sendero",
+              "Ayude a la persona cuando pueda interactuar. Intente subir al auto nuevamente. Mantén el nombre del personaje que inició el encuentro."
+            ],
+            [
+              "próximo descanso",
+              "Duerme con el mismo personaje. Cuando la escena cambie, cruza la habitación agachado, sin correr. Lee el globo para abrir la puerta y resuelve el panel de luz. Puntuación al volver al juego libre."
+            ]
+          ]
+        },
+        "beacon": {
+          "title": "El diario del faro",
+          "note": "Sugerencia de visita · disponer de embarcación con equipo de buceo y prismáticos. Pruébalo solo. Guardar antes de la última observación, que puede ser única.",
+          "steps": [
+            [
+              "Isla Little Hardin · noreste del condado de Leonard",
+              "Pasadas las 22:00 horas, acércate al faro. Cuando escuches voces, mira hacia arriba y sigue la escena hasta que termine."
+            ],
+            [
+              "Islote al noroeste del faro",
+              "Vaya a la casa en ruinas, preferiblemente entre las 22:00 y las 4:00 horas. Busca el diario cerca de la antigua chimenea y léelo hasta el final."
+            ],
+            [
+              "Mar abierto al este del faro",
+              "Tome el barco hacia el este. Cuando llegue la niebla y el motor se pare, sumérgete. Busque el objeto en los pequeños restos del naufragio en la parte inferior. El detector ayuda en la oscuridad."
+            ],
+            [
+              "Regreso al faro",
+              "Ahorra antes de subir. Después de la 1 de la madrugada, observe el mar hacia el noreste con binoculares. Reserva sólo después de presenciar el evento."
+            ]
+          ]
+        },
+        "estate": {
+          "title": "cuatro boletos",
+          "note": "Lago Bonner, cerca de Waning Sands · después de medianoche. Tome la herramienta de corte del capítulo 3. En cada punto, examine la escena y lea la nota. Si amanece, vuelve la noche siguiente.",
+          "steps": [
+            [
+              "Extremo sur del condominio.",
+              "Busca la pista sobre el color de las paredes. Examina el billete antes de salir."
+            ],
+            [
+              "Garaje norte",
+              "Siga las marcas hasta el garaje y lea la nota sobre el jardín."
+            ],
+            [
+              "piscina suroeste",
+              "Da la vuelta a la casa hacia atrás. Examina la nota junto a la piscina para desbloquear la siguiente pista."
+            ],
+            [
+              "Sitio de construcción",
+              "Encuentra el contenedor amarillo al lado de las máquinas. Utilice la herramienta de corte en la cerradura y lea la cuarta nota."
+            ],
+            [
+              "casa noroeste",
+              "Guarda en otra ranura. Entra por la puerta lateral del garaje y examina el cuaderno del banco de trabajo. Si la puerta está cerrada, revisa las cuatro notas. Completa el encuentro antes de marcarlo."
+            ]
+          ]
+        },
+        "memorial": {
+          "title": "Las pistas de José",
+          "note": "Capítulo 3 · Lleva una linterna. El último marcador indica el complejo, no la entrada exacta.",
+          "steps": [
+            [
+              "Centro · Amigos de la Libertad",
+              "Busque a José Bermúdez sentado frente al monumento. Escuche la conversación completa hasta recibir una dirección en Little Cuba."
+            ],
+            [
+              "Little Cuba · apartamento con bandera cubana",
+              "Sube las escaleras de la derecha. Mira la radio, el cuadro encima, el plano proyectado, las dos fotos y el teléfono de la cocina. Escuche la grabación e identifique la isla en la foto."
+            ],
+            [
+              "Isla Sharktooth · vertiente norte",
+              "Pasa la subida y busca la entrada al norte. Encienda la alimentación a la derecha. Examina el cajón del escritorio, contesta el teléfono y sigue el sonido de la radio. Escuche las grabaciones, vea el protocolo 2 y voltee la foto de la caja fuerte.",
+              "Entrada 010317 · caja fuerte 2975."
+            ],
+            [
+              "Big Pine · referencia compleja",
+              "Busque una trampilla entre los árboles a la derecha de la entrada principal. Usa el teclado en el árbol. Baje, encienda la alimentación en el extremo izquierdo y siga los pitidos hasta las grabaciones. Vuelve atrás, sigue recto, gira a la derecha y agáchate hasta la sala de control. Pulsa el primer botón y echa un vistazo a la sala abierta.",
+              "Teclado del árbol · 085355."
+            ]
+          ]
+        },
+        "rumba": {
+          "title": "Proyecto Rumba",
+          "note": "Después de las pistas de José · primero elige el personaje que debería recibir el bono de concentración. Guardar antes de sentarse. Los escalones internos no tienen pasadores separados.",
+          "steps": [
+            [
+              "Gran Pino · sala de control",
+              "Regrese al panel dentro del complejo. Pulsa el segundo botón iluminado y ve a la izquierda hasta la habitación con el televisor. Siéntate para empezar."
+            ],
+            [
+              "Primer circuito",
+              "Sigue las señales de salida hasta regresar al inicio. Contesta el teléfono rojo, pasa por el mostrador e interactúa con el reloj. Ve a la oficina, entra por la ventana, contesta y vuelve al reloj."
+            ],
+            [
+              "Recepción · puerta a la derecha",
+              "Abra la puerta del teclado y elija Buscar la fuente en la computadora. Dirígete al laboratorio, contesta el teléfono y regresa al reloj.",
+              "Puerta 090607 · contraseña del juego President Russo 0612."
+            ],
+            [
+              "Último circuito",
+              "En el laboratorio, amplía la foto hasta que la pantalla cambie de color y recoge el objeto. Usa el reloj una vez más. En su computadora, elija Romper el ciclo. Atraviesa las puertas rojas y completa el objetivo hasta el final del pasillo."
+            ]
+          ]
+        }
+      },
+      "stops": {
+        "1-2": {
+          "landmark-002": "Brian's Marina · referencia para el regreso en hidroavión."
+        },
+        "1-3": {
+          "safehouse-001": "Casa de Jason · Repara la barandilla, las escaleras, el techo y la pared. Luego pinta la pared.",
+          "magazine-045": "Recoge Orca en el aparador, junto a la lámpara.",
+          "magazine-041": "Busca Lethal by Design en la mesa del comedor.",
+          "ammu-nation-006": "Cuando termines, ve a la tienda de Chuck."
+        },
+        "1-14": {
+          "safehouse-001": "Regreso opcional al balcón después de la misión."
+        },
+        "1-20": {
+          "safehouse-001": "Inspección final de la casa antes de la misión."
+        },
+        "1-21": {
+          "magazine-058": "Al salir, busque Passion B.C. en la esquina del mostrador. Utilice la descripción para encontrar el objeto dentro del escenario."
+        },
+        "2-11": {
+          "safehouse-003": "Revise el Starlet Motel."
+        },
+        "3-15": {
+          "magazine-109": "Durante Credit Check, busca el libro en la mesa del piso de arriba."
+        },
+        "3-26": {
+          "safehouse-007": "Garaje Del Rio Boulevard · verifique el código en la computadora portátil del apartamento."
+        }
+      }
+    }
+  }
 }

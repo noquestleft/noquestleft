@@ -424,6 +424,7 @@ aside a {
   font-variant-numeric: tabular-nums;
 }
 #mapState,
+#official,
 #sourceMap,
 #mapHint {
   display: block;
@@ -432,6 +433,7 @@ aside a {
   margin: 4px 0;
   text-transform: none;
 }
+#official,
 #sourceMap {
   color: #dae6e2;
   text-decoration: underline;

@@ -341,3 +341,61 @@ test("Only the browser client is public on standalone installations", async () =
     assert.equal((await get(path)).code, 404);
   }
 });
+
+test("Translate all guide steps, tasks, stops and mysteries without changing progress keys", async () => {
+  for (const name of ["vale", "leonida"]) {
+    const g = JSON.parse((await get("/" + name + ".json")).body);
+    const original = JSON.stringify(g);
+    for (const lang of ["en", "es", "pt-BR"]) {
+      const { steps, mysteries, stopLabels } = engine.localizedGuide(g, lang);
+      for (const [i, s] of steps.entries()) {
+        const base = g.steps[i];
+        assert.equal(s.id, base.id);
+        assert.deepEqual(s.point, base.point);
+        if (lang === "pt-BR") assert.deepEqual(s, base);
+        else {
+          assert.ok(s.instruction && s.instruction !== base.instruction, s.id);
+          if (name === "vale")
+            assert.ok(
+              s.title !== base.title && s.quest.split(" · ").length === 2,
+            );
+        }
+        for (const [j, t] of s.tasks.entries()) {
+          const row = base.tasks[j];
+          assert.equal(t.id, row.id);
+          assert.equal(t.deadline, row.deadline);
+          assert.deepEqual(t.requires, row.requires);
+          if (lang !== "pt-BR") {
+            assert.ok(g.translations[lang].tasks[t.id].title);
+            if (row.detail)
+              assert.ok(t.detail && t.detail !== row.detail, t.id);
+          }
+        }
+      }
+      if (name === "leonida" && lang !== "pt-BR") {
+        assert.equal(Object.keys(stopLabels["1-3"]).length, 4);
+        assert.equal(
+          Object.values(stopLabels).flatMap(Object.values).length,
+          11,
+        );
+        for (const [i, m] of mysteries.entries()) {
+          const route = g.mysteries[i];
+          assert.notEqual(m.note, route.note);
+          for (const [j, row] of m.steps.entries()) {
+            assert.equal(row[0], route.steps[j][0]);
+            assert.equal(row[3], route.steps[j][3]);
+            assert.notEqual(row[2], route.steps[j][2]);
+            if (route.steps[j][4]) {
+              assert.notEqual(row[4], route.steps[j][4]);
+              assert.deepEqual(
+                row[4].match(/\d+/g),
+                route.steps[j][4].match(/\d+/g),
+              );
+            }
+          }
+        }
+      }
+    }
+    assert.equal(JSON.stringify(g), original);
+  }
+});

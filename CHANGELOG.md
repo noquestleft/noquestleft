@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Localized both campaigns, checklists, route stops and guided mysteries in English and Spanish. Added official game links and separate credits for community sources.
+
 - Highlighted the open-source guide in all three languages and linked directly to the repository.
 
 - Explained how to use the map, progress checklist and missable alerts on the library page in all three languages.

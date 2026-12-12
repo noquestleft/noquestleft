@@ -58,8 +58,8 @@
       }
     },
     "library": "Campaigns",
-    "guide": "Guide · PT-BR",
-    "notice": "Community route in Portuguese. Locations and deadlines are estimates. Check your journal and keep a separate save.",
+    "guide": "Guide",
+    "notice": "Community route. Locations and deadlines are estimates. Check your journal and keep a separate save.",
     "gate": "Review the chapter before starting this mission.",
     "before": "Before starting",
     "during": "During this mission",
@@ -203,8 +203,8 @@
     "first": "Every quest.",
     "accent": "Nothing missed.",
     "tagline": "No Quest Left is an open-source interactive game guide. Find your next stop on the map, check off what you’ve done and see which quests and items you might miss before moving on.",
-    "cityInfo": "91 missions · 6 mysteries · PT-BR",
-    "castleInfo": "163 steps · 33 alerts · PT-BR",
+    "cityInfo": "91 missions · 6 mysteries",
+    "castleInfo": "163 steps · 33 alerts",
     "begin": "Start guide",
     "resume": "Resume",
     "private": "Saved in this browser. No account required.",
@@ -246,7 +246,8 @@
     "overwriteCloud": "Replace this game’s account progress?",
     "overwriteDevice": "Discard local account changes for this game?",
     "unsent": "This browser has pending changes. Sign out and retry on the next sign-in?",
-    "backupCloud": "Download account save"
+    "backupCloud": "Download account save",
+    "official": "Official game site ↗"
   },
   "pt-BR": {
     "headline": "Cada missão. Nada perdido.",
@@ -307,7 +308,7 @@
       }
     },
     "library": "Campanhas",
-    "guide": "Guia · PT-BR",
+    "guide": "Guia",
     "notice": "Roteiro da comunidade. Locais e prazos são estimativas. Confira o diário e mantenha um save separado.",
     "gate": "Revise o capítulo antes de iniciar esta missão.",
     "before": "Antes de iniciar",
@@ -452,8 +453,8 @@
     "first": "Cada missão.",
     "accent": "Nada perdido.",
     "tagline": "O No Quest Left é um guia interativo de código aberto para acompanhar suas partidas. Veja a próxima parada no mapa, marque o que já fez e confira quais missões e itens pode perder antes de avançar.",
-    "cityInfo": "91 missões · 6 mistérios · PT-BR",
-    "castleInfo": "163 etapas · 33 alertas · PT-BR",
+    "cityInfo": "91 missões · 6 mistérios",
+    "castleInfo": "163 etapas · 33 alertas",
     "begin": "Começar guia",
     "resume": "Continuar",
     "private": "Progresso salvo neste navegador, sem cadastro.",
@@ -495,7 +496,8 @@
     "overwriteCloud": "Substituir o progresso da conta para este jogo?",
     "overwriteDevice": "Descartar as alterações locais da conta para este jogo?",
     "unsent": "Há alterações pendentes neste navegador. Sair e tentar enviar ao entrar novamente?",
-    "backupCloud": "Baixar da conta"
+    "backupCloud": "Baixar da conta",
+    "official": "Site oficial do jogo ↗"
   },
   "es": {
     "headline": "Cada misión. Sin perderte nada.",
@@ -556,8 +558,8 @@
       }
     },
     "library": "Campañas",
-    "guide": "Guía · PT-BR",
-    "notice": "Ruta comunitaria en portugués. Ubicaciones y plazos estimados. Consulta el diario y guarda en otra ranura.",
+    "guide": "Guía",
+    "notice": "Ruta comunitaria. Ubicaciones y plazos estimados. Consulta el diario y guarda en otra ranura.",
     "gate": "Revisa el capítulo antes de iniciar esta misión.",
     "before": "Antes de empezar",
     "during": "Durante esta misión",
@@ -701,8 +703,8 @@
     "first": "Cada misión.",
     "accent": "Sin perderte nada.",
     "tagline": "No Quest Left es una guía interactiva de código abierto para acompañarte mientras juegas. Busca tu próximo destino en el mapa, marca lo que ya hiciste y revisa qué misiones y objetos podrías perderte antes de avanzar.",
-    "cityInfo": "91 misiones · 6 misterios · PT-BR",
-    "castleInfo": "163 pasos · 33 avisos · PT-BR",
+    "cityInfo": "91 misiones · 6 misterios",
+    "castleInfo": "163 pasos · 33 avisos",
     "begin": "Empezar guía",
     "resume": "Continuar",
     "private": "Progreso en este navegador. Sin registro.",
@@ -744,6 +746,7 @@
     "overwriteCloud": "¿Reemplazar el progreso de este juego en la cuenta?",
     "overwriteDevice": "¿Descartar cambios locales de la cuenta para este juego?",
     "unsent": "Hay cambios pendientes. ¿Salir y reintentar al iniciar sesión?",
-    "backupCloud": "Descargar de la cuenta"
+    "backupCloud": "Descargar de la cuenta",
+    "official": "Sitio oficial del juego ↗"
   }
 }
