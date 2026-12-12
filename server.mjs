@@ -8,6 +8,7 @@ export function serve(local = false) {
     "/navigation.js": "web/navigation.js",
     "/account.js": "web/account.js",
     "/app.js": "web/app.js",
+    "/guide.js": "web/guide.js",
     "/map.svg": "web/map.svg",
     "/vale.json": "web/vale.json",
     "/leonida.json": "web/leonida.json",

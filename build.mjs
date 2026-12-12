@@ -21,6 +21,7 @@ for (const name of [
   "icon-512.png",
   "style.css",
   "app.js",
+  "guide.js",
   "account.js",
   "navigation.js",
   "map.svg",

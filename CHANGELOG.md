@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a draggable mobile guide panel, a split desktop view, searchable map layers, visit counts and a shortcut to required tasks. Existing campaign saves remain compatible.
+
 - Localized both campaigns, checklists, route stops and guided mysteries in English and Spanish. Added official game links and separate credits for community sources.
 
 - Highlighted the open-source guide in all three languages and linked directly to the repository.

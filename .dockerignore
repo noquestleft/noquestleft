@@ -4,6 +4,7 @@
 !web/style.css
 !web/map.svg
 !web/app.js
+!web/guide.js
 !web/demo.json
 !server.mjs
 !core.js

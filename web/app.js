@@ -12,7 +12,7 @@ async function start() {
       async (path) => {
         const response = await fetch(
           ["locales.json", "leonida.json", "vale.json"].includes(path)
-            ? path + "?v=guide3"
+            ? path + "?v=gps1"
             : path,
         );
         if (!response.ok) throw Error(path);
@@ -20,7 +20,8 @@ async function start() {
       },
     ),
   );
-  const renderChart = guide ? navigation(game, choice, draw) : null;
+  const deck = guide ? guideDeck(choice) : null;
+  const renderChart = guide ? navigation(game, choice, draw, deck) : null;
   if (guide) {
     if (ultimate) game.id += "-ultimate";
     for (const s of game.steps)
@@ -288,6 +289,7 @@ async function start() {
     tasks.replaceChildren();
     if (guide) {
       const { active, pending } = Companion.review(steps, n, state.checked);
+      deck.prepare(t, steps, state, pending);
       renderChart(n, active, state.checked, t, state.visits || [], (visits) =>
         save({ ...state, visits }),
       );
@@ -364,7 +366,8 @@ async function start() {
         box.disabled = needed.length > 0;
         tag.textContent =
           row.deadline === step.id ? t[row.timing] : t.suggested;
-        copy.append(tag, row.title);
+        if (row.deadline === step.id || pending.length) copy.append(tag);
+        copy.append(row.title);
         if (row.detail) copy.append(" · " + row.detail);
         if (needed.length)
           copy.append(
@@ -390,6 +393,7 @@ async function start() {
         label.append(box, copy);
         tasks.append(label);
       }
+      deck.render();
       return;
     }
     const checks = (step?.checks || []).map((text, i) => ({
@@ -465,7 +469,6 @@ async function start() {
   el("advance").onclick = () => {
     if (!el("advance").disabled) {
       save({ ...state, cursor: state.cursor + 1 });
-      if (guide) el("journey").scrollIntoView?.({ block: "start" });
     }
   };
   el("undo").onclick = () => {

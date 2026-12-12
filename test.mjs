@@ -32,6 +32,7 @@ test("Serve only public files and keep companion ports local", async () => {
     "/map.svg",
     "/core.js",
     "/app.js",
+    "/guide.js",
     "/demo.json",
     "/llms.txt",
     "/LICENSE",
@@ -397,5 +398,43 @@ test("Translate all guide steps, tasks, stops and mysteries without changing pro
       }
     }
     assert.equal(JSON.stringify(g), original);
+  }
+});
+
+test("Guide layout and language controls ship together on standalone hosts", async () => {
+  const html = (await get("/")).body;
+  const keys = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
+  assert.equal(new Set(keys).size, keys.length);
+  for (const id of [
+    "guideSheet",
+    "grip",
+    "dock",
+    "findPlace",
+    "review",
+    "advance",
+    "tasks",
+    "stops",
+    "mysteryBox",
+    "saves",
+    "targets",
+    "chart",
+  ])
+    assert.ok(keys.includes(id), id);
+  const scripts = [...html.matchAll(/<script src="([^"]+)"/g)].map(
+    (m) => m[1].split("?")[0],
+  );
+  assert.ok(
+    scripts.includes("guide.js") &&
+      scripts.indexOf("guide.js") < scripts.indexOf("app.js"),
+  );
+  for (const file of scripts) assert.equal((await get("/" + file)).code, 200);
+  const locales = JSON.parse((await get("/locales.json")).body);
+  for (const locale of Object.values(locales)) {
+    assert.deepEqual(
+      Object.keys(locale.mobile).sort(),
+      Object.keys(locales.en.mobile).sort(),
+    );
+    for (const tab of ["map", "missions", "collection", "secrets", "more"])
+      assert.ok(locale.mobile[tab + "Tab"].length);
   }
 });

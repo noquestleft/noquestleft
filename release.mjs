@@ -25,6 +25,7 @@ const files = [
   "web/index.html",
   "web/style.css",
   "web/app.js",
+  "web/guide.js",
   "web/account.js",
   "web/navigation.js",
   "pack-map.mjs",

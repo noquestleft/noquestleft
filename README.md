@@ -38,6 +38,16 @@ These unofficial checklists draw on our local playthrough notes. The following e
 - The Blood of Dawnwalker · [Atlas](https://dawnwalkergameguide.wiki/map) and [PowerPyx walkthrough](https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/).
 - GTA VI · [Gator Map](https://gatormap.com/), [PC Gamer mission list](https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/) and [PowerPyx completion checklist](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/).
 
+## Using the campaign view
+
+On phones, drag the handle or tap it to adjust the panel. The map button in the top right expands or restores the atlas. On larger screens the guide sits beside the map. Use the target button to return to the objective.
+
+- **Map** shows the current step. Tap the next stop or a numbered marker to read the full instruction. Marking a visit moves to the next unvisited route stop. The mission advances only through **Complete and continue**.
+- **Quests** shows the current checklist, route and completed steps. **Review tasks** takes you to outstanding requirements. Future steps remain hidden.
+- **Collection** searches available map layers and tracks visits by category. Full atlas searches may reveal locations ahead of the story.
+- **Secrets** separates Easter eggs, clues and mystery routes in Leonida. Vale Sangora offers exploration categories.
+- **More** holds save exports, restore, map information, credits and edition switching where supported. Account settings and language are available in the header.
+
 ## Campaign maps
 
 The public chart plots the current reference, a straight line from the previous stop and numbered side stops when coordinates are available. Use the destination selector for overlapping markers. Drag to pan, pinch to zoom, or use the zoom buttons and arrow keys. Coordinates use separate atlas units for each game. A reference is not a verified mission trigger. The opening Dawnwalker markers fall on the atlas margin.
@@ -49,7 +59,7 @@ node pack-map.mjs vale /path/to/tiles ~/Vale.nqlmap
 node pack-map.mjs leonida /path/to/tiles/oficial ~/Leonida.nqlmap
 ```
 
-Vale expects 512px WebP tiles at z/x/y.webp (native level 5). Leonida expects 256px JPEG tiles at z/z,y,x.jpg (level 0 uses 32 units per pixel). Select **Local map** in the matching guide and open the file. Only use trusted files. The browser reads tiles locally and releases the file when you leave or reload the page. The map is separate from your progress export.
+Vale expects 512px WebP tiles at z/x/y.webp (native level 5). Leonida expects 256px JPEG tiles at z/z,y,x.jpg (level 0 uses 32 units per pixel). Select **More → Local map** in the matching guide and open the file. Only use trusted files. The browser reads tiles locally and releases the file when you leave or reload the page. The map is separate from your progress export.
 
 ### Hosted map layers
 

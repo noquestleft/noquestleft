@@ -1,5 +1,5 @@
 "use strict";
-function navigation(game, key, redraw) {
+function navigation(game, key, redraw, deck) {
   const dw = key === "vale",
     canvas = el("chart"),
     ctx = canvas.getContext("2d");
@@ -21,6 +21,7 @@ function navigation(game, key, redraw) {
     epoch = 0;
   const base = "./cartography/v1/" + key + "/";
   let data,
+    omitVisited = false,
     visited = new Set(),
     onVisit,
     hosted = false,
@@ -202,7 +203,7 @@ function navigation(game, key, redraw) {
           button.onclick = () => {
             routeId = route.id;
             selectMode("mystery");
-            el("mysteryBox").scrollIntoView({ block: "center" });
+            deck.open("secrets");
           };
           out.append(button);
         }
@@ -222,14 +223,46 @@ function navigation(game, key, redraw) {
     refresh();
   }
   el("layer").onchange = () => selectMode(el("layer").value);
-  el("expand").onclick = () => {
-    const full = el("navigator").classList.toggle("expanded");
-    el("expand").textContent = full ? "×" : "⛶";
-    el("expand").setAttribute("aria-label", full ? t.closeMap : t.expandMap);
-  };
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && el("navigator").classList.contains("expanded"))
-      el("expand").click();
+  deck.connect({
+    hideVisited(value) {
+      omitVisited = value;
+      refresh();
+    },
+    get points() {
+      return points;
+    },
+    get groups() {
+      return groups;
+    },
+    get ready() {
+      return !!data;
+    },
+    get visited() {
+      return visited;
+    },
+    get selected() {
+      return selected;
+    },
+    get layer() {
+      return el("layer").value;
+    },
+    clear() {
+      selected = [];
+      listRows([]);
+    },
+    toggle,
+    selectMode,
+    locate,
+    fit,
+    show(row) {
+      selectMode(row[1]);
+      center = world(row.slice(3));
+      scale = dw ? 0.4 : 0.85;
+      selected = [row];
+      listRows(selected);
+      refresh();
+      deck.pin(null);
+    },
   });
   function setup() {
     if (!data) return;
@@ -303,7 +336,7 @@ function navigation(game, key, redraw) {
       button.textContent = i + 1 + " · " + p.title;
       button.onclick = () => {
         locate(i + 1);
-        canvas.scrollIntoView({ block: "center" });
+        deck.pin(i + 1);
       };
       div.append(box, button);
       el("stops").append(div);
@@ -363,6 +396,7 @@ function navigation(game, key, redraw) {
     const cells = new Map();
     const reserved = points.map((p) => screen(world(p.point)));
     for (const r of rows) {
+      if (omitVisited && visited.has(r[0])) continue;
       const [x, y] = screen(world([r[3], r[4]]));
       if (x < 0 || y < 0 || x > width || y > height) continue;
       if (
@@ -589,7 +623,11 @@ function navigation(game, key, redraw) {
   el("minus").onclick = () => zoom(0.5);
   el("homePin").onclick = () => (guided() ? focusClue() : locate(0));
   el("wide").onclick = fit;
-  el("targets").onchange = (e) => locate(Number(e.target.value));
+  el("targets").onchange = (e) => {
+    const i = Number(e.target.value);
+    locate(i);
+    deck.pin(i);
+  };
   canvas.onwheel = (e) => {
     if (!e.ctrlKey && !e.metaKey) return;
     e.preventDefault();
@@ -635,16 +673,20 @@ function navigation(game, key, redraw) {
     if (guided()) return;
     for (const pin of hit.slice().reverse()) {
       if (Math.hypot(pin.x - e.offsetX, pin.y - e.offsetY) > 19) continue;
-      if (pin.i != null) locate(pin.i);
-      else {
+      if (pin.i != null) {
+        locate(pin.i);
+        deck.pin(pin.i);
+      } else {
         selected = pin.rows;
         listRows(selected);
+        deck.pin(null);
       }
       return;
     }
     if (["easteregg", "clue"].includes(el("layer").value)) {
       selected = [];
       listRows([]);
+      deck.clearPin();
       return;
     }
     const distances = points.map((p) => {
@@ -655,10 +697,14 @@ function navigation(game, key, redraw) {
       );
     });
     const min = Math.min(...distances);
-    if (min < 20) locate(distances.indexOf(min));
-    else {
+    if (min < 20) {
+      const i = distances.indexOf(min);
+      locate(i);
+      deck.pin(i);
+    } else {
       selected = [];
       listRows([]);
+      deck.clearPin();
     }
   };
   function drawTiles(left, top) {
@@ -872,10 +918,11 @@ function navigation(game, key, redraw) {
       ctx.font = "bold 21px system-ui";
       label("?", x, y + 8, "#eddaff");
     }
-    label("N ↑", 25, 24);
-    label(t.units + " · " + Math.round(65 / scale), width / 2, height - 13);
+    if (width > 600) label("N ↑", width - 90, 37);
+    if (width <= 540) return;
+    label(t.units + " · " + Math.round(65 / scale), width / 2, height - 20);
     ctx.fillStyle = "#d8e7e6";
-    ctx.fillRect(width / 2 - 32, height - 8, 65, 2);
+    ctx.fillRect(width / 2 - 32, height - 15, 65, 2);
   }
   el("loadMap").onclick = () => el("mapFile").click();
   el("mapFile").onchange = async (e) => {
@@ -938,6 +985,7 @@ function navigation(game, key, redraw) {
     el("navigator").hidden = !step;
     if (!step) {
       current = null;
+      points = [];
       el("navigator").classList.remove("expanded");
       el("stops").replaceChildren();
       return;
@@ -947,7 +995,7 @@ function navigation(game, key, redraw) {
     const last = points[chosen]?.id;
     current = step;
     if (reset) {
-      if (ready && el("layer").value === "mystery") {
+      if (ready && el("layer").value !== "near") {
         el("layer").value = "near";
         lastTarget = null;
       }

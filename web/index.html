@@ -21,7 +21,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@NoQuestLeft" />
     <link rel="icon" href="logo.svg?v=account1" />
-    <link rel="stylesheet" href="style.css?v=guide3" />
+    <link rel="stylesheet" href="style.css?v=gps1" />
   </head>
   <body>
     <header>
@@ -148,6 +148,46 @@
           ><progress aria-labelledby="count" max="5" value="0"></progress>
         </div>
       </section>
+      <template id="guideTemplate">
+        <div id="guideSheet">
+          <button id="grip" aria-controls="sheetBody"><span></span></button>
+          <div id="sheetBody">
+            <section id="focusBox">
+              <div class="eyeline">
+                <small id="focusLabel"></small><button id="dismiss">×</button>
+              </div>
+              <div id="focusDetail"></div>
+            </section>
+            <section id="brief">
+              <div class="eyeline">
+                <small id="stage"></small><span id="remaining"></span>
+              </div>
+              <div id="objective"></div>
+            </section>
+            <section id="log">
+              <h2></h2>
+              <div id="timeline"></div>
+            </section>
+            <section id="atlasTools">
+              <h2></h2>
+              <input type="search" id="findPlace" autocomplete="off" />
+              <div id="layerTools"></div>
+              <div id="results"></div>
+            </section>
+            <section id="discover">
+              <h2></h2>
+              <div id="discoverTools"></div>
+            </section>
+            <section id="extras"><h2></h2></section>
+          </div>
+          <div id="actions"><button id="review"></button></div>
+        </div>
+        <nav id="dock"></nav>
+        <div id="mapBar">
+          <button id="find"><span></span></button><button id="filters"></button>
+        </div>
+        <button id="recenter"></button><button id="credit"></button>
+      </template>
       <article id="player" hidden>
         <section id="journey" hidden>
           <small id="region"></small>
@@ -245,9 +285,10 @@
         ><a href="https://x.com/NoQuestLeft">X</a>
       </aside>
     </main>
-    <script src="core.js?v=guide3"></script>
-    <script src="navigation.js?v=guide3"></script>
+    <script src="core.js?v=gps1"></script>
+    <script src="navigation.js?v=gps1"></script>
     <script src="account.js?v=account1"></script>
-    <script src="app.js?v=guide3"></script>
+    <script src="guide.js?v=gps1"></script>
+    <script src="app.js?v=gps1"></script>
   </body>
 </html>
