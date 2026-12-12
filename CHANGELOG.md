@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a campaign library with original artwork, edition-specific resume links, new icons and a sharing card. Existing saves keep their original keys.
+
 - Introduced the No Quest Left name and original map pin.
 - Added English and Spanish alongside Brazilian Portuguese in Sea of Glass.
 - Preserved existing demo progress when changing languages.

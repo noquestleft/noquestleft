@@ -4,7 +4,7 @@
 
 Follow a campaign one step at a time. The map shows your route so far. Before a chapter closes, a checklist calls out anything you could miss and blocks the next step until you check it off.
 
-Try **Sea of Glass**, an original five-step walkthrough in English, Brazilian Portuguese and Spanish. Switch languages without losing progress. The lines connect destinations directly. They do not calculate walking routes.
+Choose a game from the library or open `?game=demo` to try **Sea of Glass**, an original five-step walkthrough in English, Brazilian Portuguese and Spanish. Switch languages without losing progress. The lines connect destinations directly. They do not calculate walking routes.
 
 ## Quick start
 

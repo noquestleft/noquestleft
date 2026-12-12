@@ -8,15 +8,29 @@
       content="Follow a campaign one step at a time and check missable items before moving on."
     />
     <title>No Quest Left</title>
-    <link rel="icon" href="logo.svg" />
-    <link rel="stylesheet" href="style.css?v=secret1" />
+    <meta name="theme-color" content="#0c1014" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-180.png" />
+    <meta property="og:title" content="No Quest Left" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Interactive campaign guides, maps and missable checklists. Every quest. Nothing missed."
+    />
+    <meta property="og:image" content="https://noquestleft.com/share.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@NoQuestLeft" />
+    <link rel="icon" href="logo.svg?v=library1" />
+    <link rel="stylesheet" href="style.css?v=library1" />
   </head>
   <body>
     <header>
-      <strong
-        ><img src="logo.svg" alt="" width="42" height="42" />No Quest
-        Left</strong
-      >
+      <a href="./" id="brand"
+        ><strong
+          ><img src="logo.svg?v=library1" alt="" width="42" height="42" />No
+          Quest Left</strong
+        ></a
+      ><a href="./" id="back" hidden></a>
       <select id="language" aria-label="Language">
         <option value="en">English</option>
         <option value="pt-BR">Português</option>
@@ -24,34 +38,62 @@
       </select>
     </header>
     <main>
-      <nav id="games" hidden></nav>
-      <section class="intro">
-        <h1 id="headline">Every quest. Nothing missed.</h1>
-        <p id="lead">
-          Follow one step at a time. Check missable items before leaving each
-          chapter.
-        </p>
+      <p id="loadError" role="alert" hidden></p>
+      <section id="shelf" hidden>
+        <div class="mast">
+          <small id="eyebrow"></small>
+          <h1><span id="first"></span> <em id="accent"></em></h1>
+          <p id="tagline"></p>
+        </div>
+        <nav id="covers">
+          <div class="card">
+            <a href="?game=leonida" id="city">
+              <img src="coast.svg" alt="" />
+              <div class="copy">
+                <small>Leonida</small>
+                <h2>GTA VI</h2>
+                <p id="cityInfo"></p>
+                <div class="action">
+                  <span id="cityStart"></span><span>→</span>
+                </div>
+              </div></a
+            >
+            <a
+              class="ultimate"
+              href="?game=leonida&amp;edition=ultimate"
+              id="special"
+            ></a>
+          </div>
+          <div class="card">
+            <a href="?game=vale" id="castle">
+              <img src="keep.svg" alt="" />
+              <div class="copy">
+                <small>Vale Sangora</small>
+                <h2>The Blood of Dawnwalker</h2>
+                <p id="castleInfo"></p>
+                <div class="action">
+                  <span id="castleStart"></span><span>→</span>
+                </div>
+              </div></a
+            >
+          </div>
+        </nav>
+        <div class="try">
+          <span id="private"></span><a href="?game=demo" id="tryDemo"></a>
+        </div>
       </section>
-      <nav id="library">
-        <a id="leonida" href="?game=leonida"
-          >GTA VI<small>Leonida · PT-BR</small></a
-        >
-        <a id="vale" href="?game=vale"
-          >The Blood of Dawnwalker<small>Vale Sangora · PT-BR</small></a
-        >
-        <a id="sample" href="?game=demo"></a>
-      </nav>
-      <section class="heading">
+      <nav id="games" hidden></nav>
+      <section id="heading" class="heading" hidden>
         <div>
           <small id="demo">Interactive demo</small>
-          <h2 id="campaign">Sea of Glass</h2>
+          <h1 id="campaign">Sea of Glass</h1>
         </div>
         <div>
           <span id="count"></span
           ><progress aria-labelledby="count" max="5" value="0"></progress>
         </div>
       </section>
-      <article>
+      <article id="player" hidden>
         <section id="journey" hidden>
           <small id="region"></small>
           <h2 id="area"></h2>
@@ -133,7 +175,7 @@
           ><button class="minor" id="undo" disabled>Undo</button>
         </div>
       </article>
-      <footer>
+      <footer id="saves" hidden>
         <span id="status" role="status"></span>
         <div>
           <button id="export">Export</button><button id="import">Restore</button
@@ -147,8 +189,8 @@
         ><a href="https://x.com/NoQuestLeft">X</a>
       </aside>
     </main>
-    <script src="core.js?v=secret1"></script>
-    <script src="navigation.js?v=secret1"></script>
-    <script src="app.js?v=secret1"></script>
+    <script src="core.js?v=library1"></script>
+    <script src="navigation.js?v=library1"></script>
+    <script src="app.js?v=library1"></script>
   </body>
 </html>

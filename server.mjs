@@ -11,7 +11,14 @@ export function serve(local = false) {
     "/vale.json": "web/vale.json",
     "/leonida.json": "web/leonida.json",
     "/demo.json": "web/demo.json",
+    "/share.png": "web/share.png",
+    "/site.webmanifest": "web/site.webmanifest",
+    "/icon-180.png": "web/icon-180.png",
+    "/icon-192.png": "web/icon-192.png",
+    "/icon-512.png": "web/icon-512.png",
     "/logo.svg": "web/logo.svg",
+    "/coast.svg": "web/coast.svg",
+    "/keep.svg": "web/keep.svg",
     "/locales.json": "web/locales.json",
     "/core.js": "core.js",
     "/llms.txt": "llms.txt",
@@ -21,6 +28,8 @@ export function serve(local = false) {
     html: "text/html",
     css: "text/css",
     js: "text/javascript",
+    png: "image/png",
+    webmanifest: "application/manifest+json",
     svg: "image/svg+xml",
     json: "application/json",
   };
@@ -50,7 +59,9 @@ export function serve(local = false) {
     }
     res.setHeader(
       "Content-Type",
-      (mime[file.split(".").pop()] || "text/plain") + "; charset=utf-8",
+      file.endsWith(".png")
+        ? mime.png
+        : (mime[file.split(".").pop()] || "text/plain") + "; charset=utf-8",
     );
     fs.createReadStream(new URL(file, import.meta.url))
       .on("error", () => res.destroy())

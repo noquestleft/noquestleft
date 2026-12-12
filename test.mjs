@@ -74,6 +74,7 @@ test("Keep chapter gates, undo, imports and reloads consistent across languages"
   );
   let raw = null;
   const context = vm.createContext({
+    location: { search: "?game=demo" },
     URLSearchParams,
     document: {
       documentElement: {},
@@ -272,4 +273,64 @@ test("Leonida keeps clues distinct from route completion and gates related myste
     }
   }
   assert.equal(completed.size, 3);
+});
+
+test("Library resumes Ultimate without replacing the Standard save", async () => {
+  const elements = Object.fromEntries(
+    [...(await get("/")).body.matchAll(/id="([^"]+)"/g)].map(([, id]) => [
+      id,
+      { setAttribute() {} },
+    ]),
+  );
+  const storage = new Map([
+    [
+      "questlyn:leonida-ultimate",
+      JSON.stringify({
+        version: 1,
+        campaign: "leonida-ultimate",
+        cursor: 3,
+        checked: [],
+      }),
+    ],
+  ]);
+  const events = {};
+  const context = vm.createContext({
+    URLSearchParams,
+    location: { search: "" },
+    window: { addEventListener: (k, f) => (events[k] = f) },
+    document: { documentElement: {}, getElementById: (id) => elements[id] },
+    localStorage: { getItem: (k) => storage.get(k) },
+    fetch: async (path) => ({
+      ok: true,
+      json: async () => JSON.parse((await get("/" + path)).body),
+    }),
+  });
+  await vm.runInContext((await get("/app.js")).body, context);
+  assert.equal(elements.shelf.hidden, false);
+  assert.equal(elements.player.hidden, true);
+  assert.equal(elements.city.href, "?game=leonida&edition=ultimate");
+  assert.match(elements.cityStart.textContent, /3\/91/);
+  storage.set(
+    "questlyn:leonida",
+    JSON.stringify({ version: 1, campaign: "leonida", cursor: 1, checked: [] }),
+  );
+  events.pageshow();
+  assert.equal(elements.city.href, "?game=leonida");
+  assert.match(elements.cityStart.textContent, /1\/91/);
+  assert.match(elements.special.textContent, /3\/91/);
+  assert.equal(storage.size, 2);
+});
+test("The launch manifest and library art are on the public allowlist", async () => {
+  const manifest = JSON.parse((await get("/site.webmanifest")).body);
+  assert.equal(manifest.start_url, "./");
+  for (const name of [
+    ...manifest.icons.map((i) => i.src),
+    "share.png",
+    "icon-180.png",
+    "coast.svg",
+    "keep.svg",
+    "logo.svg",
+  ]) {
+    assert.equal((await get("/" + name)).code, 200);
+  }
 });

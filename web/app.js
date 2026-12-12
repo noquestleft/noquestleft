@@ -4,14 +4,15 @@ const notify = (text) => (el("status").textContent = text);
 async function start() {
   const params = new URLSearchParams(globalThis.location?.search);
   const choice = params.get("game");
+  const home = !["leonida", "vale", "demo"].includes(choice);
   const guide = choice === "leonida" || choice === "vale";
   const ultimate = choice === "leonida" && params.get("edition") === "ultimate";
   const [game, links, locales] = await Promise.all(
     [guide ? choice + ".json" : "demo.json", "games.json", "locales.json"].map(
       async (path) => {
         const response = await fetch(
-          guide && ["locales.json", "leonida.json"].includes(path)
-            ? path + "?v=secret1"
+          (home || guide) && ["locales.json", "leonida.json"].includes(path)
+            ? path + "?v=library1"
             : path,
         );
         if (!response.ok) throw Error(path);
@@ -31,7 +32,7 @@ async function start() {
       ? "?game=leonida"
       : "?game=leonida&edition=ultimate";
   }
-  el(guide ? choice : "sample").setAttribute("aria-current", "page");
+
   // Keep the original storage key so existing players can resume.
   let lang = globalThis.navigator?.language?.split("-")[0] || "en";
   if (lang === "pt") lang = "pt-BR";
@@ -54,8 +55,6 @@ async function start() {
     for (const id of ["games", "language"])
       el(id).setAttribute("aria-label", t[id]);
     for (const id of [
-      "headline",
-      "lead",
       "campaign",
       "demo",
       "advance",
@@ -65,8 +64,7 @@ async function start() {
       "host",
     ])
       el(id).textContent = t[id];
-    el("library").setAttribute("aria-label", t.library);
-    el("sample").textContent = t.demo;
+
     if (guide) {
       el("demo").textContent = t.guide;
       el("campaign").textContent =
@@ -79,16 +77,77 @@ async function start() {
       el("notice").textContent = t.notice;
       el("edition").textContent = ultimate ? t.standard : t.edition;
     }
+    el("back").hidden = home;
+    el("back").textContent = "← " + t.back;
+    el("shelf").hidden = !home;
+    for (const id of ["heading", "player", "saves"]) el(id).hidden = home;
+    if (home) {
+      for (const id of [
+        "eyebrow",
+        "first",
+        "accent",
+        "tagline",
+        "cityInfo",
+        "castleInfo",
+        "private",
+        "tryDemo",
+      ])
+        el(id).textContent = t[id];
+      const label = (id, total) => {
+        try {
+          const save = JSON.parse(localStorage.getItem("questlyn:" + id));
+          if (
+            save?.campaign === id &&
+            save.version === 1 &&
+            Number.isInteger(save.cursor) &&
+            save.cursor >= 0 &&
+            save.cursor <= total
+          ) {
+            if (save.cursor === total)
+              return t.complete + " · " + total + "/" + total;
+            if (save.cursor || save.checked?.length || save.visits?.length)
+              return t.resume + " · " + save.cursor + "/" + total;
+          }
+        } catch {}
+        return t.begin;
+      };
+      const standard = label("leonida", 91),
+        ultimateLabel = label("leonida-ultimate", 91);
+      const preferUltimate = ultimateLabel !== t.begin && standard === t.begin;
+      el("city").href = preferUltimate
+        ? "?game=leonida&edition=ultimate"
+        : "?game=leonida";
+      el("special").href = preferUltimate
+        ? "?game=leonida"
+        : "?game=leonida&edition=ultimate";
+      el("special").textContent =
+        (preferUltimate
+          ? "Standard"
+          : ultimateLabel === t.begin
+            ? "Ultimate"
+            : "Ultimate · " + ultimateLabel) + " ↗";
+      el("cityStart").textContent = preferUltimate
+        ? "Ultimate · " + ultimateLabel
+        : standard;
+      el("castleStart").textContent = label("vale", 163);
+      el("covers").setAttribute("aria-label", t.library);
+    }
     report(message);
   }
   localize();
+  if (home) {
+    window.addEventListener("pageshow", localize);
+    window.addEventListener("storage", (e) => {
+      if (!e.key || e.key.startsWith("questlyn:")) localize();
+    });
+  }
   el("language").onchange = () => {
     lang = el("language").value;
     try {
       localStorage.setItem("nql.language", lang);
     } catch {}
     localize();
-    draw();
+    if (!home) draw();
   };
   const key = "questlyn:" + game.id;
   for (const [name, place, port] of links) {
@@ -102,6 +161,7 @@ async function start() {
     el("games").append(a);
     el("games").hidden = false;
   }
+  if (home) return;
   function validate(data) {
     if (
       data?.campaign !== game.id ||
@@ -413,4 +473,8 @@ async function start() {
   };
   draw();
 }
-start().catch(() => notify("Could not load the campaign. Check the server."));
+start().catch(() => {
+  el("loadError").hidden = false;
+  el("loadError").textContent =
+    "Could not load No Quest Left. Please reload the page.";
+});

@@ -198,7 +198,19 @@
     "noPin": "No separate pin. Follow the in-game instructions.",
     "separate": "Mystery progress is separate from visits and campaign progress.",
     "openMystery": "Open mystery",
-    "suggestedFrom": "Suggested from chapter"
+    "suggestedFrom": "Suggested from chapter",
+    "eyebrow": "Interactive guides",
+    "first": "Every quest.",
+    "accent": "Nothing missed.",
+    "tagline": "Follow the map and catch missable items before the chapter ends.",
+    "cityInfo": "91 missions · 6 mysteries · PT-BR",
+    "castleInfo": "163 steps · 33 alerts · PT-BR",
+    "begin": "Start guide",
+    "resume": "Resume",
+    "private": "Saved in this browser. No account required.",
+    "tryDemo": "Try the demo",
+    "back": "Games",
+    "complete": "Complete"
   },
   "pt-BR": {
     "headline": "Cada missão. Nada perdido.",
@@ -399,7 +411,19 @@
     "noPin": "Etapa sem pino próprio. Siga as instruções no jogo.",
     "separate": "O progresso do mistério é independente das visitas e da campanha.",
     "openMystery": "Abrir mistério",
-    "suggestedFrom": "Sugerido a partir do capítulo"
+    "suggestedFrom": "Sugerido a partir do capítulo",
+    "eyebrow": "Guias interativos",
+    "first": "Cada missão.",
+    "accent": "Nada perdido.",
+    "tagline": "Siga o mapa e confira o que pode perder antes de fechar o capítulo.",
+    "cityInfo": "91 missões · 6 mistérios · PT-BR",
+    "castleInfo": "163 etapas · 33 alertas · PT-BR",
+    "begin": "Começar guia",
+    "resume": "Continuar",
+    "private": "Progresso salvo neste navegador, sem cadastro.",
+    "tryDemo": "Testar demonstração",
+    "back": "Jogos",
+    "complete": "Concluído"
   },
   "es": {
     "headline": "Cada misión. Sin perderte nada.",
@@ -600,6 +624,18 @@
     "noPin": "Sin marcador propio. Sigue las instrucciones del juego.",
     "separate": "El progreso del misterio es independiente de las visitas y la campaña.",
     "openMystery": "Abrir misterio",
-    "suggestedFrom": "Sugerido desde el capítulo"
+    "suggestedFrom": "Sugerido desde el capítulo",
+    "eyebrow": "Guías interactivas",
+    "first": "Cada misión.",
+    "accent": "Sin perderte nada.",
+    "tagline": "Sigue el mapa y revisa lo que puedes perder antes de cerrar cada capítulo.",
+    "cityInfo": "91 misiones · 6 misterios · PT-BR",
+    "castleInfo": "163 pasos · 33 avisos · PT-BR",
+    "begin": "Empezar guía",
+    "resume": "Continuar",
+    "private": "Progreso en este navegador. Sin registro.",
+    "tryDemo": "Probar la demo",
+    "back": "Juegos",
+    "complete": "Completado"
   }
 }
