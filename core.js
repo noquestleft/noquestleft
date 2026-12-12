@@ -78,6 +78,18 @@
         ),
     };
   }
+  // A single atlas layer can contain several different kinds of pickups.
+  function itemLabel(game, locale, [id, layer, title], instruction) {
+    const [kind, canonical] = game.items?.[id] || [];
+    const name = game.itemNames?.[id] ?? canonical ?? title;
+    const type = locale.itemTypes?.[kind];
+    if (instruction)
+      return instruction.replace(" {type}", type ? " (" + type + ")" : "");
+    return type
+      ? name + " (" + type + ")"
+      : locale.kinds[layer] + " · " + title;
+  }
+
   // Always start from the original language. IDs and coordinates never come from translations.
   function localizedGuide(source, lang) {
     const copy = source.translations?.[lang];
@@ -85,7 +97,8 @@
       return {
         steps: source.steps,
         mysteries: source.mysteries,
-        stopLabels: {},
+        stopLabels: source.stops || {},
+        itemNames: source.itemNames,
       };
     const steps = source.steps.map((s) => ({
       ...s,
@@ -107,9 +120,15 @@
         ]),
       };
     });
-    return { steps, mysteries, stopLabels: copy.stops || {} };
+    return {
+      steps,
+      mysteries,
+      stopLabels: copy.stops || {},
+      itemNames: copy.itemNames,
+    };
   }
   const api = {
+    itemLabel,
     localizedGuide,
     review,
     available,

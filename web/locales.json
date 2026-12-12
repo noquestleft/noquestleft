@@ -134,7 +134,7 @@
       "drone": "Drone",
       "fishing": "Fishing",
       "knife": "Knife",
-      "magazine": "Magazine",
+      "magazine": "Magazines and books",
       "mural": "Mural",
       "playlist": "Playlist",
       "range": "Range",
@@ -273,6 +273,20 @@
       "foundOnly": "Hide visited",
       "atlasHint": "Browsing the full atlas may reveal locations ahead.",
       "routeStops": "Route stops"
+    },
+    "itemTypes": {
+      "book": "Book",
+      "magazine": "Magazine",
+      "comic": "Comic",
+      "style": "Style magazine",
+      "tattoo": "Tattoo magazine",
+      "brochure": "Brochure",
+      "logbook": "Logbook",
+      "tattooDesign": "Tattoo",
+      "makeup": "Makeup",
+      "rack": "Magazine rack",
+      "magazines": "Magazines",
+      "reading": "Reading material"
     }
   },
   "pt-BR": {
@@ -549,6 +563,20 @@
       "foundOnly": "Ocultar visitados",
       "atlasHint": "Explorar o mapa completo pode revelar locais futuros.",
       "routeStops": "Paradas da rota"
+    },
+    "itemTypes": {
+      "book": "Livro",
+      "magazine": "Revista",
+      "comic": "HQ",
+      "style": "Revista de estilo",
+      "tattoo": "Revista de tatuagens",
+      "brochure": "Folheto",
+      "logbook": "Diário de bordo",
+      "tattooDesign": "Tatuagem",
+      "makeup": "Maquiagem",
+      "rack": "Revisteiro",
+      "magazines": "Revistas",
+      "reading": "Leitura"
     }
   },
   "es": {
@@ -825,6 +853,20 @@
       "foundOnly": "Ocultar visitados",
       "atlasHint": "Explorar el mapa completo puede revelar lugares futuros.",
       "routeStops": "Paradas de la ruta"
+    },
+    "itemTypes": {
+      "book": "Libro",
+      "magazine": "Revista",
+      "comic": "Cómic",
+      "style": "Revista de estilo",
+      "tattoo": "Revista de tatuajes",
+      "brochure": "Folleto",
+      "logbook": "Bitácora",
+      "tattooDesign": "Tatuaje",
+      "makeup": "Maquillaje",
+      "rack": "Revistero",
+      "magazines": "Revistas",
+      "reading": "Lectura"
     }
   }
 }

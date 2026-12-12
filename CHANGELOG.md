@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added localized item types next to collectible names in GTA VI route instructions, nearby stops, map details and search results.
+
 - Kept numbered map pins clear of floating controls on narrow screens.
 
 - Added a draggable mobile guide panel, a split desktop view, searchable map layers, visit counts and a shortcut to required tasks. Existing campaign saves remain compatible.

@@ -37,7 +37,7 @@
       "chapter": "1",
       "title": "Gear Up",
       "place": "Chuck’s Tackle & Shot",
-      "instruction": "Brian manda Jason se equipar. Leve-o à loja de Chuck para comprar uma arma longa. A passagem pela casa é uma oportunidade de fazer os reparos e pegar os livros na casa.",
+      "instruction": "Brian manda Jason se equipar na loja de Chuck. No caminho, passe na casa de Jason para fazer os reparos e pegar os dois livros.",
       "gate": false,
       "tasks": [
         {
@@ -429,7 +429,7 @@
         {
           "id": "reading",
           "title": "Leituras da casa",
-          "detail": "Revise os livros e revistas sobre os móveis da casa antes de iniciar Tourist Trap.",
+          "detail": "Antes de iniciar Tourist Trap, confira os livros e as revistas nos móveis da casa.",
           "deadline": "1-20",
           "timing": "before",
           "point": [-2355, -5533]
@@ -477,7 +477,7 @@
       "chapter": "1",
       "title": "Home Sweet Home",
       "place": "Jason's House",
-      "instruction": "Volte à casa em Key Lento e procure o esconderijo de Jason. Confira o item indicado antes de sair.",
+      "instruction": "Volte à casa em Key Lento e procure o esconderijo de Jason. Antes de sair, confira o livro no canto do balcão.",
       "gate": false,
       "tasks": [
         {
@@ -2530,7 +2530,7 @@
           "instruction": "Jason and Lucia accept a pickup service. Find Lucia on the beach south of Key Lento. The visitor center is a reference point on the route."
         },
         "1-21": {
-          "instruction": "Return to the house in Key Lento and look for Jason's hiding place. Check the indicated item before leaving."
+          "instruction": "Return to the house in Key Lento and look for Jason’s hiding place. Check the book at the corner of the counter before leaving."
         },
         "1-22": {
           "instruction": "As Lucia, ask for information at the hospital reception. Go up to the infirmary and follow the signs to Jason's room."
@@ -2845,8 +2845,8 @@
           "detail": "After Pipework, look for the box on Mandy’s lawn before leaving the Keys."
         },
         "reading": {
-          "title": "House readings",
-          "detail": "Review books and magazines about the furniture in the house before starting Tourist Trap."
+          "title": "Books and magazines at home",
+          "detail": "Check the furniture around the house for books and magazines before starting Tourist Trap."
         },
         "savings": {
           "title": "Keys money and garage",
@@ -3432,8 +3432,8 @@
         },
         "1-3": {
           "safehouse-001": "Jason’s house · Fix the railing, stairs, roof and wall. Then paint the wall.",
-          "magazine-045": "Pick up Orca on the sideboard next to the lamp.",
-          "magazine-041": "Check the dining table for Lethal by Design.",
+          "magazine-045": "Pick up Orca {type} on the sideboard next to the lamp.",
+          "magazine-041": "Look for Lethal by Design {type} on the dining table.",
           "ammu-nation-006": "Head to Chuck’s shop when you’re done."
         },
         "1-14": {
@@ -3443,17 +3443,34 @@
           "safehouse-001": "Final inspection of the house before the mission."
         },
         "1-21": {
-          "magazine-058": "While leaving, look for Passion B.C. in the corner of the counter. Use the description to find the object within the scenario."
+          "magazine-058": "On your way out, look for Passion B.C. {type} at the corner of the counter."
         },
         "2-11": {
           "safehouse-003": "Review the Starlet Motel."
         },
         "3-15": {
-          "magazine-109": "During Credit Check, look for the book on the table upstairs."
+          "magazine-109": "Look for Lethal by Design {type} on the table upstairs."
         },
         "3-26": {
           "safehouse-007": "Del Rio Boulevard Garage · check the laptop in the apartment for the code."
         }
+      },
+      "itemNames": {
+        "magazine-036": "Scan with WAiNK",
+        "magazine-051": "Backyard Wrestling belt and wrestler",
+        "magazine-052": "Beard",
+        "magazine-055": "WAiNK at the tower",
+        "magazine-059": "Horseshoe mustache",
+        "magazine-060": "Pout · Tiger eyes",
+        "magazine-062": "Under the bridge",
+        "magazine-063": "24/7 in Hamlet",
+        "magazine-064": "Mermaid tattoos",
+        "magazine-066": "Lovers’ camp",
+        "magazine-071": "Lucia’s makeup",
+        "magazine-086": "Carta Tattoos · Tarot",
+        "magazine-103": "Emerald Springs 24/7",
+        "magazine-111": "Behind Neptune Rises",
+        "magazine-138": "Off the Hook on the boat"
       }
     },
     "es": {
@@ -3519,7 +3536,7 @@
           "instruction": "Jason y Lucia aceptan un servicio de recogida. Encuentra a Lucia en la playa al sur de Key Lento. El centro de visitantes es un punto de referencia en la ruta."
         },
         "1-21": {
-          "instruction": "Regresa a la casa en Key Lento y busca el escondite de Jason. Verifique el elemento indicado antes de partir."
+          "instruction": "Vuelve a la casa de Key Lento y busca el escondite de Jason. Antes de salir, revisa el libro en la esquina del mostrador."
         },
         "1-22": {
           "instruction": "Como Lucia, pide información en la recepción del hospital. Sube a la enfermería y sigue las indicaciones hasta la habitación de Jason."
@@ -3834,8 +3851,8 @@
           "detail": "Después de Pipework, busca la caja en el césped de Mandy antes de que se vayan los Keys."
         },
         "reading": {
-          "title": "lecturas de la casa",
-          "detail": "Revise libros y revistas sobre los muebles de la casa antes de comenzar con Tourist Trap."
+          "title": "Lecturas de la casa",
+          "detail": "Antes de iniciar Tourist Trap, revisa los libros y las revistas que hay sobre los muebles de la casa."
         },
         "savings": {
           "title": "Llaves dinero y garaje.",
@@ -4421,8 +4438,8 @@
         },
         "1-3": {
           "safehouse-001": "Casa de Jason · Repara la barandilla, las escaleras, el techo y la pared. Luego pinta la pared.",
-          "magazine-045": "Recoge Orca en el aparador, junto a la lámpara.",
-          "magazine-041": "Busca Lethal by Design en la mesa del comedor.",
+          "magazine-045": "Recoge Orca {type} en el aparador, junto a la lámpara.",
+          "magazine-041": "Busca Lethal by Design {type} en la mesa del comedor.",
           "ammu-nation-006": "Cuando termines, ve a la tienda de Chuck."
         },
         "1-14": {
@@ -4432,18 +4449,255 @@
           "safehouse-001": "Inspección final de la casa antes de la misión."
         },
         "1-21": {
-          "magazine-058": "Al salir, busque Passion B.C. en la esquina del mostrador. Utilice la descripción para encontrar el objeto dentro del escenario."
+          "magazine-058": "Al salir, busca Passion B.C. {type} en la esquina del mostrador."
         },
         "2-11": {
           "safehouse-003": "Revise el Starlet Motel."
         },
         "3-15": {
-          "magazine-109": "Durante Credit Check, busca el libro en la mesa del piso de arriba."
+          "magazine-109": "Busca Lethal by Design {type} en la mesa del piso de arriba."
         },
         "3-26": {
           "safehouse-007": "Garaje Del Rio Boulevard · verifique el código en la computadora portátil del apartamento."
         }
+      },
+      "itemNames": {
+        "magazine-036": "Escanea con WAiNK",
+        "magazine-051": "Cinturón y luchadora de Backyard Wrestling",
+        "magazine-052": "Barba",
+        "magazine-055": "WAiNK en la torre",
+        "magazine-059": "Bigote de herradura",
+        "magazine-060": "Pout · Ojos de tigre",
+        "magazine-062": "Debajo del puente",
+        "magazine-063": "24/7 en Hamlet",
+        "magazine-064": "Tatuajes de sirenas",
+        "magazine-066": "Campamento de los amantes",
+        "magazine-071": "Maquillaje de Lucia",
+        "magazine-086": "Carta Tattoos · Tarot",
+        "magazine-103": "Emerald Springs 24/7",
+        "magazine-111": "Detrás de Neptune Rises",
+        "magazine-138": "Off the Hook en el barco"
       }
     }
+  },
+  "items": {
+    "book-swap-008": ["book", "An Alien Love Saga"],
+    "book-swap-009": ["book", "Children of Wizard Wang"],
+    "comics-002": ["comic"],
+    "comics-003": ["comic"],
+    "comics-004": ["comic"],
+    "comics-005": ["comic"],
+    "comics-006": ["comic"],
+    "comics-007": ["comic", "Ed Comics Universe"],
+    "comics-008": ["comic"],
+    "comics-009": ["comic"],
+    "comics-010": ["comic"],
+    "comics-011": ["comic"],
+    "magazine-001": ["magazine"],
+    "magazine-002": ["magazine"],
+    "magazine-003": ["reading"],
+    "magazine-004": ["magazine"],
+    "magazine-005": ["magazine"],
+    "magazine-006": ["magazine"],
+    "magazine-007": ["reading"],
+    "magazine-008": ["magazine"],
+    "magazine-009": ["reading"],
+    "magazine-010": ["magazine"],
+    "magazine-011": ["magazine"],
+    "magazine-012": ["reading"],
+    "magazine-013": ["magazine"],
+    "magazine-014": ["magazine"],
+    "magazine-015": ["magazine"],
+    "magazine-016": ["magazine"],
+    "magazine-017": ["magazine"],
+    "magazine-018": ["magazine"],
+    "magazine-019": ["magazine"],
+    "magazine-020": ["magazine"],
+    "magazine-021": ["magazine"],
+    "magazine-022": ["magazine"],
+    "magazine-023": ["magazine"],
+    "magazine-024": ["magazine"],
+    "magazine-025": ["magazine"],
+    "magazine-026": ["magazine"],
+    "magazine-027": ["magazine"],
+    "magazine-028": ["magazine"],
+    "magazine-029": ["magazine"],
+    "magazine-030": ["book"],
+    "magazine-031": ["tattoo", "Home Street Home"],
+    "magazine-032": ["book", "Remote Strike"],
+    "magazine-033": ["style", "Lucia Make-up"],
+    "magazine-034": ["style", "Square Goatee (Jason)"],
+    "magazine-035": ["book"],
+    "magazine-036": ["style"],
+    "magazine-037": ["magazine"],
+    "magazine-038": ["magazine"],
+    "magazine-039": ["book"],
+    "magazine-040": ["book"],
+    "magazine-041": ["book"],
+    "magazine-042": ["tattoo", "Circles of Hell Skull"],
+    "magazine-043": ["comic"],
+    "magazine-044": ["tattoo", "Hovercraft"],
+    "magazine-045": ["book"],
+    "magazine-046": ["book", "Remote Strike"],
+    "magazine-047": ["magazine"],
+    "magazine-048": ["magazine"],
+    "magazine-049": ["style", "Lucia Make-up"],
+    "magazine-050": ["tattoo", "The Freedom Raft"],
+    "magazine-051": ["tattoo"],
+    "magazine-052": ["style"],
+    "magazine-053": ["reading"],
+    "magazine-054": ["book"],
+    "magazine-055": ["tattooDesign"],
+    "magazine-056": ["book", "Passion B.C."],
+    "magazine-057": ["book", "Two Pricks in the Bush"],
+    "magazine-058": ["book", "Passion B.C."],
+    "magazine-059": ["style"],
+    "magazine-060": ["makeup"],
+    "magazine-061": ["book"],
+    "magazine-062": ["tattoo"],
+    "magazine-063": ["rack"],
+    "magazine-064": ["book"],
+    "magazine-065": ["reading"],
+    "magazine-066": ["tattoo"],
+    "magazine-067": ["book", "The Cowboy's Prayer"],
+    "magazine-068": ["magazine", "Off The Hook"],
+    "magazine-069": ["book", "The Cowboy's Prayer"],
+    "magazine-070": ["magazine"],
+    "magazine-071": ["style"],
+    "magazine-072": ["reading"],
+    "magazine-073": ["tattoo", "Beached Cargo"],
+    "magazine-074": ["style", "Lucia Buzz Cut"],
+    "magazine-075": ["book"],
+    "magazine-076": ["book", "Remote Strike"],
+    "magazine-077": ["magazine"],
+    "magazine-078": ["tattoo", "The Bridge to Enlightenment"],
+    "magazine-079": ["book"],
+    "magazine-080": ["style", "Light Blonde Wavy Spikes"],
+    "magazine-081": ["book"],
+    "magazine-082": ["style", "Gothic Garnet"],
+    "magazine-083": ["reading"],
+    "magazine-084": ["magazine"],
+    "magazine-085": ["style", "Floral Bun with Wavy Framing"],
+    "magazine-086": ["tattooDesign"],
+    "magazine-087": ["magazine", "11:59: Survivalist Culture"],
+    "magazine-088": ["reading"],
+    "magazine-089": ["style", "Van Dyke"],
+    "magazine-090": ["book", "Dicked Down in Deep Space"],
+    "magazine-092": ["book", "Passion B.C."],
+    "magazine-093": ["magazine"],
+    "magazine-094": ["magazine"],
+    "magazine-095": ["book", "Two Pricks in the Bush"],
+    "magazine-096": ["tattoo", "Wandering Cowboy & Cowgirl"],
+    "magazine-097": ["book", "Passion B.C."],
+    "magazine-098": ["magazine"],
+    "magazine-099": ["book"],
+    "magazine-100": ["book", "Dicked Down in Deep Space"],
+    "magazine-102": ["magazine"],
+    "magazine-103": ["magazines"],
+    "magazine-104": ["book", "Dicked Down in Deep Space"],
+    "magazine-105": ["comic"],
+    "magazine-106": ["book"],
+    "magazine-107": ["book", "The Cowboy's Prayer"],
+    "magazine-108": ["book"],
+    "magazine-109": ["book", "Lethal by Design"],
+    "magazine-110": ["book", "Martha and Lyle's Scrapbook"],
+    "magazine-111": ["magazine"],
+    "magazine-112": ["book"],
+    "magazine-113": ["magazine", "High Rollerz"],
+    "magazine-114": ["book", "Ashes of Glory"],
+    "magazine-115": ["book", "Dicked Down in Deep Space"],
+    "magazine-116": ["book", "Orca: A Whole Different Animal"],
+    "magazine-117": ["magazine"],
+    "magazine-118": ["magazine"],
+    "magazine-119": ["book", "Orca: A Whole Different Animal"],
+    "magazine-120": ["magazine"],
+    "magazine-121": ["magazine"],
+    "magazine-122": ["book", "Help Me, Help You, Help Me"],
+    "magazine-123": ["reading"],
+    "magazine-124": ["logbook"],
+    "magazine-125": ["magazine"],
+    "magazine-126": ["book", "Lethal by Design"],
+    "magazine-127": ["logbook"],
+    "magazine-128": ["book"],
+    "magazine-129": ["book"],
+    "magazine-130": ["book"],
+    "magazine-131": ["magazine"],
+    "magazine-132": ["magazine"],
+    "magazine-133": ["magazine"],
+    "magazine-134": ["book"],
+    "magazine-135": ["reading"],
+    "magazine-136": ["logbook"],
+    "magazine-137": ["book", "Dicked Down in Deep Space"],
+    "magazine-138": ["magazine"],
+    "magazine-139": ["book", "The Cowboy's Prayer"],
+    "magazine-140": ["book"],
+    "magazine-141": ["tattoo", "Electric Fang Tattoo"],
+    "magazine-142": ["book"],
+    "magazine-143": ["tattoo", "Stranded Merchandise"],
+    "magazine-144": ["magazine"],
+    "magazine-145": ["magazine"],
+    "magazine-146": ["book", "Lethal by Design"],
+    "magazine-148": ["book", "The Cowboy's Prayer"],
+    "magazine-149": ["book", "Two Pricks in the Bush"],
+    "magazine-150": ["magazine"],
+    "magazine-151": ["book", "Children of Wizard Wang"],
+    "magazine-152": ["magazine"],
+    "magazine-153": ["book", "Help Me, Help You, Help Me"],
+    "magazine-154": ["logbook"],
+    "magazine-155": ["brochure", "Rodgers Ranch & Shooting Range"],
+    "magazine-156": ["brochure", "King Gator Adventure Golf"],
+    "magazine-157": ["brochure", "Gellhorn International Raceway"],
+    "magazine-158": ["book", "The Cowboy's Prayer"],
+    "magazine-159": ["magazine"],
+    "magazine-160": ["comic"],
+    "magazine-161": ["magazine"],
+    "magazine-162": ["magazine"],
+    "style-magazine-001": ["style", "Mutton Chops"],
+    "style-magazine-002": ["style", "Cat Eyes (Orange Neon & Purple)"],
+    "style-magazine-003": ["style", "Smokey Blue Make-up"],
+    "style-magazine-004": ["style", "Pixie Cut"],
+    "style-magazine-005": ["style", "Lumberjack"],
+    "style-magazine-006": ["style", "Jason Hair Style"],
+    "style-magazine-007": ["style", "Pop Star Make-up"],
+    "style-magazine-009": ["style", "Rainbow Leopard Buzz Cut"],
+    "style-magazine-010": ["tattoo", "Zombie Deer"],
+    "style-magazine-012": ["style", "Spiky Bun & Framing"],
+    "style-magazine-013": ["style", "Rose High Twin Buns"],
+    "style-magazine-014": ["style", "Platinum Undercut Mullet"],
+    "style-magazine-015": ["tattoo", "Men From Mars / Women From Venus"],
+    "style-magazine-016": ["style", "Hipster Mustache"],
+    "style-magazine-017": ["style", "Green & Red Shards Buzz Cut"],
+    "style-magazine-018": ["tattoo", "Fairyland Forest Gnome"],
+    "style-magazine-019": ["style", "Blonde-Brown Side Part Curtains"],
+    "style-magazine-020": ["style", "80s Pop Shimmer"]
+  },
+  "stops": {
+    "1-3": {
+      "magazine-045": "Pegue Orca {type} no aparador, junto à luminária.",
+      "magazine-041": "Confira Lethal by Design {type} na mesa de jantar."
+    },
+    "1-21": {
+      "magazine-058": "Ao sair, procure Passion B.C. {type} no canto do balcão."
+    },
+    "3-15": {
+      "magazine-109": "Procure Lethal by Design {type} na mesa do andar de cima."
+    }
+  },
+  "itemNames": {
+    "magazine-036": "Escaneie com WAiNK",
+    "magazine-051": "Cinturão e lutadora de Backyard Wrestling",
+    "magazine-052": "Barba",
+    "magazine-055": "WAiNK na torre",
+    "magazine-059": "Bigode de ferradura",
+    "magazine-060": "Pout · Olhos de tigre",
+    "magazine-062": "Debaixo da ponte",
+    "magazine-063": "24/7 em Hamlet",
+    "magazine-064": "Tatuagens de sereias",
+    "magazine-066": "Acampamento dos amantes",
+    "magazine-071": "Maquiagem de Lucia",
+    "magazine-086": "Carta Tattoos · Tarô",
+    "magazine-103": "Emerald Springs 24/7",
+    "magazine-111": "Atrás de Neptune Rises",
+    "magazine-138": "Off the Hook no barco"
   }
 }

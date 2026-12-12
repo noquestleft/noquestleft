@@ -438,3 +438,59 @@ test("Guide layout and language controls ship together on standalone hosts", asy
       assert.ok(locale.mobile[tab + "Tab"].length);
   }
 });
+
+test("Identify individual pickups in the same map layer across language changes", async () => {
+  const game = JSON.parse((await get("/leonida.json")).body);
+  const locales = JSON.parse((await get("/locales.json")).body);
+  const source = { ...game };
+  for (const [lang, book, magazine, comic, beard] of [
+    ["en", "Book", "Magazine", "Comic", "Beard"],
+    ["es", "Libro", "Revista", "Cómic", "Barba"],
+    ["pt-BR", "Livro", "Revista", "HQ", "Barba"],
+  ]) {
+    Object.assign(game, engine.localizedGuide(source, lang));
+    const t = locales[lang];
+    for (const [id, [kind]] of Object.entries(game.items))
+      assert.ok(t.itemTypes[kind], lang + " " + id);
+    assert.deepEqual(
+      Object.keys(game.itemNames).sort(),
+      Object.keys(source.itemNames).sort(),
+    );
+    for (const [step, id, title] of [
+      ["1-3", "magazine-045", "Orca"],
+      ["1-3", "magazine-041", "Lethal by Design"],
+      ["1-21", "magazine-058", "Passion B.C."],
+      ["3-15", "magazine-109", "Lethal by Design"],
+    ]) {
+      const row = [id, "magazine", title];
+      const expected = title + " (" + book + ")";
+      assert.equal(engine.itemLabel(game, t, row), expected);
+      const text = engine.itemLabel(game, t, row, game.stopLabels[step][id]);
+      assert.ok(text.includes(expected) && !text.includes("{type}"), text);
+    }
+    const label = (id, name) =>
+      engine.itemLabel(game, t, [id, "magazine", name]);
+    assert.equal(
+      label("magazine-014", "High Rollerz 3"),
+      "High Rollerz 3 (" + magazine + ")",
+    );
+    assert.equal(
+      label("comics-006", "Children of Wizard Wang"),
+      "Children of Wizard Wang (" + comic + ")",
+    );
+    assert.equal(
+      label("magazine-052", "Revista de estilo: barba"),
+      beard + " (" + t.itemTypes.style + ")",
+    );
+    assert.equal(label("unknown", "Example"), t.kinds.magazine + " · Example");
+    assert.equal(
+      engine.itemLabel(
+        game,
+        t,
+        ["safehouse-001", "safehouse", "Home"],
+        "Visit the house.",
+      ),
+      "Visit the house.",
+    );
+  }
+});

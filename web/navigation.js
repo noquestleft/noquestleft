@@ -177,6 +177,9 @@ function navigation(game, key, redraw, deck) {
     if (!next.delete(id)) next.add(id);
     onVisit([...next]);
   }
+  function describe(row, instruction) {
+    return Companion.itemLabel(game, t, row, instruction);
+  }
   function listRows(rows) {
     const out = el("pinList");
     out.replaceChildren();
@@ -186,7 +189,7 @@ function navigation(game, key, redraw, deck) {
       box.type = "checkbox";
       box.checked = visited.has(r[0]);
       box.onchange = () => toggle(r[0]);
-      label.append(box, t.kinds[r[1]] + " · " + r[2]);
+      label.append(box, describe(r));
       out.append(label);
       if (r[1] === "clue") {
         const route = game.mysteries.find(
@@ -224,6 +227,9 @@ function navigation(game, key, redraw, deck) {
   }
   el("layer").onchange = () => selectMode(el("layer").value);
   deck.connect({
+    searchLabel(row, includeCategory = false) {
+      return game.items?.[row[0]] || includeCategory ? describe(row) : row[2];
+    },
     hideVisited(value) {
       omitVisited = value;
       refresh();
@@ -308,17 +314,17 @@ function navigation(game, key, redraw, deck) {
               .flatMap((k) => groups.get(k) || [])
               .filter((r) => !used.has(r[0]) && dist(r) <= 135) || [],
           ).slice(0, 3);
-    stops = [
-      ...route,
-      ...near.map((r) => [r[0], t.kinds[r[1]] + " · " + r[2]]),
-    ].flatMap(([id, title]) => {
+    stops = [...route, ...near.map((r) => [r[0]])].flatMap(([id, title]) => {
       const row = lookup.get(id);
       return row
         ? [
             {
               id: "stop-" + current.id + "-" + id,
               visit: id,
-              title: game.stopLabels?.[current.id]?.[id] ?? title,
+              title: describe(
+                row,
+                game.stopLabels?.[current.id]?.[id] ?? title,
+              ),
               point: row.slice(3),
             },
           ]

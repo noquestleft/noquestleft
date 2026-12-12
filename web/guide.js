@@ -286,7 +286,7 @@ function guideDeck(game) {
         for (const r of group)
           if (
             (!unvisited.checked || !map.visited.has(r[0])) &&
-            normalize(title + " " + r[2]).includes(q)
+            normalize(map.searchLabel(r, true)).includes(q)
           )
             rows.push(r);
       }
@@ -295,7 +295,7 @@ function guideDeck(game) {
     for (const r of rows.slice(0, limit))
       out.append(
         resultButton(
-          r[2],
+          map.searchLabel(r),
           (map.visited.has(r[0]) ? "✓ " : "") + t.kinds[r[1]],
           () => map.show(r),
         ),
