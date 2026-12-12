@@ -9,7 +9,9 @@
       "place": "Main Prison Building",
       "instruction": "Na prisão de Hamlet, acompanhe Lucia até a conversa com a conselheira. Os trechos seguintes alternam a entrevista e as lembranças dela.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-2976, -2860],
+      "precision": "place"
     },
     {
       "id": "1-2",
@@ -26,7 +28,9 @@
           "deadline": "1-2",
           "timing": "during"
         }
-      ]
+      ],
+      "point": [-3477, -4497],
+      "precision": "place"
     },
     {
       "id": "1-3",
@@ -41,9 +45,12 @@
           "title": "Reparos na casa",
           "detail": "Conserte a escada, o corrimão, o telhado e a parede do quarto. Pinte a parede antes de buscar Lucia.",
           "deadline": "1-11",
-          "timing": "before"
+          "timing": "before",
+          "point": [-2355, -5533]
         }
-      ]
+      ],
+      "point": [-2131, -5539],
+      "precision": "place"
     },
     {
       "id": "1-4",
@@ -52,7 +59,9 @@
       "place": "Coastal Auto Care",
       "instruction": "Leve o Ganado à Coastal Auto Care. Fale com Joey do lado de fora, entre com o carro e confira no menu da oficina a pintura e o reparo do motor.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-3085, -6611],
+      "precision": "place"
     },
     {
       "id": "1-5",
@@ -61,7 +70,9 @@
       "place": "Cayo Lento",
       "instruction": "Jason vai à Moonstone Boutique cobrar o aluguel de Brian. Procure as encomendas na loja e acompanhe a entrega até o depósito.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-2491, -6093],
+      "precision": "area"
     },
     {
       "id": "1-6",
@@ -70,7 +81,9 @@
       "place": "Hamlet",
       "instruction": "Encontre Cal no ponto de pesca junto à ponte e siga com ele até Hamlet para resolver o pedido de Brian.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-2731, -3191],
+      "precision": "area"
     },
     {
       "id": "1-7",
@@ -85,7 +98,8 @@
           "title": "Get Shirley's Rum",
           "detail": "Fale com Shirley ao lado da casa de Jason.",
           "deadline": "1-20",
-          "timing": "before"
+          "timing": "before",
+          "point": [-2301, -5543]
         },
         {
           "id": "scooter",
@@ -93,9 +107,12 @@
           "detail": "Volte a Shirley depois do primeiro pedido.",
           "requires": ["rum"],
           "deadline": "1-20",
-          "timing": "before"
+          "timing": "before",
+          "point": [-2301, -5543]
         }
-      ]
+      ],
+      "point": [-2207, -5454],
+      "precision": "place"
     },
     {
       "id": "1-8",
@@ -104,7 +121,9 @@
       "place": "Air Force Radar Station",
       "instruction": "Brian e Cal precisam de ajuda para localizar um intermediário. A estação de radar é uma referência do percurso.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-4277, -6805],
+      "precision": "place"
     },
     {
       "id": "1-9",
@@ -113,7 +132,9 @@
       "place": "Island Dreams Boat Charters",
       "instruction": "Visite a loja de Kenton e acompanhe a saída de barco. A missão apresenta a busca de objetos submersos.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-2006, -5710],
+      "precision": "place"
     },
     {
       "id": "1-10",
@@ -128,7 +149,8 @@
           "title": "Pick Up Groceries",
           "detail": "Após Feng Shui, compre três itens marcados no Mini Mart e leve a sacola para casa.",
           "deadline": "1-11",
-          "timing": "before"
+          "timing": "before",
+          "point": [-2800, -6294]
         },
         {
           "id": "flowers",
@@ -142,7 +164,8 @@
           "title": "Buy Lucia a Necklace",
           "detail": "Com Jason, visite a joalheria.",
           "deadline": "1-11",
-          "timing": "before"
+          "timing": "before",
+          "point": [-3174, -6666]
         },
         {
           "id": "haircut",
@@ -156,14 +179,16 @@
           "title": "Get Lucia's Clothes",
           "detail": "Após Feng Shui, atenda a chamada desconhecida. No Manatee’s Rest, pergunte por Andy e deixe as roupas no porta-malas até a prisão.",
           "deadline": "1-11",
-          "timing": "before"
+          "timing": "before",
+          "point": [-1898, -5504]
         },
         {
           "id": "side-search-the-dive-sites",
           "title": "Search the Dive Sites · três primeiros naufrágios",
           "detail": "Após Island Dreams, procure os três primeiros baús roxos. Confira os conjuntos no menu de Kenton.",
           "deadline": "1-20",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2000, -5712]
         },
         {
           "id": "side-check-in-with-kenton",
@@ -171,9 +196,12 @@
           "detail": "Depois dos três conjuntos, volte à loja de Kenton com Jason.",
           "requires": ["side-search-the-dive-sites"],
           "deadline": "1-20",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2000, -5712]
         }
-      ]
+      ],
+      "point": [-2355, -5533],
+      "precision": "place"
     },
     {
       "id": "1-11",
@@ -190,7 +218,9 @@
           "deadline": "1-20",
           "timing": "review"
         }
-      ]
+      ],
+      "point": [-2976, -2860],
+      "precision": "place"
     },
     {
       "id": "1-12",
@@ -199,7 +229,9 @@
       "place": "Fleeca - Key Lento",
       "instruction": "Encontre Lucia na agência Fleeca de Key Lento para abrir a conta e conhecer o banco pelo celular.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-2685, -6154],
+      "precision": "place"
     },
     {
       "id": "1-13",
@@ -214,9 +246,12 @@
           "title": "The Final Flush",
           "detail": "À noite, procure o contato no restaurante.",
           "deadline": "1-20",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1206, -1229]
         }
-      ]
+      ],
+      "point": [-2731, -3191],
+      "precision": "area"
     },
     {
       "id": "1-14",
@@ -231,7 +266,8 @@
           "title": "Skunk Apeology 101",
           "detail": "Leia o cartaz no bar em Hamlet e ligue para Kirk à noite.",
           "deadline": "1-20",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2598, -3890]
         },
         {
           "id": "side-search-for-tree-effigies",
@@ -239,9 +275,12 @@
           "detail": "Siga as pistas de Kirk nas árvores.",
           "requires": ["side-skunk-apeology-101"],
           "deadline": "1-20",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2598, -3890]
         }
-      ]
+      ],
+      "point": [-2557, -5862],
+      "precision": "place"
     },
     {
       "id": "1-15",
@@ -256,16 +295,20 @@
           "title": "Meditate with Lucia",
           "detail": "Volte à varanda pela manhã.",
           "deadline": "1-20",
-          "timing": "before"
+          "timing": "before",
+          "point": [-2355, -5533]
         },
         {
           "id": "side-find-the-lost-drugs",
           "title": "Find the Lost Drugs",
           "detail": "Jogue com Jason e confira a tarefa de Donnie e Brian.",
           "deadline": "1-20",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2557, -5862]
         }
-      ]
+      ],
+      "point": [-6300, -6420],
+      "precision": "place"
     },
     {
       "id": "1-16",
@@ -280,7 +323,8 @@
           "title": "Scarlet Sun",
           "detail": "Procure a barraca da vidente. Ela pode mudar de local.",
           "deadline": "1-20",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1242, 7034]
         },
         {
           "id": "yacht-glasses",
@@ -289,7 +333,9 @@
           "deadline": "1-16",
           "timing": "during"
         }
-      ]
+      ],
+      "point": [-2272, -5257],
+      "precision": "place"
     },
     {
       "id": "1-17",
@@ -311,9 +357,12 @@
           "title": "Ring the Bell!",
           "detail": "Leia a mensagem de Cal antes de Swamped.",
           "deadline": "1-17",
-          "timing": "before"
+          "timing": "before",
+          "point": [-2253, -5274]
         }
-      ]
+      ],
+      "point": [-2491, -6093],
+      "precision": "area"
     },
     {
       "id": "1-18",
@@ -328,7 +377,8 @@
           "title": "Retest Freddie's Defenses",
           "detail": "Entre no complexo e espere a nova mensagem de Freddie. Pode levar dias.",
           "deadline": "1-20",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2441, 5426]
         },
         {
           "id": "revolver",
@@ -337,7 +387,9 @@
           "deadline": "1-18",
           "timing": "during"
         }
-      ]
+      ],
+      "point": [-2491, -6093],
+      "precision": "area"
     },
     {
       "id": "1-19",
@@ -352,9 +404,12 @@
           "title": "Donnie's Lost Drugs",
           "detail": "Confira com Brian a continuação do pedido de Donnie.",
           "deadline": "1-20",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2557, -5862]
         }
-      ]
+      ],
+      "point": [-2355, -5533],
+      "precision": "place"
     },
     {
       "id": "1-20",
@@ -376,14 +431,16 @@
           "title": "Leituras da casa",
           "detail": "Revise os livros e revistas sobre os móveis da casa antes de iniciar Tourist Trap.",
           "deadline": "1-20",
-          "timing": "before"
+          "timing": "before",
+          "point": [-2355, -5533]
         },
         {
           "id": "savings",
           "title": "Dinheiro e garagem dos Keys",
           "detail": "Confira o esconderijo e transfira a quantia que quiser preservar para Family Savings. A garagem do capítulo não acompanha a mudança.",
           "deadline": "1-20",
-          "timing": "before"
+          "timing": "before",
+          "point": [-2355, -5533]
         },
         {
           "id": "enduro",
@@ -391,7 +448,8 @@
           "detail": "Use a moto de Jason enquanto a primeira garagem estiver acessível.",
           "deadline": "1-20",
           "timing": "before",
-          "ultimate": true
+          "ultimate": true,
+          "point": [-2355, -5533]
         },
         {
           "id": "kayak",
@@ -399,7 +457,8 @@
           "detail": "Experimente o caiaque enquanto tiver acesso à casa de Key Lento.",
           "deadline": "1-20",
           "timing": "before",
-          "ultimate": true
+          "ultimate": true,
+          "point": [-2355, -5533]
         },
         {
           "id": "ganado",
@@ -409,7 +468,9 @@
           "timing": "before",
           "ultimate": true
         }
-      ]
+      ],
+      "point": [-2671, -4756],
+      "precision": "place"
     },
     {
       "id": "1-21",
@@ -426,7 +487,9 @@
           "deadline": "1-21",
           "timing": "during"
         }
-      ]
+      ],
+      "point": [-2355, -5533],
+      "precision": "place"
     },
     {
       "id": "1-22",
@@ -435,7 +498,9 @@
       "place": "Vice City Hospital",
       "instruction": "Como Lucia, peça informações na recepção do hospital. Suba até a enfermaria e siga a sinalização para o quarto de Jason.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-1053, 912],
+      "precision": "place"
     },
     {
       "id": "2-1",
@@ -444,7 +509,9 @@
       "place": "Starlet Motel",
       "instruction": "No quarto do Starlet Motel, examine a bolsa e inspecione os dois objetos antes de continuar.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-5354, 3462],
+      "precision": "place"
     },
     {
       "id": "2-2",
@@ -453,7 +520,9 @@
       "place": "Starlet Motel",
       "instruction": "Lucia precisa retirar a ambulância do motel. Assuma o volante e acompanhe o destino indicado.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-5354, 3462],
+      "precision": "place"
     },
     {
       "id": "2-3",
@@ -462,7 +531,9 @@
       "place": "Starlet Motel",
       "instruction": "Saia do motel e vá à loja de conveniência Alpha comprar os mantimentos.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-5354, 3462],
+      "precision": "place"
     },
     {
       "id": "2-4",
@@ -471,7 +542,9 @@
       "place": "Delights",
       "instruction": "Lucia conhece uma nova companhia em Port Gellhorn. Delights é um dos locais ligados ao encontro.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-6373, 3577],
+      "precision": "place"
     },
     {
       "id": "2-5",
@@ -488,7 +561,9 @@
           "deadline": "2-11",
           "timing": "review"
         }
-      ]
+      ],
+      "point": [-6442, 3272],
+      "precision": "place"
     },
     {
       "id": "2-6",
@@ -503,14 +578,16 @@
           "title": "Check Out McKittrick Farm",
           "detail": "Leia o anúncio fora da recepção do motel e ligue para Kyle.",
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-5368, 3474]
         },
         {
           "id": "side-gellhorns-missing-tourists",
           "title": "Gellhorn's Missing Tourists",
           "detail": "Examine o cartaz no escritório de Linda.",
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-5342, 3458]
         },
         {
           "id": "side-new-look",
@@ -525,9 +602,12 @@
           "detail": "Volte ao motel com o novo visual.",
           "requires": ["side-new-look"],
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-5354, 3462]
         }
-      ]
+      ],
+      "point": [-5993, 3906],
+      "precision": "area"
     },
     {
       "id": "2-7",
@@ -542,16 +622,20 @@
           "title": "Behind on Payments",
           "detail": "Com Lucia, confira o pedido ligado ao colar antes de sair do motel.",
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-5354, 3462]
         },
         {
           "id": "ambulance",
           "title": "Ambulance Chaser",
           "detail": "Retire a ambulância do motel antes de iniciar Slam Dunk.",
           "deadline": "2-7",
-          "timing": "before"
+          "timing": "before",
+          "point": [-5354, 3462]
         }
-      ]
+      ],
+      "point": [-6435, 3690],
+      "precision": "place"
     },
     {
       "id": "2-8",
@@ -567,30 +651,36 @@
           "detail": "Confira a mensagem de Kyle e volte à fazenda.",
           "requires": ["side-check-out-mckittrick-farm"],
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-4040, 4061]
         },
         {
           "id": "side-steal-vehicles-for-moses",
           "title": "Steal Vehicles for Moses",
           "detail": "Confira a lista de encomendas no contato de Moses.",
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-6445, 3283]
         },
         {
           "id": "side-ufo-abduction",
           "title": "UFO Abduction",
           "detail": "Depois das 22h, examine o carro abandonado e siga o rastro.",
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-5689, 4205]
         },
         {
           "id": "side-defeat-satan",
           "title": "Defeat Satan",
           "detail": "Procure a garagem aberta entre 22h e 1h em Port Gellhorn.",
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-6337, 4373]
         }
-      ]
+      ],
+      "point": [-6188, 4527],
+      "precision": "place"
     },
     {
       "id": "2-9",
@@ -606,7 +696,8 @@
           "detail": "À noite, confira a última chamada de Kirk.",
           "requires": ["side-search-for-tree-effigies"],
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2598, -3890]
         },
         {
           "id": "side-collect-moses-gift",
@@ -614,7 +705,8 @@
           "detail": "Após as entregas, confira o recado de Moses.",
           "requires": ["side-steal-vehicles-for-moses"],
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-6445, 3283]
         },
         {
           "id": "side-missing-persons",
@@ -622,14 +714,16 @@
           "detail": "Volte sozinho ao galpão em frente à loja de Moses.",
           "requires": ["side-gellhorns-missing-tourists"],
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-6445, 3283]
         },
         {
           "id": "side-manhunt-hyde-island",
           "title": "Manhunt (Hyde Island)",
           "detail": "Confira o encontro em Hyde Island.",
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2550, 8459]
         },
         {
           "id": "side-find-cars-for-wyman",
@@ -637,9 +731,12 @@
           "detail": "Confira o pedido de Wyman no motel.",
           "deadline": "2-11",
           "timing": "review",
-          "ultimate": true
+          "ultimate": true,
+          "point": [-5356, 3500]
         }
-      ]
+      ],
+      "point": [-5354, 3462],
+      "precision": "place"
     },
     {
       "id": "2-10",
@@ -661,7 +758,8 @@
           "title": "Thrillbillies",
           "detail": "Visite o clube de lama e procure Billy.",
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-4186, 4512]
         },
         {
           "id": "side-twist-wrist-smash-grab",
@@ -669,21 +767,24 @@
           "detail": "Espere o convite de Billy após a visita ao clube.",
           "requires": ["side-thrillbillies"],
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-4186, 4512]
         },
         {
           "id": "side-hit-avery-pawn",
           "title": "Hit Avery Pawn",
           "detail": "Confira o pedido de Lucia em Avery Pawn.",
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-6371, 3846]
         },
         {
           "id": "side-hit-kingpin-bowling",
           "title": "Hit Kingpin Bowling",
           "detail": "Com Lucia, siga o pedido no boliche.",
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-6387, 3216]
         },
         {
           "id": "side-impounded-vehicle",
@@ -692,7 +793,9 @@
           "deadline": "2-11",
           "timing": "review"
         }
-      ]
+      ],
+      "point": [-6373, 3577],
+      "precision": "place"
     },
     {
       "id": "2-11",
@@ -708,37 +811,44 @@
           "detail": "Use as áreas do diário para cada um dos 15 baralhos. A referência é o ponto de entrega.",
           "requires": ["veteran"],
           "deadline": "2-11",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2790, 7376]
         },
         {
           "id": "vicki",
           "title": "Carta Vicki",
           "detail": "Confira o banheiro da recepção do Starlet Motel.",
           "deadline": "2-11",
-          "timing": "before"
+          "timing": "before",
+          "point": [-5354, 3462]
         },
         {
           "id": "bryson",
           "title": "Carta Bryson Powers",
           "detail": "Procure a carta na lavanderia do motel.",
           "deadline": "2-11",
-          "timing": "before"
+          "timing": "before",
+          "point": [-5354, 3462]
         },
         {
           "id": "victor",
           "title": "Carta Victor Maravilla",
           "detail": "Procure a carta sobre a geladeira na cozinha do motel.",
           "deadline": "2-11",
-          "timing": "before"
+          "timing": "before",
+          "point": [-5354, 3462]
         },
         {
           "id": "motel-reads",
           "title": "Leituras e afazeres no motel",
           "detail": "Revise os impressos do quarto e os pedidos ainda ativos em Port Gellhorn antes de usar a porta do banheiro.",
           "deadline": "2-11",
-          "timing": "before"
+          "timing": "before",
+          "point": [-5354, 3462]
         }
-      ]
+      ],
+      "point": [-5354, 3462],
+      "precision": "place"
     },
     {
       "id": "3-1",
@@ -747,7 +857,9 @@
       "place": "Jack of Hearts",
       "instruction": "Após a ligação de Dre’Quan, procure a entrada lateral do Jack of Hearts para encontrá-lo.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-686, 1195],
+      "precision": "place"
     },
     {
       "id": "3-2",
@@ -756,7 +868,9 @@
       "place": "Jack of Hearts",
       "instruction": "Suba ao estúdio do Jack of Hearts. Espere Dre’Quan terminar a gravação e acompanhe a entrega.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-686, 1195],
+      "precision": "place"
     },
     {
       "id": "3-3",
@@ -780,7 +894,9 @@
           "deadline": "3-26",
           "timing": "review"
         }
-      ]
+      ],
+      "point": [-474, 1219],
+      "precision": "place"
     },
     {
       "id": "3-4",
@@ -797,7 +913,9 @@
           "deadline": "3-4",
           "timing": "during"
         }
-      ]
+      ],
+      "point": [-474, 1219],
+      "precision": "place"
     },
     {
       "id": "3-5",
@@ -806,7 +924,9 @@
       "place": "Hamlet",
       "instruction": "Como Lucia, encontre Mia e acompanhe a visita ao imóvel em Hamlet. Confira os cômodos antes de voltar à entrada.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-2731, -3191],
+      "precision": "area"
     },
     {
       "id": "3-6",
@@ -822,16 +942,20 @@
           "detail": "Volte à fazenda quando Kyle entrar em contato.",
           "requires": ["side-collect-chemicals-for-kyle"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-4040, 4061]
         },
         {
           "id": "side-yasmanis-jewelry-jobs",
           "title": "Yasmani's Jewelry Jobs",
           "detail": "Confira a primeira lista de Yasmani.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1210, 86]
         }
-      ]
+      ],
+      "point": [-2596, -3174],
+      "precision": "place"
     },
     {
       "id": "3-7",
@@ -846,9 +970,12 @@
           "title": "Yasmani's ATM Jobs",
           "detail": "Confira os caixas na lista antes de mudar de serviço.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1210, 86]
         }
-      ]
+      ],
+      "point": [-920, 1563],
+      "precision": "area"
     },
     {
       "id": "3-8",
@@ -871,9 +998,12 @@
           "title": "Yasmani's Payday Loans Jobs",
           "detail": "Consulte a lista das financeiras.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1210, 86]
         }
-      ]
+      ],
+      "point": [-1292, 819],
+      "precision": "place"
     },
     {
       "id": "3-9",
@@ -888,9 +1018,12 @@
           "title": "Take Out Kitty Litter",
           "detail": "Confira os laboratórios indicados por Tyrone.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1081, 793]
         }
-      ]
+      ],
+      "point": [-2618, 739],
+      "precision": "reference"
     },
     {
       "id": "3-10",
@@ -906,7 +1039,8 @@
           "detail": "Retorne a Tyrone depois dos laboratórios.",
           "requires": ["side-take-out-kitty-litter"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1081, 793]
         },
         {
           "id": "side-dunks-robbery-tips",
@@ -921,16 +1055,20 @@
           "detail": "Quando Kenton ligar novamente, vá à loja com Jason.",
           "requires": ["side-check-in-with-kenton"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2000, -5712]
         },
         {
           "id": "side-the-unknown-stuntman",
           "title": "The Unknown Stuntman",
           "detail": "Leia o cartaz no saguão de Bayside e visite o parque no sul de Ocean Beach.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-474, 1219]
         }
-      ]
+      ],
+      "point": [-686, 1195],
+      "precision": "place"
     },
     {
       "id": "3-11",
@@ -946,7 +1084,8 @@
           "detail": "Complete os sete conjuntos e confira o contador de Kenton.",
           "requires": ["side-maritime-disputes"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2000, -5712]
         },
         {
           "id": "side-climbing-the-cellerichain",
@@ -968,9 +1107,12 @@
           "title": "Sisters of the Sea",
           "detail": "Procure o protesto no oceanário. Volte à noite para a etapa noturna.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [81, -1750]
         }
-      ]
+      ],
+      "point": [-686, 1195],
+      "precision": "place"
     },
     {
       "id": "3-12",
@@ -993,7 +1135,8 @@
           "title": "Bring Out the Chimp",
           "detail": "Faça a viagem de barco depois do anoitecer.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [81, -1750]
         },
         {
           "id": "side-trial-by-tire",
@@ -1003,7 +1146,9 @@
           "deadline": "3-26",
           "timing": "review"
         }
-      ]
+      ],
+      "point": [1364, 472],
+      "precision": "area"
     },
     {
       "id": "3-13",
@@ -1026,9 +1171,12 @@
           "title": "President Russo's Bunkers",
           "detail": "Procure Jose junto ao memorial.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1162, -517]
         }
-      ]
+      ],
+      "point": [-474, 1219],
+      "precision": "place"
     },
     {
       "id": "3-14",
@@ -1069,7 +1217,9 @@
           "deadline": "3-26",
           "timing": "before"
         }
-      ]
+      ],
+      "point": [-355, 1741],
+      "precision": "place"
     },
     {
       "id": "3-15",
@@ -1084,9 +1234,12 @@
           "title": "Steal the Gold Blammer",
           "detail": "Verifique a oferta antes de continuar os trabalhos de Yasmani.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1210, 86]
         }
-      ]
+      ],
+      "point": [-381, 1670],
+      "precision": "place"
     },
     {
       "id": "3-16",
@@ -1101,7 +1254,8 @@
           "title": "Twin Flames",
           "detail": "Confira o novo pedido dos manifestantes.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [81, -1750]
         },
         {
           "id": "side-audacity-stunts",
@@ -1116,9 +1270,12 @@
           "title": "Yasmani's Bank Jobs",
           "detail": "Confira a lista de bancos com Yasmani.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1210, 86]
         }
-      ]
+      ],
+      "point": [1971, 111],
+      "precision": "place"
     },
     {
       "id": "3-17",
@@ -1133,7 +1290,8 @@
           "title": "Randy's Wish List",
           "detail": "Confira a lista de Randy. Procure o Banshee durante o dia.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2634, 854]
         },
         {
           "id": "side-dodo-rise",
@@ -1141,7 +1299,8 @@
           "detail": "Encontre o contato após as ações do grupo.",
           "requires": ["side-twin-flames"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [81, -1750]
         },
         {
           "id": "side-steal-the-coquette-d10",
@@ -1149,9 +1308,12 @@
           "detail": "Confira o modelo solicitado por Randy.",
           "requires": ["side-randys-wish-list"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [109, 333]
         }
-      ]
+      ],
+      "point": [-963, -1245],
+      "precision": "place"
     },
     {
       "id": "3-18",
@@ -1166,7 +1328,8 @@
           "title": "Dale Mamba",
           "detail": "Confira o pedido do Mamba GT.",
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2634, 854]
         },
         {
           "id": "side-project-rumba",
@@ -1174,9 +1337,12 @@
           "detail": "No complexo de Big Pine, volte à sala de controle e use o segundo botão.",
           "requires": ["side-president-russos-bunkers"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-5710, -1639]
         }
-      ]
+      ],
+      "point": [-328, 4357],
+      "precision": "area"
     },
     {
       "id": "3-19",
@@ -1192,7 +1358,8 @@
           "detail": "Após o telefonema de Billy, vá sozinho aos fundos do Malibu em Ocean Beach.",
           "requires": ["side-twist-wrist-smash-grab"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-4186, 4512]
         },
         {
           "id": "side-mansion-thrax",
@@ -1200,9 +1367,12 @@
           "detail": "Consulte a mensagem sobre o Thrax.",
           "requires": ["side-dale-mamba"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2634, 854]
         }
-      ]
+      ],
+      "point": [-686, 1195],
+      "precision": "place"
     },
     {
       "id": "3-20",
@@ -1226,7 +1396,8 @@
           "detail": "Procure a encomenda de Billy.",
           "requires": ["side-mall-rats"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-4186, 4512]
         },
         {
           "id": "side-delivery-day",
@@ -1234,7 +1405,8 @@
           "detail": "Encontre Randy após as encomendas.",
           "requires": ["side-mansion-thrax"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-2634, 854]
         },
         {
           "id": "side-no-paws-clause",
@@ -1251,7 +1423,9 @@
           "deadline": "3-26",
           "timing": "review"
         }
-      ]
+      ],
+      "point": [-2592, -3880],
+      "precision": "place"
     },
     {
       "id": "3-21",
@@ -1267,7 +1441,8 @@
           "detail": "Volte a Billy após o serviço do Impaler.",
           "requires": ["side-the-impaler"],
           "deadline": "3-26",
-          "timing": "review"
+          "timing": "review",
+          "point": [-4186, 4512]
         },
         {
           "id": "side-collect-the-tempesta",
@@ -1284,7 +1459,9 @@
           "deadline": "3-21",
           "timing": "during"
         }
-      ]
+      ],
+      "point": [-5271, -2959],
+      "precision": "place"
     },
     {
       "id": "3-22",
@@ -1301,7 +1478,9 @@
           "deadline": "3-22",
           "timing": "during"
         }
-      ]
+      ],
+      "point": [-381, 1785],
+      "precision": "area"
     },
     {
       "id": "3-23",
@@ -1319,7 +1498,9 @@
           "deadline": "3-26",
           "timing": "review"
         }
-      ]
+      ],
+      "point": [-721, 885],
+      "precision": "area"
     },
     {
       "id": "3-24",
@@ -1336,7 +1517,9 @@
           "deadline": "3-24",
           "timing": "during"
         }
-      ]
+      ],
+      "point": [-474, 1219],
+      "precision": "place"
     },
     {
       "id": "3-25",
@@ -1345,7 +1528,9 @@
       "place": "Stockyard",
       "instruction": "Encontre Karim em Stockyard para cuidar de mais uma preparação do golpe.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-381, 1785],
+      "precision": "area"
     },
     {
       "id": "3-26",
@@ -1367,16 +1552,20 @@
           "title": "Pfister Growler rosa de Vanessa",
           "detail": "No apartamento de Bayside, consulte o portátil. Passe por Auntie’s Place para obter a pista e busque o carro na garagem de Del Rio Boulevard antes de The Cartel Heist.",
           "deadline": "3-26",
-          "timing": "before"
+          "timing": "before",
+          "point": [-979, 1377]
         },
         {
           "id": "bayside",
           "title": "Leituras do apartamento",
           "detail": "Confira os dois impressos no apartamento de Bayside enquanto o interior está acessível.",
           "deadline": "3-26",
-          "timing": "before"
+          "timing": "before",
+          "point": [-474, 1219]
         }
-      ]
+      ],
+      "point": [-963, -1245],
+      "precision": "place"
     },
     {
       "id": "4-1",
@@ -1385,7 +1574,9 @@
       "place": "Y Vice City Hotel",
       "instruction": "Saia do apartamento em Bayside e entregue o carro ao concierge do Y Hotel. Procure Valentina na recepção.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [1958, 1590],
+      "precision": "place"
     },
     {
       "id": "4-2",
@@ -1394,7 +1585,9 @@
       "place": "Y Hotel, Room 701",
       "instruction": "Pegue o telefone na suíte do hotel e acompanhe a lembrança de Lucia. Observe os comandos junto ao rádio.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [2000, 1584],
+      "precision": "place"
     },
     {
       "id": "4-3",
@@ -1403,7 +1596,9 @@
       "place": "Y Vice City Hotel",
       "instruction": "Fale com Santino no saguão do hotel e visite a concessionária para escolher o carro.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [1958, 1590],
+      "precision": "place"
     },
     {
       "id": "4-4",
@@ -1412,7 +1607,9 @@
       "place": "Lucretia Law Group",
       "instruction": "Vá ao escritório de advocacia em Downtown. Fale com a recepção antes de subir para ver Abe.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-537, 198],
+      "precision": "place"
     },
     {
       "id": "4-5",
@@ -1421,7 +1618,9 @@
       "place": "Megamundo",
       "instruction": "Acompanhe o serviço de segurança de Andrés. O percurso passa pelo aeroporto, por Little Cuba e pelo prédio da Megamundo.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-470, -303],
+      "precision": "place"
     },
     {
       "id": "4-6",
@@ -1438,7 +1637,9 @@
           "deadline": "4-24",
           "timing": "before"
         }
-      ]
+      ],
+      "point": [1421, 1766],
+      "precision": "place"
     },
     {
       "id": "4-7",
@@ -1462,7 +1663,9 @@
           "deadline": "4-16",
           "timing": "before"
         }
-      ]
+      ],
+      "point": [-864, -1164],
+      "precision": "area"
     },
     {
       "id": "4-8",
@@ -1485,9 +1688,12 @@
           "detail": "Confira a mensagem de Felipe e o carro no ponto indicado.",
           "requires": ["felipe"],
           "deadline": "4-16",
-          "timing": "before"
+          "timing": "before",
+          "point": [-1356, 6531]
         }
-      ]
+      ],
+      "point": [1421, 1766],
+      "precision": "place"
     },
     {
       "id": "4-9",
@@ -1504,7 +1710,9 @@
           "deadline": "4-24",
           "timing": "review"
         }
-      ]
+      ],
+      "point": [1900, 1721],
+      "precision": "area"
     },
     {
       "id": "4-10",
@@ -1519,9 +1727,12 @@
           "title": "The Last Mile: Passing the Torch",
           "detail": "Após a ligação de Pete, encontre-o com Jason no hangar.",
           "deadline": "4-24",
-          "timing": "review"
+          "timing": "review",
+          "point": [-816, 4358]
         }
-      ]
+      ],
+      "point": [1364, 472],
+      "precision": "area"
     },
     {
       "id": "4-11",
@@ -1530,7 +1741,9 @@
       "place": "Ajax Gym",
       "instruction": "Procure Francisco na Ajax Gym para acompanhá-lo em um acerto com um diretor.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [1421, 1766],
+      "precision": "place"
     },
     {
       "id": "4-12",
@@ -1546,9 +1759,12 @@
           "detail": "Com Jason, reserve cerca de duas horas do jogo para as sete entregas.",
           "requires": ["side-the-last-mile-passing-the-torch"],
           "deadline": "4-24",
-          "timing": "review"
+          "timing": "review",
+          "point": [-816, 4358]
         }
-      ]
+      ],
+      "point": [-381, 1785],
+      "precision": "area"
     },
     {
       "id": "4-13",
@@ -1557,7 +1773,9 @@
       "place": "VCIA Control Tower",
       "instruction": "Como Jason, procure a entrada de funcionários do portão norte do aeroporto e acompanhe o trabalho com as bagagens.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-2383, -775],
+      "precision": "reference"
     },
     {
       "id": "4-14",
@@ -1575,7 +1793,9 @@
           "deadline": "4-24",
           "timing": "review"
         }
-      ]
+      ],
+      "point": [675, 192],
+      "precision": "reference"
     },
     {
       "id": "4-15",
@@ -1584,7 +1804,9 @@
       "place": "Jack of Hearts",
       "instruction": "Encontre Dre’Quan para buscar material de chantagem. A etapa na mansão de Starfish Island ocorre à noite.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-686, 1195],
+      "precision": "place"
     },
     {
       "id": "4-16",
@@ -1593,7 +1815,9 @@
       "place": "Salton",
       "instruction": "Encontre Kordell em Salton e procure a recepção do departamento de águas para obter informações.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-1555, -153],
+      "precision": "area"
     },
     {
       "id": "4-17",
@@ -1611,7 +1835,9 @@
           "deadline": "4-24",
           "timing": "review"
         }
-      ]
+      ],
+      "point": [-470, -303],
+      "precision": "place"
     },
     {
       "id": "4-18",
@@ -1620,7 +1846,9 @@
       "place": "Washington Beach",
       "instruction": "Encontre Dre’Quan no Club VYB, em Washington Beach, para preparar a apresentação.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [1900, 1721],
+      "precision": "area"
     },
     {
       "id": "4-19",
@@ -1639,9 +1867,12 @@
             "side-petes-deliveries-southpoint-airfield"
           ],
           "deadline": "4-24",
-          "timing": "review"
+          "timing": "review",
+          "point": [-816, 4358]
         }
-      ]
+      ],
+      "point": [1364, 472],
+      "precision": "area"
     },
     {
       "id": "4-20",
@@ -1650,7 +1881,9 @@
       "place": "Crosstown",
       "instruction": "Encontre Andrea e acompanhe a operação disfarçada. No escritório, confira os terminais indicados.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-721, 885],
+      "precision": "area"
     },
     {
       "id": "4-21",
@@ -1659,7 +1892,9 @@
       "place": "Ajax Gym",
       "instruction": "Como Lucia, encontre Kordell na Ajax Gym e acompanhe o treinamento da equipe.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [1421, 1766],
+      "precision": "place"
     },
     {
       "id": "4-22",
@@ -1668,7 +1903,9 @@
       "place": "VCIA Control Tower",
       "instruction": "Procure os hangares ao norte do aeroporto e localize o caminhão de catering.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-2383, -775],
+      "precision": "reference"
     },
     {
       "id": "4-23",
@@ -1683,7 +1920,8 @@
           "title": "That's Where the Money Is",
           "detail": "Após VCIA Takedown, confira a mensagem de Yasmani e espere no café.",
           "deadline": "4-24",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1210, 86]
         },
         {
           "id": "side-tail-the-security-van",
@@ -1691,7 +1929,8 @@
           "detail": "A dica tem prazo. Confira a mensagem assim que chegar.",
           "requires": ["side-thats-where-the-money-is"],
           "deadline": "4-24",
-          "timing": "review"
+          "timing": "review",
+          "point": [-1210, 86]
         },
         {
           "id": "francisco",
@@ -1700,7 +1939,9 @@
           "deadline": "4-23",
           "timing": "during"
         }
-      ]
+      ],
+      "point": [-381, 1785],
+      "precision": "area"
     },
     {
       "id": "4-24",
@@ -1718,7 +1959,9 @@
           "timing": "before",
           "ultimate": true
         }
-      ]
+      ],
+      "point": [1958, 1590],
+      "precision": "place"
     },
     {
       "id": "4-25",
@@ -1727,7 +1970,9 @@
       "place": "Aqua Stadium",
       "instruction": "Encontre Andrea no Aqua Stadium para o serviço que fecha esta parte da campanha.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [589, -1839],
+      "precision": "place"
     },
     {
       "id": "5-1",
@@ -1736,7 +1981,9 @@
       "place": "Pegassi Residences",
       "instruction": "Troque de roupa na cobertura e reúna-se com o grupo perto dos elevadores para a inspeção aérea.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-19, -932],
+      "precision": "place"
     },
     {
       "id": "5-2",
@@ -1745,7 +1992,9 @@
       "place": "Pegassi Residences",
       "instruction": "Na cobertura, encontre Giorgio no spa perto da academia. Acompanhe-o até o escritório.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-19, -932],
+      "precision": "place"
     },
     {
       "id": "5-3",
@@ -1760,9 +2009,12 @@
           "title": "Trajeto opcional com Mattia",
           "detail": "No elevador, aceite acompanhar Mattia.",
           "deadline": "5-3",
-          "timing": "during"
+          "timing": "during",
+          "point": [-19, -932]
         }
-      ]
+      ],
+      "point": [-19, -932],
+      "precision": "place"
     },
     {
       "id": "5-4",
@@ -1771,7 +2023,9 @@
       "place": "Pegassi Residences",
       "instruction": "Encontre Vinny perto da piscina da cobertura e acompanhe a busca pela mercadoria.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-19, -932],
+      "precision": "place"
     },
     {
       "id": "5-5",
@@ -1780,7 +2034,9 @@
       "place": "Pegassi Residences",
       "instruction": "Procure Vinny no andar superior da cobertura. Acompanhe o personagem ativo durante a recuperação da carga.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-19, -932],
+      "precision": "place"
     },
     {
       "id": "5-6",
@@ -1797,7 +2053,9 @@
           "deadline": "5-6",
           "timing": "before"
         }
-      ]
+      ],
+      "point": [-537, 198],
+      "precision": "place"
     },
     {
       "id": "5-7",
@@ -1806,7 +2064,119 @@
       "place": "Cal's House",
       "instruction": "A missão começa em sequência. Acompanhe o personagem ativo pelo hangar e pela cobertura. A casa de Cal é uma referência do trajeto posterior.",
       "gate": false,
-      "tasks": []
+      "tasks": [],
+      "point": [-2976, -6648],
+      "precision": "place"
     }
+  ],
+  "landmarks": [
+    ["Abandoned Gas Station", -3275, -2937],
+    ["Abandoned Radar Station", -2635, -4169],
+    ["Air Force Radar Station", -4277, -6805],
+    ["Alpha Gas Station", -5281, 3588],
+    ["Ambrosia Fire District Mason Porter Station", -2273, 3863],
+    ["Ambrosia Raceway Park", -2978, 4645],
+    ["Ambrosia Station", -2269, 3750],
+    ["Arrow Gas Station", -304, 4202],
+    ["Arrow Gas Station", -772, 2841],
+    ["Arrow Gas Station", -2151, -5219],
+    ["Arrow Gas Station", -2120, -5216],
+    ["Arrow Gas Station", -812, 2831],
+    ["Belpoint Lighthouse", -7977, -501],
+    ["Belpoint Ranger Station", -7965, -487],
+    ["Brian's Boat Works & Marina", -2539, -5858],
+    ["Bus Station", -1472, -153],
+    ["Capri Police Station", -7042, 193],
+    ["Captain o'Malley Marina", -2332, 3890],
+    ["City Hall", 1685, 603],
+    ["City of Vice Fire Rescue Station", -1550, 99],
+    ["Coral Wharf Hotel & Marina", 351, 3470],
+    ["Downtown Metro Station", -626, 353],
+    ["Fire Station", -783, 1740],
+    ["Fleeca Field Metro Station", -1532, 1178],
+    ["Gambit Bay", -2779, -5237],
+    ["Gas Station", -79, 1930],
+    ["Gas Station", -4080, -2388],
+    ["Gas Station", -6343, 3515],
+    ["Gas Station", -1673, -2188],
+    ["Gas Station", -5311, 1093],
+    ["Gas Station", -1579, -669],
+    ["Gas Station", -24, 2200],
+    ["Gas Station", -1699, -2171],
+    ["Gas Station", -100, 1922],
+    ["Gas Station", -303, 4239],
+    ["Grassrivers Visitor Center", -2671, -4756],
+    ["Grayson Train Station", -5493, 6774],
+    ["Hamlet Shopping Plaza", -2248, -3241],
+    ["Hamlet Water Tower", -2982, -3084],
+    ["Henry J Edwards Airport", -5906, -2468],
+    ["Key Lento Fire Dept", -1968, -5221],
+    ["Key Lento Sign", -2055, -5411],
+    ["Lighthouse", -6054, -4910],
+    ["Lighthouse", -3988, 8616],
+    ["LTD Gas Station", -2568, -3617],
+    ["LTD Gas Station", 1628, 130],
+    ["Marina", -5152, -3397],
+    ["Marina", -923, -2357],
+    ["Marina", -2568, -4666],
+    ["Metro Mover Station", -2212, 141],
+    ["Metro Station", -699, 992],
+    ["Metro Station", -519, -4],
+    ["Metro Station", -411, -240],
+    ["Metro Station", -826, -811],
+    ["Metro Station", -850, -411],
+    ["Metro Station", -1253, -1506],
+    ["Metro Station", -644, 996],
+    ["Mile Zero Air Station", -6956, -6403],
+    ["Moreau Pass State Park Visitor Center", -2840, 8057],
+    ["Mount Kalaga", -3430, 6371],
+    ["Mount Kalaga National Park Visitor Center", -3234, 6845],
+    ["Overkeel Boatyard & Marina", -1175, 7619],
+    ["Perfecto Boatyard & Marina", -1412, 226],
+    ["Port Gellhorn Train Station", -6605, 3593],
+    ["Redshaw's Gas Station", -3144, 6980],
+    ["Royal Bay Marina", -4569, -3300],
+    ["St. Lucia Lighthouse", 664, 6331],
+    ["Tequesta Station", -899, -1214],
+    ["Train Station", -6524, 508],
+    ["Train Station", -27, 3924],
+    ["Train Station", -756, 6196],
+    ["Train Station", -7319, 4847],
+    ["Train Station", -4362, -1920],
+    ["Transformer Station", -6485, 3509],
+    ["Transformer Station", -6499, 779],
+    ["Underwater Research Station", -1444, -6876],
+    ["VCIA Metro Mover Station", -1555, -291],
+    ["VCIA Metro Station", -1531, -239],
+    ["VCIA Train Station", -1507, -223],
+    ["Vice Beach Marina", 1357, -112],
+    ["Vice City Arts Center Metro Station", -557, 769],
+    ["Vice City Hall", -958, -2188],
+    ["Vice City Hospital", -1053, 912],
+    ["Vice City Marina", -132, 154],
+    ["Vice City Shopping Plaza", -424, 1593],
+    ["Water Tower", -1033, 2771],
+    ["Water Tower", -5032, 1638],
+    ["Water Tower", -6338, 4537],
+    ["Water Tower", -2990, 4244],
+    ["Water Tower", -6661, 3627],
+    ["Water Tower", -2683, 1418],
+    ["Water Tower", -2250, 502],
+    ["Water Tower", -6351, -27],
+    ["Water Tower", -1759, 2803],
+    ["Water Tower", -3823, 2756],
+    ["Watson Bay Visitor Center", -5009, -3345],
+    ["Watson Bay Water Tower", -4915, -3241],
+    ["Xero Gas Station", -2667, 4149],
+    ["Xero Gas Station", -699, 1143],
+    ["Xero Gas Station", -1305, 994],
+    ["Xero Gas Station", -6234, -763],
+    ["Xero Gas Station", -6531, -202],
+    ["Xero Gas Station", -3280, -2994],
+    ["Xero Gas Station", -1558, -65],
+    ["Xero Gas Station", 171, 4021],
+    ["Xero Gas Station", -6540, -186],
+    ["Xero Gas Station", -6378, -6400],
+    ["Xero Gas Station", -3634, 746]
   ]
 }

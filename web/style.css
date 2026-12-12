@@ -380,3 +380,96 @@ aside a {
     display: none;
   }
 }
+#journey {
+  padding: 20px;
+}
+#journey h2 {
+  font-size: 28px;
+}
+#navigator {
+  margin-top: 10px;
+}
+#targets {
+  width: 100%;
+  font-size: 15px;
+  color: #fff;
+  opacity: 1;
+}
+.viewport {
+  position: relative;
+  margin-top: 8px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #638881;
+}
+#chart {
+  display: block;
+  touch-action: none;
+  cursor: grab;
+  width: 100%;
+  height: clamp(265px, 42vh, 445px);
+}
+#chart:active {
+  cursor: grabbing;
+}
+.magnify {
+  display: grid;
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  background: #0a171dea;
+  border-radius: 12px;
+}
+.magnify button {
+  width: 44px;
+  font-size: 24px;
+}
+.mapTools {
+  display: flex;
+  justify-content: space-between;
+  gap: 3px;
+}
+.mapTools button {
+  padding: 0 5px;
+  font-size: 13px;
+}
+.mapTools button:hover,
+.magnify button:hover {
+  color: #ffd08b;
+}
+#coordinates {
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+#mapState,
+#sourceMap,
+#mapHint {
+  display: block;
+  font-size: 12px;
+  letter-spacing: normal;
+  margin: 4px 0;
+  text-transform: none;
+}
+#sourceMap {
+  color: #dae6e2;
+  text-decoration: underline;
+}
+#track {
+  margin-top: 14px;
+}
+@media (max-width: 820px) {
+  #journey {
+    padding: 14px;
+  }
+  #journey h2 {
+    font-size: 21px;
+    margin: 4px 0;
+  }
+  #quest {
+    font-size: 13px;
+    margin: 4px 0;
+  }
+  #chart {
+    height: clamp(238px, 35vh, 360px);
+  }
+}

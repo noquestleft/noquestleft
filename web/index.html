@@ -9,7 +9,7 @@
     />
     <title>No Quest Left</title>
     <link rel="icon" href="logo.svg" />
-    <link rel="stylesheet" href="style.css?v=128c0a8" />
+    <link rel="stylesheet" href="style.css?v=nav1" />
   </head>
   <body>
     <header>
@@ -56,6 +56,24 @@
           <small id="region"></small>
           <h2 id="area"></h2>
           <p id="quest"></p>
+          <div id="navigator">
+            <select id="targets"></select>
+            <div class="viewport">
+              <canvas id="chart" tabindex="0" role="img"></canvas>
+              <div class="magnify">
+                <button id="plus">+</button><button id="minus">−</button>
+              </div>
+            </div>
+            <div class="mapTools">
+              <button id="homePin"></button><button id="wide"></button
+              ><button id="loadMap"></button>
+              <input hidden id="mapFile" type="file" accept=".nqlmap" />
+            </div>
+            <div id="coordinates"></div>
+            <small id="mapState" role="status"></small>
+            <a id="sourceMap" target="_blank" rel="noreferrer"></a>
+            <p id="mapHint"></p>
+          </div>
           <div id="track" aria-hidden="true"></div>
           <strong id="position"></strong>
           <p id="notice"></p>
@@ -96,7 +114,8 @@
         ><a href="https://x.com/NoQuestLeft">X</a>
       </aside>
     </main>
-    <script src="core.js?v=128c0a8"></script>
-    <script src="app.js?v=128c0a8"></script>
+    <script src="core.js?v=nav1"></script>
+    <script src="navigation.js?v=nav1"></script>
+    <script src="app.js?v=nav1"></script>
   </body>
 </html>

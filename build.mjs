@@ -16,6 +16,7 @@ for (const name of [
   "logo.svg",
   "style.css",
   "app.js",
+  "navigation.js",
   "map.svg",
   "demo.json",
   "vale.json",

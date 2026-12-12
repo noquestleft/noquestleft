@@ -35,3 +35,16 @@ These unofficial checklists draw on our local playthrough notes. The following e
 
 - The Blood of Dawnwalker · [Atlas](https://dawnwalkergameguide.wiki/map) and [PowerPyx walkthrough](https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/).
 - GTA VI · [Gator Map](https://gatormap.com/), [PC Gamer mission list](https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/) and [PowerPyx completion checklist](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/).
+
+## Campaign maps
+
+The public chart plots the current reference, a straight line from the previous stop and numbered side stops when coordinates are available. Use the destination selector for overlapping markers. Drag to pan, pinch to zoom, or use the zoom buttons and arrow keys. Coordinates use separate atlas units for each game. A reference is not a verified mission trigger. The opening Dawnwalker markers fall on the atlas margin.
+
+For a detailed background, use tiles you are authorized to use. Run one of these commands with Node 22 or later from your private checkout. Keep output files outside any public folder.
+
+```sh
+node pack-map.mjs vale /path/to/tiles ~/Vale.nqlmap
+node pack-map.mjs leonida /path/to/tiles/oficial ~/Leonida.nqlmap
+```
+
+Vale expects 512px WebP tiles at z/x/y.webp (native level 5). Leonida expects 256px JPEG tiles at z/z,y,x.jpg (level 0 uses 32 units per pixel). Select **Local map** in the matching guide and open the file. Only use trusted files. The browser reads tiles locally and releases the file when you leave or reload the page. The map is separate from your progress export.

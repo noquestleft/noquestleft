@@ -7,3 +7,4 @@
 - Preserved existing demo progress when changing languages.
 - Added a static build, local launcher, contribution guidelines and CI checks.
 - Added Portuguese text guides for GTA VI and The Blood of Dawnwalker with chapter reviews, prerequisite checks, edition-specific saves and separate progress exports.
+- Added interactive campaign charts, pending destinations and optional device-only tile packs.

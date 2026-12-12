@@ -15,6 +15,7 @@ async function start() {
       },
     ),
   );
+  const renderChart = guide ? navigation(game, choice) : null;
   if (guide) {
     if (ultimate) game.id += "-ultimate";
     for (const s of game.steps)
@@ -179,6 +180,7 @@ async function start() {
     tasks.replaceChildren();
     if (guide) {
       const { active, pending } = Companion.review(steps, n, state.checked);
+      renderChart(n, active, state.checked, t);
       el("advance").disabled = !step || pending.length > 0;
       el("advance").hidden = !step;
       el("undo").disabled = n === 0;

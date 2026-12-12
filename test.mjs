@@ -223,3 +223,25 @@ for (const [pack, ultimate, count, total] of [
     },
   );
 }
+
+test("Only current and eligible task locations are charted", async () => {
+  assert.equal((await get("/navigation.js")).code, 200);
+  for (const id of ["vale", "leonida"]) {
+    const g = JSON.parse((await get("/" + id + ".json")).body);
+    const check = (pair) =>
+      assert.ok(pair.length === 2 && pair.every(Number.isFinite));
+    for (const [, x, y] of g.landmarks) check([x, y]);
+    for (const [i, s] of g.steps.entries()) {
+      check(s.point);
+      if (id === "vale") assert.match(s.marker, /^[a-zA-Z0-9_-]+$/);
+      const { active } = engine.review(g.steps, i, []);
+      for (const r of s.tasks)
+        if (r.point) {
+          check(r.point);
+          assert.ok(active.includes(r));
+        }
+      for (const next of g.steps.slice(i + 1))
+        assert.ok(!next.tasks.some((r) => active.includes(r)));
+    }
+  }
+});

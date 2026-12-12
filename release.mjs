@@ -18,6 +18,8 @@ const files = [
   "web/index.html",
   "web/style.css",
   "web/app.js",
+  "web/navigation.js",
+  "pack-map.mjs",
   "web/map.svg",
   "web/demo.json",
   "web/vale.json",

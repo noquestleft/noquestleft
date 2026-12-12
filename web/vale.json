@@ -19,7 +19,10 @@
           "deadline": "vale-00-01",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [10285.82, 729.316],
+      "marker": "objective-54346bcd45005a94a075b9989a9959f8",
+      "margin": true
     },
     {
       "id": "vale-00-02",
@@ -38,7 +41,10 @@
           "deadline": "vale-00-02",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [10310.544, 607.022],
+      "marker": "objective-b740da614d76c2fec95011bc9b24e9d1",
+      "margin": true
     },
     {
       "id": "vale-00-03",
@@ -57,7 +63,10 @@
           "deadline": "vale-00-03",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [10592.976, 320.689],
+      "marker": "objective-8f7154404a72d9c0becdca9a92c0f485",
+      "margin": true
     },
     {
       "id": "vale-00-04",
@@ -76,7 +85,9 @@
           "deadline": "vale-00-04",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7803.836, 2865.379],
+      "marker": "objective-4348e20d44b3cbe5095cebbddfc50ab1"
     },
     {
       "id": "vale-00-05",
@@ -95,7 +106,9 @@
           "deadline": "vale-00-05",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7792.659, 2885.823],
+      "marker": "objective-c5abc64b487d8adc0027c1967076f363"
     },
     {
       "id": "vale-00-06",
@@ -114,7 +127,9 @@
           "deadline": "vale-00-06",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7775.616, 2876.842],
+      "marker": "objective-9cb84107495cd67b6527168a4d9c95c0"
     },
     {
       "id": "vale-00-07",
@@ -133,7 +148,9 @@
           "deadline": "vale-00-07",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7771.358, 2898.433],
+      "marker": "objective-5448d5514fac4a766b5ed7942da86d26"
     },
     {
       "id": "vale-01-01",
@@ -152,7 +169,9 @@
           "deadline": "vale-01-01",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7696.393, 2936.111],
+      "marker": "quest-3cb0d44046ecab3ec70441a7f59166e0"
     },
     {
       "id": "vale-01-02",
@@ -171,7 +190,9 @@
           "deadline": "vale-01-02",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7224.97, 2497.46],
+      "marker": "objective-364ae5394cdb74e0655cb5b449f3ba9d"
     },
     {
       "id": "vale-01-03",
@@ -190,7 +211,9 @@
           "deadline": "vale-01-03",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7874.364, 3073.389],
+      "marker": "quest-d61be273461b4522c945feb4c9f72002"
     },
     {
       "id": "vale-01-04",
@@ -209,7 +232,9 @@
           "deadline": "vale-01-04",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7645.767, 3148.521],
+      "marker": "quest-6f6ad7044edb4e2cd6a7ad884458aedf"
     },
     {
       "id": "vale-01-05",
@@ -228,7 +253,9 @@
           "deadline": "vale-01-05",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7477.558, 3270.148],
+      "marker": "quest-bcb5bfee4262ffd31105009ff2552b2b"
     },
     {
       "id": "vale-01-06",
@@ -247,7 +274,9 @@
           "deadline": "vale-01-06",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [8152.332, 2903.063],
+      "marker": "quest-4dc393ea4a17af004b409590030dc644"
     },
     {
       "id": "vale-01-07",
@@ -266,7 +295,9 @@
           "deadline": "vale-01-07",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [8288.193, 2900.37],
+      "marker": "objective-5ea832fe4a3e65a840cc5f9265889de7"
     },
     {
       "id": "vale-01-08",
@@ -292,7 +323,9 @@
           "deadline": "vale-01-08",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7225.73, 3307.707],
+      "marker": "objective-85e8443c498b9b8edf4ca988389b28ab"
     },
     {
       "id": "vale-01-09",
@@ -311,7 +344,9 @@
           "deadline": "vale-01-09",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7265.566, 3318.672],
+      "marker": "objective-c4e04b8f4fc36641e9e88987c397689e"
     },
     {
       "id": "vale-01-10",
@@ -330,7 +365,9 @@
           "deadline": "vale-01-10",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7775.616, 2876.842],
+      "marker": "objective-9cb84107495cd67b6527168a4d9c95c0"
     },
     {
       "id": "vale-01-11",
@@ -349,7 +386,9 @@
           "deadline": "vale-01-11",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7075.125, 2818.508],
+      "marker": "quest-9986cd3448f263675cc2699cd53f229d"
     },
     {
       "id": "vale-01-12",
@@ -368,7 +407,9 @@
           "deadline": "vale-01-12",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6783.961, 2305.827],
+      "marker": "quest-c7eb9d354946c7890aa08898d60663a8"
     },
     {
       "id": "vale-01-13",
@@ -394,7 +435,9 @@
           "deadline": "vale-01-13",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7059.433, 2567.929],
+      "marker": "objective-7593c05f466f1edd15878081157f7336"
     },
     {
       "id": "vale-01-14",
@@ -413,7 +456,9 @@
           "deadline": "vale-01-14",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6795.411, 2536.242],
+      "marker": "objective-639b54e945a8dbdaa9a62e8d7ebc239c"
     },
     {
       "id": "vale-01-15",
@@ -432,7 +477,9 @@
           "deadline": "vale-01-15",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7646.036, 3108.678],
+      "marker": "c747fae74184ae3b717e9cbd14bca504"
     },
     {
       "id": "vale-01-16",
@@ -451,7 +498,9 @@
           "deadline": "vale-01-16",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7630.333, 3153.747],
+      "marker": "objective-a3af1d9d4622edc3247beda4528b245d"
     },
     {
       "id": "vale-01-17",
@@ -470,7 +519,9 @@
           "deadline": "vale-01-17",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7515.208, 3031.237],
+      "marker": "objective-0211ce254d62f35f0f314a876569d08f"
     },
     {
       "id": "vale-01-18",
@@ -496,7 +547,9 @@
           "deadline": "vale-01-18",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7637.593, 3181.784],
+      "marker": "92c43c2e48553966b4193dbd31e86e8c"
     },
     {
       "id": "vale-01-19",
@@ -515,7 +568,9 @@
           "deadline": "vale-01-19",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7928.654, 3238.944],
+      "marker": "objective-1e6caf6040d3f7ae5882968f859c501f"
     },
     {
       "id": "vale-01-20",
@@ -534,7 +589,9 @@
           "deadline": "vale-01-20",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7937.868, 3213.279],
+      "marker": "objective-cdea448c4cd748300a74d9be0b4cb317"
     },
     {
       "id": "vale-01-21",
@@ -560,7 +617,9 @@
           "deadline": "vale-01-21",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7943.492, 3215.272],
+      "marker": "objective-16103c6d411944548229778c40ba46cc"
     },
     {
       "id": "vale-01-22",
@@ -579,7 +638,9 @@
           "deadline": "vale-01-22",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7889.3, 1788.496],
+      "marker": "objective-a25396d644c194c068bfc7b9c411e51a"
     },
     {
       "id": "vale-01-23",
@@ -605,7 +666,9 @@
           "deadline": "vale-01-23",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7879.255, 1891.581],
+      "marker": "objective-129ad96840097820ad6ecd80b50c01eb"
     },
     {
       "id": "vale-01-24",
@@ -624,7 +687,9 @@
           "deadline": "vale-01-24",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7958.835, 2383.178],
+      "marker": "objective-f46a2f5d4ec693488c089090ef21ca7f"
     },
     {
       "id": "vale-01-25",
@@ -643,7 +708,9 @@
           "deadline": "vale-01-25",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7663.646, 2914.464],
+      "marker": "objective-6466c039480cb22a13482fb6679e8dc1"
     },
     {
       "id": "vale-01-26",
@@ -669,7 +736,9 @@
           "deadline": "vale-01-26",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7783.684, 2880.457],
+      "marker": "objective-c15ec7fa439321a17af0aab9121ba4f2"
     },
     {
       "id": "vale-02-01",
@@ -688,7 +757,9 @@
           "deadline": "vale-02-01",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7179.509, 2210.191],
+      "marker": "quest-3de6ebb343d8faebe36a85b8d51d1463"
     },
     {
       "id": "vale-02-02",
@@ -707,7 +778,9 @@
           "deadline": "vale-02-02",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7577.715, 2986.242],
+      "marker": "quest-92d8fac94b2a6edbf95369880c6e8439"
     },
     {
       "id": "vale-02-03",
@@ -733,7 +806,9 @@
           "deadline": "vale-02-03",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7426.235, 4228.738],
+      "marker": "objective-b034b6e2409e5dd1f9e6c79316780968"
     },
     {
       "id": "vale-02-04",
@@ -752,7 +827,9 @@
           "deadline": "vale-02-04",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6804.222, 4719.738],
+      "marker": "objective-3500fa914ba2bac87a6d94bac5b0a12e"
     },
     {
       "id": "vale-02-05",
@@ -771,7 +848,9 @@
           "deadline": "vale-02-05",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6627.727, 4851.132],
+      "marker": "objective-c3864ef3417dbe40ab8bb6bced644d58"
     },
     {
       "id": "vale-02-06",
@@ -797,7 +876,9 @@
           "deadline": "vale-02-06",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7008.354, 5279.555],
+      "marker": "objective-5b2b94df4db9c9e2f633c6a0b9551088"
     },
     {
       "id": "vale-02-07",
@@ -816,7 +897,9 @@
           "deadline": "vale-02-07",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7489.338, 3971.302],
+      "marker": "a11048724a002222994aa6bb95c25543"
     },
     {
       "id": "vale-02-08",
@@ -835,7 +918,9 @@
           "deadline": "vale-02-08",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7331.76, 3776.891],
+      "marker": "quest-41f20c8f4044d20a717113aa09179e73"
     },
     {
       "id": "vale-02-09",
@@ -854,7 +939,9 @@
           "deadline": "vale-02-09",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5608.562, 4419.149],
+      "marker": "quest-734df27e40a8c8d767e876a2d977850e"
     },
     {
       "id": "vale-02-10",
@@ -873,7 +960,9 @@
           "deadline": "vale-02-10",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5614.431, 4430.403],
+      "marker": "quest-8463c1584c1430139edac2a006aeeb46"
     },
     {
       "id": "vale-02-11",
@@ -892,7 +981,9 @@
           "deadline": "vale-02-11",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6223.185, 5261.136],
+      "marker": "quest-3a25de7347f95dbf322c8f929760a280"
     },
     {
       "id": "vale-02-12",
@@ -911,7 +1002,9 @@
           "deadline": "vale-02-12",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6985.213, 4841.324],
+      "marker": "quest-a17df0f243b7a63f88ebb9a8161c3117"
     },
     {
       "id": "vale-02-13",
@@ -930,7 +1023,9 @@
           "deadline": "vale-02-13",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7476.099, 4977.058],
+      "marker": "quest-91cda8a94d9c10f2d11a38944ec46c58"
     },
     {
       "id": "vale-02-14",
@@ -949,7 +1044,9 @@
           "deadline": "vale-02-14",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7880.452, 4504.63],
+      "marker": "quest-776d62744a4bab70d4bce79a2ac99605"
     },
     {
       "id": "vale-02-15",
@@ -968,7 +1065,9 @@
           "deadline": "vale-02-15",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7889.676, 6031.054],
+      "marker": "quest-fa615b3c49d744de66d8c980b0a50989"
     },
     {
       "id": "vale-02-16",
@@ -987,7 +1086,9 @@
           "deadline": "vale-02-16",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6401.875, 5318.458],
+      "marker": "quest-5304fa7942522ecb4a869da70a6a3a9a"
     },
     {
       "id": "vale-02-17",
@@ -1006,7 +1107,9 @@
           "deadline": "vale-02-17",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7483.16, 3953.962],
+      "marker": "objective-aee1461e44bc922ab12218b32a4040b1"
     },
     {
       "id": "vale-03-01",
@@ -1032,7 +1135,9 @@
           "deadline": "vale-03-01",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6548.404, 7238.031],
+      "marker": "quest-4a8725ec4db1506e0892b8a35b717a6e"
     },
     {
       "id": "vale-03-02",
@@ -1051,7 +1156,9 @@
           "deadline": "vale-03-02",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6963.643, 5317.179],
+      "marker": "quest-d60d49b4450cf49b8ad949a987831d0a"
     },
     {
       "id": "vale-03-03",
@@ -1070,7 +1177,9 @@
           "deadline": "vale-03-03",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7492.442, 9807.239],
+      "marker": "quest-f853d839494cd8a137e342ae50d97971"
     },
     {
       "id": "vale-03-04",
@@ -1089,7 +1198,9 @@
           "deadline": "vale-03-04",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [4553.046, 7531.168],
+      "marker": "quest-500a68f54b3f20764ce073b6c08a28cc"
     },
     {
       "id": "vale-03-05",
@@ -1115,7 +1226,9 @@
           "deadline": "vale-03-05",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6958.434, 8325.529],
+      "marker": "quest-31dcacff406d08012173d78eecdc6b8f"
     },
     {
       "id": "vale-03-06",
@@ -1140,7 +1253,9 @@
           "deadline": "vale-03-06",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6857.738, 7275.654],
+      "marker": "dbdffda14c54fa100b77d59a793b784a"
     },
     {
       "id": "vale-03-07",
@@ -1166,7 +1281,9 @@
           "deadline": "vale-03-07",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7086.125, 8242.562],
+      "marker": "quest-65061c6745699965cdc78694cc8fd8d5"
     },
     {
       "id": "vale-03-08",
@@ -1192,7 +1309,9 @@
           "deadline": "vale-03-08",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7024.583, 8269.738],
+      "marker": "quest-2ed094ea4145cdd632c85991e5a65f6c"
     },
     {
       "id": "vale-03-09",
@@ -1211,7 +1330,9 @@
           "deadline": "vale-03-09",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6964.156, 8108.685],
+      "marker": "quest-d1df52884a2b6e4d61221186c4654c56"
     },
     {
       "id": "vale-03-10",
@@ -1230,7 +1351,9 @@
           "deadline": "vale-03-10",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6950.835, 8081.521],
+      "marker": "quest-db292b0c4f1c898dc80d56bb08419bfa"
     },
     {
       "id": "vale-03-11",
@@ -1249,7 +1372,9 @@
           "deadline": "vale-03-11",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6928.915, 8326.517],
+      "marker": "quest-9f8fe11c4db3049d7fc1b0bd1dcf75a3"
     },
     {
       "id": "vale-03-12",
@@ -1268,7 +1393,9 @@
           "deadline": "vale-03-12",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6890.533, 8492.932],
+      "marker": "quest-7640ea804a1acb9e408faba1aa08b14f"
     },
     {
       "id": "vale-03-13",
@@ -1287,7 +1414,9 @@
           "deadline": "vale-03-13",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7137.045, 8283.536],
+      "marker": "quest-6bdea2904b9928a1a748489f15138cb5"
     },
     {
       "id": "vale-03-14",
@@ -1306,7 +1435,9 @@
           "deadline": "vale-03-14",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7385.926, 8329.706],
+      "marker": "quest-2cf297054e038edcabbcd29bda242177"
     },
     {
       "id": "vale-03-15",
@@ -1325,7 +1456,9 @@
           "deadline": "vale-03-15",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6953.347, 8247.16],
+      "marker": "quest-ffe7ecfd47f31bfe4dcffd868bed0928"
     },
     {
       "id": "vale-04-01",
@@ -1344,7 +1477,9 @@
           "deadline": "vale-04-01",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9662.437, 4976.654],
+      "marker": "f40c0d3a470eddb7c7e979a8443f5792"
     },
     {
       "id": "vale-04-02",
@@ -1363,7 +1498,9 @@
           "deadline": "vale-04-02",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9114.912, 5480.693],
+      "marker": "quest-8c8cc67441f8858c2863ec9a1b163c07"
     },
     {
       "id": "vale-04-03",
@@ -1382,7 +1519,9 @@
           "deadline": "vale-04-03",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9086.202, 5604.042],
+      "marker": "quest-f5981d16474c628ee75a7488fa6428fa"
     },
     {
       "id": "vale-04-04",
@@ -1401,7 +1540,9 @@
           "deadline": "vale-04-04",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9092.128, 4493.814],
+      "marker": "quest-1211ca304cebe35b12b2f5bb7c20e70c"
     },
     {
       "id": "vale-04-05",
@@ -1420,7 +1561,9 @@
           "deadline": "vale-04-05",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9037.685, 5158.764],
+      "marker": "quest-5373cb7143f1cadc812323bbf9f1a634"
     },
     {
       "id": "vale-04-06",
@@ -1439,7 +1582,9 @@
           "deadline": "vale-04-06",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [8945.161, 6459.256],
+      "marker": "quest-30651faf45ba78668acda0aede2c80b3"
     },
     {
       "id": "vale-04-07",
@@ -1458,7 +1603,9 @@
           "deadline": "vale-04-07",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9161.76, 4742.111],
+      "marker": "quest-b3f1d49a4766333aea714bb521ddd960"
     },
     {
       "id": "vale-04-08",
@@ -1484,7 +1631,9 @@
           "deadline": "vale-04-08",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [8642.766, 7903.16],
+      "marker": "quest-903c07bc44d3f17fba47e985fa6d4294"
     },
     {
       "id": "vale-04-09",
@@ -1503,7 +1652,9 @@
           "deadline": "vale-04-09",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9842.722, 7971.489],
+      "marker": "quest-e020c48f4df5bc3bd50c15ad559718b6"
     },
     {
       "id": "vale-04-10",
@@ -1522,7 +1673,9 @@
           "deadline": "vale-04-10",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7744.564, 6717.023],
+      "marker": "quest-f02952264e5a753ea0e434af490511d6"
     },
     {
       "id": "vale-04-11",
@@ -1541,7 +1694,9 @@
           "deadline": "vale-04-11",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6869.552, 8339.876],
+      "marker": "quest-fd5de114424cafb3a1a1ebb95be63535"
     },
     {
       "id": "vale-04-12",
@@ -1567,7 +1722,9 @@
           "deadline": "vale-04-12",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9092.096, 5644.527],
+      "marker": "quest-d49e07d5409b3a3b0e80a2ad913f494b"
     },
     {
       "id": "vale-04-13",
@@ -1586,7 +1743,9 @@
           "deadline": "vale-04-13",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [8532.28, 4667.968],
+      "marker": "objective-0becef5d48b7d55359387a98b40628bd"
     },
     {
       "id": "vale-04-14",
@@ -1605,7 +1764,9 @@
           "deadline": "vale-04-14",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9006.573, 5959.425],
+      "marker": "objective-cda0512f44186c1133147c93f24aea65"
     },
     {
       "id": "vale-05-01",
@@ -1631,7 +1792,9 @@
           "deadline": "vale-05-01",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6625.941, 8042.561],
+      "marker": "e55e94be448ed81e2f381d8c331562c2"
     },
     {
       "id": "vale-05-02",
@@ -1657,7 +1820,9 @@
           "deadline": "vale-05-02",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7295.209, 8378.287],
+      "marker": "objective-7fb1da744be1674360ccdc9ea7a2083d"
     },
     {
       "id": "vale-05-03",
@@ -1676,7 +1841,9 @@
           "deadline": "vale-05-03",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7306.305, 8269.152],
+      "marker": "objective-f12e1b1141111fbfccb2708b2478053e"
     },
     {
       "id": "vale-05-03a",
@@ -1695,7 +1862,9 @@
           "deadline": "vale-05-03a",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7255.364, 8344.765],
+      "marker": "objective-a1faecb340c81d4fbf4703b2ae5dce6d"
     },
     {
       "id": "vale-05-03b",
@@ -1714,7 +1883,9 @@
           "deadline": "vale-05-03b",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7246.471, 8425.595],
+      "marker": "objective-6e3f012e48cdb2f91e87cc9501891173"
     },
     {
       "id": "vale-05-03c",
@@ -1733,7 +1904,9 @@
           "deadline": "vale-05-03c",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7244.359, 8337.77],
+      "marker": "objective-4ea27998404f3230ae2ea4bae7c9a959"
     },
     {
       "id": "vale-05-04",
@@ -1752,7 +1925,9 @@
           "deadline": "vale-05-04",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7106.467, 8384.208],
+      "marker": "objective-395068cc4b691a4984969188418475a5"
     },
     {
       "id": "vale-05-05",
@@ -1771,7 +1946,9 @@
           "deadline": "vale-05-05",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7026.74, 8581.032],
+      "marker": "5bdc8c8a491bb4ff2462e8ad8fd0a09e"
     },
     {
       "id": "vale-05-06",
@@ -1790,7 +1967,9 @@
           "deadline": "vale-05-06",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [10253.221, 8811.587],
+      "marker": "objective-ae4ae60141ed8241353af0bb886a2da5"
     },
     {
       "id": "vale-05-06a",
@@ -1809,7 +1988,9 @@
           "deadline": "vale-05-06a",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9664.488, 9004.903],
+      "marker": "objective-87bd665a4056e880e98253bece5ae197"
     },
     {
       "id": "vale-05-06b",
@@ -1828,7 +2009,9 @@
           "deadline": "vale-05-06b",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9439.113, 8842.26],
+      "marker": "objective-83a926c747dfab79c0ab86ac8bae8347"
     },
     {
       "id": "vale-05-06c",
@@ -1854,7 +2037,9 @@
           "deadline": "vale-05-06c",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9567.874, 8901.097],
+      "marker": "objective-e1e364774d1f2b5a82510ab7adbd2d3e"
     },
     {
       "id": "vale-05-07",
@@ -1873,7 +2058,9 @@
           "deadline": "vale-05-07",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9511.632, 9016.462],
+      "marker": "objective-afb8f5d64f941e60131f46b1cda1b73b"
     },
     {
       "id": "vale-05-07a",
@@ -1892,7 +2079,9 @@
           "deadline": "vale-05-07a",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9521.215, 8882.627],
+      "marker": "objective-28d8a31c483af8e43faee79230f5b34b"
     },
     {
       "id": "vale-05-07b",
@@ -1911,7 +2100,9 @@
           "deadline": "vale-05-07b",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9411.306, 8973.371],
+      "marker": "objective-85bda693408e0c7e7a0a94a602a55e80"
     },
     {
       "id": "vale-05-07c",
@@ -1930,7 +2121,9 @@
           "deadline": "vale-05-07c",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9372.176, 8870.529],
+      "marker": "objective-9728957744357bc2c2825cb2602eb64e"
     },
     {
       "id": "vale-05-08",
@@ -1949,7 +2142,9 @@
           "deadline": "vale-05-08",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [10259.676, 8775.104],
+      "marker": "objective-d62b15b04a52cf7f1820b5b52163ed57"
     },
     {
       "id": "vale-05-09",
@@ -1968,7 +2163,9 @@
           "deadline": "vale-05-09",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [10010.422, 7883.374],
+      "marker": "693da2f94d8bba28f58213a8a97208fc"
     },
     {
       "id": "vale-05-10",
@@ -1987,7 +2184,9 @@
           "deadline": "vale-05-10",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9570.517, 7505.208],
+      "marker": "quest-bb7ffc9e4cde26338bd8d1aa91a514b7"
     },
     {
       "id": "vale-05-11",
@@ -2006,7 +2205,9 @@
           "deadline": "vale-05-11",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9296.364, 7934.469],
+      "marker": "quest-d709d9cb4e8b8772ecf364b39b9c283f"
     },
     {
       "id": "vale-05-12",
@@ -2025,7 +2226,9 @@
           "deadline": "vale-05-12",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [10237.774, 8793.532],
+      "marker": "fd3f086d47a155e71c88e0b60bd8eca5"
     },
     {
       "id": "vale-05-13",
@@ -2051,7 +2254,9 @@
           "deadline": "vale-05-13",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [11462.782, 7742.378],
+      "marker": "objective-c32ceb7e4e62c8093f553983e88938eb"
     },
     {
       "id": "vale-05-14",
@@ -2070,7 +2275,9 @@
           "deadline": "vale-05-14",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5820.97, 3738.423],
+      "marker": "objective-93deee624637256699f279adc71bdafb"
     },
     {
       "id": "vale-06-01",
@@ -2096,7 +2303,9 @@
           "deadline": "vale-06-01",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7297.635, 8232.503],
+      "marker": "objective-73d864d64323d8a65ef436822984be4a"
     },
     {
       "id": "vale-06-02",
@@ -2115,7 +2324,9 @@
           "deadline": "vale-06-02",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [3285.891, 8455.497],
+      "marker": "objective-0225c72249c5ad7958f67199b3aea771"
     },
     {
       "id": "vale-06-03",
@@ -2141,7 +2352,9 @@
           "deadline": "vale-06-03",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [2415.279, 7583.389],
+      "marker": "468de23c48ff597af3ff24ac66852476"
     },
     {
       "id": "vale-06-04",
@@ -2160,7 +2373,9 @@
           "deadline": "vale-06-04",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [2847.836, 7577.317],
+      "marker": "objective-fe3d490a4eaf3deeb49d0b9dabf4dd84"
     },
     {
       "id": "vale-06-05",
@@ -2186,7 +2401,9 @@
           "deadline": "vale-06-05",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6857.812, 8153.206],
+      "marker": "quest-dee09ee446d3ba2117055bb175fdc1fc"
     },
     {
       "id": "vale-06-06",
@@ -2212,7 +2429,9 @@
           "deadline": "vale-06-06",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [2465.467, 7585.114],
+      "marker": "83757af449d848b76ef018819b190a96"
     },
     {
       "id": "vale-06-07",
@@ -2231,7 +2450,9 @@
           "deadline": "vale-06-07",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5393.155, 10058.134],
+      "marker": "e205cad14dc4c444601da990e8eed09e"
     },
     {
       "id": "vale-06-08",
@@ -2250,7 +2471,9 @@
           "deadline": "vale-06-08",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [2880.919, 8614.768],
+      "marker": "quest-5d99ee8d43481288c8d7cb90060140d5"
     },
     {
       "id": "vale-06-09",
@@ -2269,7 +2492,9 @@
           "deadline": "vale-06-09",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [3825.4, 7370.892],
+      "marker": "quest-ea3965a74459da04826024a65832ace1"
     },
     {
       "id": "vale-06-10",
@@ -2288,7 +2513,9 @@
           "deadline": "vale-06-10",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5272.284, 7882.189],
+      "marker": "2516815646d7888246fc818a0a4dc8bb"
     },
     {
       "id": "vale-06-11",
@@ -2307,7 +2534,9 @@
           "deadline": "vale-06-11",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [4186.075, 5997.125],
+      "marker": "objective-02240da04c99109179e23e8408c03230"
     },
     {
       "id": "vale-06-12",
@@ -2326,7 +2555,9 @@
           "deadline": "vale-06-12",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [3175.949, 6598.833],
+      "marker": "quest-cb90f3a74ee33d530c440e8ed71ca1de"
     },
     {
       "id": "vale-06-13",
@@ -2345,7 +2576,9 @@
           "deadline": "vale-06-13",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [3183.887, 7442.634],
+      "marker": "objective-5aead01c4e4ae61cfa4e4a8f136d236e"
     },
     {
       "id": "vale-07-01",
@@ -2364,7 +2597,9 @@
           "deadline": "vale-07-01",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5574.259, 6445.904],
+      "marker": "quest-59fbc9fb47775ef961ed5f9086f84134"
     },
     {
       "id": "vale-07-02",
@@ -2383,7 +2618,9 @@
           "deadline": "vale-07-02",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5452.102, 6642.292],
+      "marker": "quest-a46e3d8841a57fe69310c9ae4ff696f4"
     },
     {
       "id": "vale-07-03",
@@ -2402,7 +2639,9 @@
           "deadline": "vale-07-03",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5276.162, 6273.305],
+      "marker": "quest-f62e99c44e7351fcc175c187ffa387f7"
     },
     {
       "id": "vale-07-04",
@@ -2421,7 +2660,9 @@
           "deadline": "vale-07-04",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5169.76, 8583.075],
+      "marker": "quest-07a68d5b49a2a47ee2625bab04c1f2f7"
     },
     {
       "id": "vale-07-05",
@@ -2440,7 +2681,9 @@
           "deadline": "vale-07-05",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [4064.145, 8035.032],
+      "marker": "quest-9855635a43e3c7f74d287298b3882de0"
     },
     {
       "id": "vale-07-06",
@@ -2466,7 +2709,9 @@
           "deadline": "vale-07-06",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [3269.93, 7419.27],
+      "marker": "e17f13be4a472c7ae281d8b8ec2cdfd6"
     },
     {
       "id": "vale-07-07",
@@ -2485,7 +2730,9 @@
           "deadline": "vale-07-07",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7431.28, 6798.753],
+      "marker": "quest-a23618ee4e0d93dbd79221b46ee1c77a"
     },
     {
       "id": "vale-07-08",
@@ -2504,7 +2751,9 @@
           "deadline": "vale-07-08",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6914.629, 8258.191],
+      "marker": "quest-3087bf9b4c35f14bd0fedda760f26c51"
     },
     {
       "id": "vale-07-09",
@@ -2523,7 +2772,9 @@
           "deadline": "vale-07-09",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6772.537, 8572.727],
+      "marker": "quest-ca8d028a4833d087a92fc89ef56062e8"
     },
     {
       "id": "vale-07-10",
@@ -2542,7 +2793,9 @@
           "deadline": "vale-07-10",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [4085.996, 10433.315],
+      "marker": "quest-1d979ec742808489e9e1daa255f8569f"
     },
     {
       "id": "vale-07-11",
@@ -2561,7 +2814,9 @@
           "deadline": "vale-07-11",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [4838.603, 10330.692],
+      "marker": "quest-e70a0d3249c34ce1ff28299530bdafff"
     },
     {
       "id": "vale-07-12",
@@ -2580,7 +2835,9 @@
           "deadline": "vale-07-12",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5969.882, 10021.377],
+      "marker": "quest-6211a05547ac0abd58363bbc73620adc"
     },
     {
       "id": "vale-07-13",
@@ -2599,7 +2856,9 @@
           "deadline": "vale-07-13",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6124.311, 10111.809],
+      "marker": "quest-e9d7fad140420c9503180fa8436d44d6"
     },
     {
       "id": "vale-07-14",
@@ -2625,7 +2884,9 @@
           "deadline": "vale-07-14",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5914.722, 9899.348],
+      "marker": "objective-fa4ed54742f6672e38ad2ab5e469954e"
     },
     {
       "id": "vale-07-14b",
@@ -2644,7 +2905,9 @@
           "deadline": "vale-07-14b",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6124.311, 10111.809],
+      "marker": "quest-e9d7fad140420c9503180fa8436d44d6"
     },
     {
       "id": "vale-08-01",
@@ -2663,7 +2926,9 @@
           "deadline": "vale-08-01",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6523.434, 8181.429],
+      "marker": "objective-5c9fc83e40b95074854a86b072523025"
     },
     {
       "id": "vale-08-02",
@@ -2682,7 +2947,9 @@
           "deadline": "vale-08-02",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6803.032, 8096.46],
+      "marker": "objective-8193d1dd43cc376b3d6d75b28fca2731"
     },
     {
       "id": "vale-08-03",
@@ -2708,7 +2975,9 @@
           "deadline": "vale-08-03",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [8901.23, 9656.688],
+      "marker": "objective-0859addd4a97b51f2b4f119193904074"
     },
     {
       "id": "vale-08-04",
@@ -2727,7 +2996,9 @@
           "deadline": "vale-08-04",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6762.607, 8852.484],
+      "marker": "objective-bf587cab4117789317248bb70ca7655e"
     },
     {
       "id": "vale-08-05",
@@ -2753,7 +3024,9 @@
           "deadline": "vale-08-05",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [4851.699, 11039.373],
+      "marker": "objective-897cf26f4ef59e00788562a7a318963d"
     },
     {
       "id": "vale-08-06",
@@ -2779,7 +3052,9 @@
           "deadline": "vale-08-06",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [4853.94, 11058.52],
+      "marker": "705eb6784365a2b9e36733a006ab996b"
     },
     {
       "id": "vale-08-06a",
@@ -2798,7 +3073,9 @@
           "deadline": "vale-08-06a",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [4088.72, 1928.488],
+      "marker": "objective-fb65dd874a002f4dcf20e28434cd2dfd"
     },
     {
       "id": "vale-08-06b",
@@ -2817,7 +3094,9 @@
           "deadline": "vale-08-06b",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [4449.34, 1969.823],
+      "marker": "objective-f93b9e704354525ab3208a88844daad9"
     },
     {
       "id": "vale-08-06c",
@@ -2836,7 +3115,9 @@
           "deadline": "vale-08-06c",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [4081.916, 2671.322],
+      "marker": "objective-f0fd524c4d27091de3bdcb9c6938b10a"
     },
     {
       "id": "vale-08-06d",
@@ -2855,7 +3136,9 @@
           "deadline": "vale-08-06d",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [4853.94, 11058.52],
+      "marker": "705eb6784365a2b9e36733a006ab996b"
     },
     {
       "id": "vale-08-07",
@@ -2874,7 +3157,9 @@
           "deadline": "vale-08-07",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5325.861, 9607.762],
+      "marker": "quest-d3d52ba541f7b25fe20a4da433a23f86"
     },
     {
       "id": "vale-08-08",
@@ -2900,7 +3185,9 @@
           "deadline": "vale-08-08",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6308.103, 11062.727],
+      "marker": "objective-8b21877a4cf153627144538b14701a59"
     },
     {
       "id": "vale-09-01",
@@ -2926,7 +3213,9 @@
           "deadline": "vale-09-01",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7039.025, 8278.012],
+      "marker": "quest-5b38f3a24aaa605a609e3fb78c2d1302"
     },
     {
       "id": "vale-09-02",
@@ -2952,7 +3241,9 @@
           "deadline": "vale-09-02",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [6928.928, 9814.967],
+      "marker": "quest-ea94196f4256bb5d274555916b992cda"
     },
     {
       "id": "vale-09-03",
@@ -2971,7 +3262,9 @@
           "deadline": "vale-09-03",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7729.435, 11576.385],
+      "marker": "quest-49857ab34e39b9e17c905486459e9951"
     },
     {
       "id": "vale-09-04",
@@ -2990,7 +3283,9 @@
           "deadline": "vale-09-04",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [8209.669, 11046.522],
+      "marker": "quest-526a2c034f23a8b9578b26bab1900119"
     },
     {
       "id": "vale-09-05",
@@ -3009,7 +3304,9 @@
           "deadline": "vale-09-05",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7314.939, 10256.747],
+      "marker": "quest-0eeae5fa42d4d42a043cbfbcb7ce9ea3"
     },
     {
       "id": "vale-09-06",
@@ -3028,7 +3325,9 @@
           "deadline": "vale-09-06",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [7143.993, 10400.557],
+      "marker": "quest-d0785652453fea7cf40d649bd3086685"
     },
     {
       "id": "vale-09-07",
@@ -3047,7 +3346,9 @@
           "deadline": "vale-09-07",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [8030.495, 10342.792],
+      "marker": "f8a85c9f4c12a223e3a986b8048fd85a"
     },
     {
       "id": "vale-09-08",
@@ -3066,7 +3367,9 @@
           "deadline": "vale-09-08",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9422.055, 10995.971],
+      "marker": "quest-5a4195544acd93f8ddc79896e58a4474"
     },
     {
       "id": "vale-09-09",
@@ -3085,7 +3388,9 @@
           "deadline": "vale-09-09",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [10850.377, 9149.463],
+      "marker": "quest-89e320ab4d9e0d8a741ac6b8fa578f43"
     },
     {
       "id": "vale-09-09a",
@@ -3111,7 +3416,9 @@
           "deadline": "vale-09-09a",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5820.97, 3738.423],
+      "marker": "objective-155c1e6b44c44b2a2ed3c294ba24a0af"
     },
     {
       "id": "vale-09-09b",
@@ -3130,7 +3437,9 @@
           "deadline": "vale-09-09b",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5181.981, 3069.09],
+      "marker": "objective-2b7a365147cdb5e9b4ce44ad00cd019c"
     },
     {
       "id": "vale-09-10",
@@ -3149,7 +3458,9 @@
           "deadline": "vale-09-10",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [8702.364, 9795.903],
+      "marker": "quest-686a34124b4ae24433b0bdb18952759f"
     },
     {
       "id": "vale-09-11",
@@ -3168,7 +3479,9 @@
           "deadline": "vale-09-11",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [8843.808, 10343.423],
+      "marker": "quest-3cb2e2e84e5370c49a3bdcbacf2f48b1"
     },
     {
       "id": "vale-09-12",
@@ -3187,7 +3500,9 @@
           "deadline": "vale-09-12",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [10401.077, 10072.74],
+      "marker": "quest-4dc9b59f4cb63cba98809a9cbbd4db03"
     },
     {
       "id": "vale-09-13",
@@ -3206,7 +3521,9 @@
           "deadline": "vale-09-13",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [10035.219, 9711.606],
+      "marker": "quest-82e81dfe4d53fad9e9776d82d7b39873"
     },
     {
       "id": "vale-09-14",
@@ -3225,7 +3542,9 @@
           "deadline": "vale-09-14",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9688.343, 9653.74],
+      "marker": "quest-6183ecb4401b7d7b61d2aca3eb59bc03"
     },
     {
       "id": "vale-09-15",
@@ -3244,7 +3563,9 @@
           "deadline": "vale-09-15",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9673.007, 10563.993],
+      "marker": "quest-e25981eb444049347e951fade563e0ed"
     },
     {
       "id": "vale-09-16",
@@ -3263,7 +3584,9 @@
           "deadline": "vale-09-16",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [9025.772, 10049.593],
+      "marker": "quest-1889511c4a638c25aa3361ac78da07ed"
     },
     {
       "id": "vale-09-17",
@@ -3289,7 +3612,9 @@
           "deadline": "vale-09-17",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [8796.688, 10235.378],
+      "marker": "quest-f85ae05242227b554ecc48814914b86e"
     },
     {
       "id": "vale-10-01",
@@ -3315,7 +3640,9 @@
           "deadline": "vale-10-01",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5190.375, 7853.986],
+      "marker": "2d7930e1473b32086e4df584ec35748b"
     },
     {
       "id": "vale-10-02",
@@ -3334,7 +3661,29 @@
           "deadline": "vale-10-02",
           "timing": "check"
         }
-      ]
+      ],
+      "point": [5276.076, 7923.215],
+      "marker": "objective-72a12b75469777a9a611da8086e4c965"
     }
+  ],
+  "landmarks": [
+    ["Laslea Glen", 7662.007, 3170.433],
+    ["Briar Sloughs", 6870.762, 4394.055],
+    ["Maragir Wealds", 9056.243, 4687.837],
+    ["St. Tyna's Grove", 8979.958, 8249.947],
+    ["Svartrau City", 6907.53, 8708.717],
+    ["Boar's Back", 6253.018, 6022.661],
+    ["Rockfalls", 4012.486, 8564.573],
+    ["The Silts", 5607.963, 10430.352],
+    ["Tantari Woods", 9173.835, 11153.037],
+    ["Greifberg Castle", 7700.364, 8571.504],
+    ["Parlita", 5631.209, 6339.428],
+    ["Military Camp", 6743.618, 4790.528],
+    ["Laslea", 7637.593, 3181.784],
+    ["Maragir", 9109.151, 5546.072],
+    ["Uriash Village", 2415.279, 7583.389],
+    ["Oghasti", 5401.83, 9658.165],
+    ["Svartrau", 6943.92, 8336.196],
+    ["Tantari", 8850.412, 9575.495]
   ]
 }
