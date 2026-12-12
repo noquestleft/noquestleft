@@ -1020,11 +1020,34 @@ body.guiding {
   margin: 3px 0;
   width: 100%;
 }
+#saveIssue {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  padding: 6px 12px;
+  background: #302b23;
+  color: #ffd493;
+  font-size: 14px;
+}
+#saveIssue button {
+  border: 1px solid #786349;
+  padding: 0 10px;
+  min-height: 44px;
+  border-radius: 8px;
+}
+.guiding #saveIssue {
+  max-height: 40dvh;
+  overflow: auto;
+}
 .guiding main {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   height: calc(100dvh - var(--bar));
   position: relative;
 }
-.guiding #syncLine:not([hidden]),
 .guiding #conflictBox,
 .guiding #loadError:not([hidden]) {
   position: absolute;
@@ -1041,15 +1064,18 @@ body.guiding {
   color: #ffd493;
 }
 .guiding #syncLine:not([hidden]) {
-  pointer-events: none;
-  font-size: 12px;
-  top: auto;
-  bottom: 60px;
-  width: fit-content;
-  max-width: 95%;
-  border-radius: 12px;
+  margin: 0;
+  padding: 5px 12px;
+  font-size: 13px;
+  background: #302b23;
+  text-align: center;
+}
+.guiding
+  #syncLine:has(~ #saveIssue:not([hidden]), ~ #conflictBox:not([hidden])) {
+  display: none;
 }
 .guiding #player {
+  grid-row: 2;
   display: grid;
   grid-template-columns: minmax(0, 1fr) clamp(390px, 36vw, 550px);
   grid-template-rows: auto minmax(0, 1fr);
@@ -1668,6 +1694,24 @@ body.guiding {
     margin-top: 0;
   }
   .guiding #player[data-level="2"] #journey {
+    visibility: hidden;
+  }
+}
+
+@media (max-width: 900px) and (orientation: portrait), (max-width: 639px) {
+  .guiding #saveIssue:not([hidden]) ~ #player[data-level="1"] {
+    grid-template-rows: minmax(0, 1fr) minmax(0, 49%) auto;
+  }
+  .guiding
+    #saveIssue:not([hidden])
+    ~ #player:not([data-level="0"])
+    :is(.magnify, #wide, #recenter) {
+    display: none;
+  }
+  .guiding #saveIssue:not([hidden]) ~ #player[data-level="2"] {
+    grid-template-rows: 0 minmax(0, 1fr) auto;
+  }
+  .guiding #saveIssue:not([hidden]) ~ #player[data-level="2"] #journey {
     visibility: hidden;
   }
 }

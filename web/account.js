@@ -23,11 +23,13 @@ async function accountSync(game, home, copy) {
   try {
     user = await api("session");
   } catch (err) {
-    if (err.message !== "disabled") {
-      node("syncLine").hidden = false;
-      node("syncLine").textContent = copy().guestOffline;
-    }
-    return null;
+    if (err.message === "disabled") return null;
+    return {
+      translate() {
+        node("syncLine").hidden = false;
+        node("syncLine").textContent = copy().guestOffline;
+      },
+    };
   }
   const { account, username } = user;
   const dialog = node("profile");

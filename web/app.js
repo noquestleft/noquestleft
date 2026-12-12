@@ -12,7 +12,7 @@ async function start() {
       async (path) => {
         const response = await fetch(
           ["locales.json", "leonida.json", "vale.json"].includes(path)
-            ? path + "?v=items1"
+            ? path + "?v=review1"
             : path,
         );
         if (!response.ok) throw Error(path);
@@ -48,6 +48,21 @@ async function start() {
     : null;
   let steps;
   let message = "status";
+  let issue = "",
+    damaged = false;
+  function showIssue(code) {
+    issue = code;
+    el("saveIssue").hidden = !code;
+    if (!code) return;
+    el("saveProblem").textContent = t[code];
+    el("saveCopy").textContent = damaged ? t.exportOriginal : t.export;
+    el("reloadSave").textContent = t.reloadSave;
+    el("reloadSave").hidden = code === "unreadableSave";
+    el("restoreSave").textContent = t.import;
+    el("resetSave").textContent = t.resetSave;
+    el("restoreSave").hidden = el("resetSave").hidden =
+      !damaged || code === "tabChanged";
+  }
   function report(key) {
     message = key;
     notify(t[key]);
@@ -141,6 +156,7 @@ async function start() {
       el("covers").setAttribute("aria-label", t.library);
     }
     cloud?.translate();
+    showIssue(issue);
     report(message);
   }
   localize();
@@ -175,58 +191,32 @@ async function start() {
     return;
   }
   function validate(data) {
-    if (
-      data?.campaign !== game.id ||
-      data.version !== 1 ||
-      !Number.isInteger(data.cursor) ||
-      data.cursor < 0 ||
-      data.cursor > steps.length ||
-      !Array.isArray(data.checked)
-    )
-      throw Error();
-    if (guide) {
-      const visits = data.visits ?? [];
-      if (
-        !Array.isArray(visits) ||
-        visits.length > 12000 ||
-        !visits.every((k) => typeof k === "string" && k.length <= 150)
-      )
-        throw Error();
-      if (!Companion.review(steps, data.cursor, data.checked).valid)
-        throw Error();
-      return {
-        campaign: game.id,
-        version: 1,
-        cursor: data.cursor,
-        checked: data.checked,
-        visits,
-      };
-    }
-    const valid = steps
-      .slice(0, data.cursor + 1)
-      .flatMap((s) => (s.checks || []).map((_, i) => s.id + "/" + i));
-    if (
-      !data.checked.every((k) => valid.includes(k)) ||
-      steps
-        .slice(0, data.cursor)
-        .some((s) =>
-          s.checks?.some((_, i) => !data.checked.includes(s.id + "/" + i)),
-        )
-    )
-      throw Error();
-    return data;
+    return Companion.validateSave(data, game.id, steps, guide);
   }
-  let state = { campaign: game.id, version: 1, cursor: 0, checked: [] };
+  const initial = () => ({
+    campaign: game.id,
+    version: 1,
+    cursor: 0,
+    checked: [],
+  });
+  let state = initial();
+  // Retain the original bytes even on parse errors. A confirmed restore may
+  // replace them only if no other tab has written a newer save since loading.
   let raw;
   try {
-    raw = cloud?.account
-      ? JSON.stringify(cloud.source(game.id) || null)
-      : localStorage.getItem(key);
-    if (raw === "null") raw = null;
-    if (raw) state = validate(JSON.parse(raw));
+    if (cloud?.account) {
+      const data = cloud.source(game.id);
+      if (data) state = validate(data);
+      raw = null;
+    } else {
+      raw = localStorage.getItem(key);
+      if (raw !== null) state = validate(JSON.parse(raw));
+    }
   } catch {
+    damaged = !cloud?.account && typeof raw === "string";
+    showIssue(damaged ? "unreadableSave" : "error");
     report("error");
-    raw = undefined;
+    if (!damaged) raw = undefined;
   }
   if (cloud?.account && raw !== undefined)
     cloud.attach({
@@ -235,34 +225,52 @@ async function start() {
       getLocal: () => state,
       apply: (data) => {
         state = data;
+        showIssue("");
         draw();
       },
     });
-  function save(next) {
-    if (cloud?.account) {
+  if (!cloud?.account) {
+    const checkStorage = () => {
       try {
-        if (raw === undefined) throw Error();
-        const valid = validate(next);
-        cloud.save(valid);
-        state = valid;
+        if (raw !== undefined && localStorage.getItem(key) !== raw)
+          showIssue("tabChanged");
       } catch {
-        report("error");
+        showIssue("error");
       }
-      draw();
-      return;
-    }
-    validate(next);
+    };
+    globalThis.addEventListener?.("storage", (event) => {
+      if (event.key === key || event.key === null) checkStorage();
+    });
+    globalThis.addEventListener?.("pageshow", checkStorage);
+  }
+  function save(next, restore = false) {
     try {
-      if (raw === undefined || localStorage.getItem(key) !== raw) throw Error();
-      const json = JSON.stringify(next);
-      localStorage.setItem(key, json);
-      raw = json;
-      report("saved");
+      if (raw === undefined) throw Error();
+      const valid = validate(next);
+      if (cloud?.account) cloud.save(valid);
+      else {
+        if (localStorage.getItem(key) !== raw) {
+          showIssue("tabChanged");
+          return;
+        }
+        if (damaged && !restore) {
+          showIssue("unreadableSave");
+          return;
+        }
+        const json = JSON.stringify(valid);
+        localStorage.setItem(key, json);
+        raw = json;
+        damaged = false;
+        report("saved");
+      }
+      state = valid;
+      showIssue("");
     } catch {
+      showIssue("failedWrite");
       report("error");
+    } finally {
+      draw();
     }
-    state = next;
-    draw();
   }
   function draw() {
     const n = state.cursor;
@@ -488,12 +496,19 @@ async function start() {
             ),
       });
   };
-  el("export").onclick = () => {
+  el("reloadSave").onclick = () => location.reload();
+  el("restoreSave").onclick = () => el("file").click();
+  el("resetSave").onclick = () => {
+    if (damaged && confirm(t.resetPrompt)) save(initial(), true);
+  };
+  el("saveCopy").onclick = el("export").onclick = () => {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(
-      new Blob([JSON.stringify(state)], { type: "application/json" }),
+      new Blob([damaged ? raw : JSON.stringify(state)], {
+        type: "application/json",
+      }),
     );
-    a.download = game.id + ".json";
+    a.download = game.id + (damaged ? "-original.json" : ".json");
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   };
@@ -504,8 +519,9 @@ async function start() {
     try {
       if (file.size > (guide ? 2000000 : 50000)) throw Error();
       const data = validate(JSON.parse(await file.text()));
-      if (confirm(t.replace + " · " + data.cursor)) save(data);
+      if (confirm(t.replace + " · " + data.cursor)) save(data, true);
     } catch {
+      if (damaged && issue !== "tabChanged") showIssue("invalid");
       report("invalid");
     }
     e.target.value = "";

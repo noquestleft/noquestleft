@@ -726,7 +726,7 @@
         {
           "id": "vale-01-26-alert",
           "title": "Começo do calendário",
-          "detail": "Salve ao entrar no mundo aberto. Compare a ampulheta ao relógio do Companion.",
+          "detail": "Salve ao entrar no mundo aberto. Confira na ampulheta do jogo quanto tempo passou.",
           "deadline": "vale-01-26",
           "timing": "alert"
         },
@@ -2691,7 +2691,7 @@
       "title": "Volte a Westridge no início da noite",
       "place": "Rockfalls",
       "quest": "07.06 · A noite dos horrores · The Night of Horrors",
-      "instruction": "Após 16 segmentos desde Our Rotten Roots, volte à torre de Westridge e fale com Lacra. Salve antes. Adie Midnight Reckoning. Reserve seis a sete segmentos conforme a escolha. Reserve 6 ou 7 segmentos. Confira a fome antes da conversa.",
+      "instruction": "Após 16 segmentos desde Our Rotten Roots, volte à torre de Westridge. Salve e confira a fome antes de falar com Lacra. Adie Midnight Reckoning. Reserve 6 ou 7 segmentos conforme a escolha.",
       "phase": "night",
       "requires": ["vale-06-13"],
       "optional": true,
@@ -3720,12 +3720,12 @@
           "quest": "00.06 · Withering Away"
         },
         "vale-00-07": {
-          "instruction": "Collect your belongings after breakfast. Save when leaving home. The prologue has eight blocks until the mass. The 30 day counter will be used later.",
+          "instruction": "Collect your belongings after breakfast. Save when you leave the house. The prologue gives you eight time slots before Mass. The 30-day countdown starts later.",
           "title": "Get ready to leave",
           "quest": "00.07 · Withering Away"
         },
         "vale-01-01": {
-          "instruction": "Morning 1. Leave the house and agree to help Yanna. Refuse the catch. During the prologue, the blocks indicated in the instructions use the village clock. Keep the campaign counter at zero until the world opens.",
+          "instruction": "Morning 1. Leave the house and agree to help Yanna. Decline the game of tag. During the prologue, use the village clock for the time slots in the guide. Start counting campaign time when you unlock the open world.",
           "title": "Accept Yanna's invitation",
           "quest": "01.01 · Live Bait"
         },
@@ -3790,7 +3790,7 @@
           "quest": "01.13 · Deep down"
         },
         "vale-01-14": {
-          "instruction": "Save when entering. Examine the murals on the left and collect the Forgotten Guardian reward. Follow Lazar to Gavril. Check out Mireleaf Bracers in the central sarcophagus.",
+          "instruction": "Save as you enter. Examine the murals on the left and collect the Forgotten Guardian reward. Follow Lazar to Gavril. Look for Mireleaf Bracers in the central sarcophagus.",
           "title": "Follow Lazar back",
           "quest": "01.14 · Deep down"
         },
@@ -3850,7 +3850,7 @@
           "quest": "01.25 · Bad Blood"
         },
         "vale-01-26": {
-          "instruction": "Search the house, examine the objects highlighted by the Focus, and follow Anca's requests until you unlock the open world. Save to another slot. The guide foresees 1 segment on the way back to Anca and 7 on the way through the gate. Only record the progress observed after the 30-day clock starts.",
+          "instruction": "Search the house with Focus and follow Anca’s requests until you unlock the open world. Save in a separate slot. Allow 1 segment for the return to Anca and 7 for passing through the gate. Only count time that passes after the 30-day clock starts.",
           "title": "Investigate the family home",
           "quest": "01.26 · Smoke and Ashes"
         },
@@ -3865,7 +3865,7 @@
           "quest": "02.02 · The Firebrand"
         },
         "vale-02-03": {
-          "instruction": "Look for the tower south of the village for From Above. Save before negotiating entry into the post. Preserve Mert.",
+          "instruction": "Look for the tower south of the village for From Above. Save before negotiating entry to the outpost. Keep Mert alive.",
           "title": "Negotiate entry into the position",
           "quest": "02.03 · The Firebrand"
         },
@@ -4200,7 +4200,7 @@
           "quest": "05.14 · A Bulwark Against Darkness"
         },
         "vale-06-01": {
-          "instruction": "Use Focus in the alley on the northeast wall of Svartrau. Follow the signs across the rooftops to the room. First interrogate Nish. Hope to get the clue from the village and spare him.",
+          "instruction": "Use Focus in the alley by the northeast wall of Svartrau. Follow the clues across the rooftops to the room. Question Nish first. Wait for the village clue and spare him.",
           "title": "Investigate the northeast alley",
           "quest": "06.01 · A Friend Like This"
         },
@@ -4225,7 +4225,7 @@
           "quest": "06.05 · The Heart Wants What It Wants"
         },
         "vale-06-06": {
-          "instruction": "After delivery, talk to Lacra in Uriash and head to the caves. Set the completion time for Hive and Seek. Before leaving, look for Isbrand’s Plate in the chest in Isbrand’s room. Also check out the nest chest for Isbrand’s Greaves.",
+          "instruction": "After the delivery, speak to Lacra in Uriash and head to the caves. Note the time when you finish Hive and Seek. Before leaving, look for Isbrand’s Plate in the chest in Isbrand’s room and Isbrand’s Greaves in the chest by the nest.",
           "title": "Enter the caves with Lacra",
           "quest": "06.06 · Hive and Seek"
         },
@@ -4290,7 +4290,7 @@
           "quest": "07.05 · Bakir's Transports: Curious Shipment"
         },
         "vale-07-06": {
-          "instruction": "After 16 segments from Our Rotten Roots, return to Westridge Tower and talk to Lacra. Save first. Adie Midnight Reckoning. Reserve six to seven segments as per your choice. Set aside 6 or 7 segments. Check your hunger before the conversation.",
+          "instruction": "Once 16 segments have passed since Our Rotten Roots, return to Westridge Tower. Save and check your hunger before speaking to Lacra. Postpone Midnight Reckoning. Allow 6 or 7 segments depending on your choice.",
           "title": "Return to Westridge in the early evening",
           "quest": "07.06 · The Night of Horrors"
         },
@@ -4345,7 +4345,7 @@
           "quest": "08.01 · What Hunts the Night"
         },
         "vale-08-02": {
-          "instruction": "Follow Crake and Mevasser. Examine the engraving and, upon reaching the house, the floor near the chimney. Book four to six segments and record the actual cost. Check whether the hourglass indicates 4, 5 or 6 segments.",
+          "instruction": "Follow Crake and Mevasser. Examine the engraving, then check the floor by the fireplace when you reach the house. Allow 4 to 6 segments. Check whether the hourglass shows 4, 5 or 6 segments and record the actual cost.",
           "title": "Examine the floor near the chimney",
           "quest": "08.02 · What Moves the Dead"
         },
@@ -4360,7 +4360,7 @@
           "quest": "08.04 · A Closer Look"
         },
         "vale-08-05": {
-          "instruction": "Enter Aurelius' tower and complete the investigation. Preserve Crake. Rise at Dawn requires at least 32 waiting segments. Postpone the final appointment.",
+          "instruction": "Enter Aurelius’s tower and complete the investigation. Keep Crake alive. Rise at Dawn requires a wait of at least 32 segments. Postpone the final commitment.",
           "title": "Enter Aurelius' Tower",
           "quest": "08.05 · Who Pulls the Strings"
         },
@@ -4375,7 +4375,7 @@
           "quest": "08.06a · Home Sweet Home"
         },
         "vale-08-06b": {
-          "instruction": "On the second group of the rep, use Focus on the Pit. Follow the voice and go through the cave.",
+          "instruction": "When the sequence repeats, use Focus on the well at the second group. Follow the voice through the cave.",
           "title": "Examine the well",
           "quest": "08.06b · Home Sweet Home"
         },
@@ -4495,7 +4495,7 @@
           "quest": "09.17 · The Cycle of Love"
         },
         "vale-10-01": {
-          "instruction": "After the three confrontations and maximum infamy, check out the next day's message. Save before confirming the trade at Shrike’s Crag. Prioritize the end for the agreement. Keep an open world save. Allow three days for completion.",
+          "instruction": "After the three confrontations, once you reach maximum infamy, check the next day’s message. Save before confirming the negotiation at Shrike’s Crag. Aim for the agreement ending. Keep a separate open-world save. Allow three days to finish.",
           "title": "Attend the negotiation",
           "quest": "10.01 · A Deal with the Devil"
         },
@@ -4624,7 +4624,7 @@
         },
         "vale-01-26-alert": {
           "title": "Start of the calendar",
-          "detail": "Save when entering the open world. Compare the hourglass to the Companion's clock."
+          "detail": "Save when you enter the open world. Check the hourglass in the game to see how much time has passed."
         },
         "vale-01-26-check": {
           "title": "The open map and Court are available."
@@ -5119,7 +5119,7 @@
         },
         "vale-10-01-alert": {
           "title": "Open world save",
-          "detail": "Complete the remaining orders and keep a separate save before confirming the match."
+          "detail": "Finish the remaining requests and keep a separate save before confirming your departure."
         },
         "vale-10-01-check": {
           "title": "The daily released the night signal."
@@ -5162,12 +5162,12 @@
           "quest": "00.06 · Withering Away"
         },
         "vale-00-07": {
-          "instruction": "Recoge tus pertenencias después del desayuno. Ahorra al salir de casa. El prólogo tiene ocho bloques hasta la misa. El contador de 30 días se utilizará más adelante.",
+          "instruction": "Recoge tus pertenencias después del desayuno. Guarda la partida al salir de casa. El prólogo tiene ocho bloques de tiempo antes de la misa. La cuenta atrás de 30 días empieza más adelante.",
           "title": "Prepárate para partir",
           "quest": "00.07 · Withering Away"
         },
         "vale-01-01": {
-          "instruction": "Mañana 1. Sal de casa y acepta ayudar a Yanna. Rechaza la captura. Durante el prólogo, los bloques indicados en las instrucciones utilizan el reloj del pueblo. Mantén el contador de campaña en cero hasta que se abra el mundo.",
+          "instruction": "Mañana 1. Sal de casa y acepta ayudar a Yanna. Rechaza la invitación a jugar a la pillada. Durante el prólogo, usa el reloj del pueblo para los bloques de tiempo de la guía. Empieza a contar el tiempo de la campaña al desbloquear el mundo abierto.",
           "title": "Acepta la invitación de Yanna.",
           "quest": "01.01 · Live Bait"
         },
@@ -5212,7 +5212,7 @@
           "quest": "01.09 · Page-Turner"
         },
         "vale-01-10": {
-          "instruction": "Mediodía 4. Ahorre. Utilice agua caliente y tres cucharadas de hierbas. Convencer a Esme de beber. Posponer el entrenamiento.",
+          "instruction": "Mediodía 4. Guarda la partida. Usa agua caliente y tres cucharadas de hierbas. Convence a Esme de que beba. Pospón el entrenamiento.",
           "title": "Prepara la medicina de Esme.",
           "quest": "01.10 · Withering Away"
         },
@@ -5232,7 +5232,7 @@
           "quest": "01.13 · Deep down"
         },
         "vale-01-14": {
-          "instruction": "Guardar al entrar. Examina los murales de la izquierda y recoge la recompensa del Guardián olvidado. Siga a Lazar hasta Gavril. Echa un vistazo a los brazales de Mireleaf en el sarcófago central.",
+          "instruction": "Guarda al entrar. Examina los murales de la izquierda y recoge la recompensa del Guardián olvidado. Sigue a Lazar hasta Gavril. Busca los brazales Mireleaf Bracers en el sarcófago central.",
           "title": "Sigue a Lazar de regreso",
           "quest": "01.14 · Deep down"
         },
@@ -5292,7 +5292,7 @@
           "quest": "01.25 · Bad Blood"
         },
         "vale-01-26": {
-          "instruction": "Busca en la casa, examina los objetos resaltados por el Focus y sigue las solicitudes de Anca hasta desbloquear el mundo abierto. Guardar en otra ranura. El guía prevé 1 segmento en el camino de regreso a Anca y 7 en el paso por la puerta. Registre únicamente el progreso observado después de que comience el reloj de 30 días.",
+          "instruction": "Registra la casa con Focus y sigue los encargos de Anca hasta desbloquear el mundo abierto. Guarda en otra ranura. Calcula 1 segmento para volver con Anca y 7 para cruzar la puerta. Cuenta solo el tiempo que pase una vez iniciada la cuenta atrás de 30 días.",
           "title": "Investigar la casa familiar.",
           "quest": "01.26 · Smoke and Ashes"
         },
@@ -5307,7 +5307,7 @@
           "quest": "02.02 · The Firebrand"
         },
         "vale-02-03": {
-          "instruction": "Busque la torre al sur del pueblo para Desde arriba. Guardar antes de negociar la entrada al puesto. Preservar Mert.",
+          "instruction": "Busca la torre al sur del pueblo para From Above. Guarda antes de negociar la entrada al puesto. Mantén a Mert con vida.",
           "title": "Negociar la entrada al puesto.",
           "quest": "02.03 · The Firebrand"
         },
@@ -5347,7 +5347,7 @@
           "quest": "02.10 · Finders Keepers"
         },
         "vale-02-11": {
-          "instruction": "Usa Focus en el granero para encontrar la llave. Ahorra al guardia para recibir un mapa del tesoro.",
+          "instruction": "Usa Focus en el granero para encontrar la llave. Perdónale la vida al guardia para recibir un mapa del tesoro.",
           "title": "Busca la llave del granero",
           "quest": "02.11 · Ambrus's Dungeons: Evil and Convenience"
         },
@@ -5492,7 +5492,7 @@
           "quest": "04.07 · Ambrus's Dungeons: Twists and Turns"
         },
         "vale-04-08": {
-          "instruction": "Primero, lea el registro de prisioneros en la tienda de campaña, frente a la entrada del puesto. Libéralos a ambos y reserva el campamento para regresar un día después.",
+          "instruction": "Primero lee el registro de prisioneros en la tienda de la subida, frente a la entrada del puesto. Libera a ambos y marca el campamento en el mapa para volver un día después.",
           "title": "Leer el registro de prisioneros",
           "quest": "04.08 · Ambrus's Dungeons: Judge and Executioner"
         },
@@ -5632,7 +5632,7 @@
           "quest": "05.12 · Where Old Devils Lie"
         },
         "vale-05-13": {
-          "instruction": "Empiece temprano. Echa un vistazo a la sala de preparación y la cámara lateral antes de continuar. Completa las pruebas y usa la habilidad indicada en las runas. Guardar antes de la fuente. Para priorizar la habilidad, elige beber.",
+          "instruction": "Empieza temprano. Revisa la sala de preparación y la cámara lateral antes de seguir. Completa las pruebas y usa la habilidad indicada en las runas. Guarda antes de llegar a la fuente. Para priorizar la habilidad, elige beber.",
           "title": "Completa las pruebas de las ruinas.",
           "quest": "05.13 · Stronger Than Achilles"
         },
@@ -5642,7 +5642,7 @@
           "quest": "05.14 · A Bulwark Against Darkness"
         },
         "vale-06-01": {
-          "instruction": "Usa Focus en el callejón de la pared noreste de Svartrau. Siga las señales a través de los tejados hasta la habitación. Primero interroga a Nish. Espero obtener la pista del pueblo y perdonarlo.",
+          "instruction": "Usa Focus en el callejón junto a la muralla noreste de Svartrau. Sigue las pistas por los tejados hasta la habitación. Interroga primero a Nish. Espera a obtener la pista del pueblo y perdónale la vida.",
           "title": "Investiga el callejón noreste.",
           "quest": "06.01 · A Friend Like This"
         },
@@ -5667,7 +5667,7 @@
           "quest": "06.05 · The Heart Wants What It Wants"
         },
         "vale-06-06": {
-          "instruction": "Después del parto, habla con Lacra en Uriash y dirígete a las cuevas. Establezca el tiempo de finalización de Hive and Seek. Antes de irse, busque el plato de Isbrand en el cofre de la habitación de Isbrand. Echa un vistazo también al cofre nido en busca de grebas de Isbrand.",
+          "instruction": "Tras la entrega, habla con Lacra en Uriash y ve a las cuevas. Anota la hora a la que termines Hive and Seek. Antes de salir, busca la coraza Isbrand’s Plate en el cofre del cuarto de Isbrand y las grebas Isbrand’s Greaves en el cofre del nido.",
           "title": "Entra en las cuevas con Lacra",
           "quest": "06.06 · Hive and Seek"
         },
@@ -5692,7 +5692,7 @@
           "quest": "06.10 · Boar's Back Tower"
         },
         "vale-06-11": {
-          "instruction": "Al oeste de Parlita, siga las pistas que suben a la montaña. Salva antes de la cueva.",
+          "instruction": "Al oeste de Parlita, sigue las huellas montaña arriba. Guarda la partida antes de entrar en la cueva.",
           "title": "Sigue las huellas en la montaña.",
           "quest": "06.11 · The Beast of Balaur"
         },
@@ -5732,7 +5732,7 @@
           "quest": "07.05 · Bakir's Transports: Curious Shipment"
         },
         "vale-07-06": {
-          "instruction": "Después de 16 segmentos de Our Rotten Roots, regresa a Westridge Tower y habla con Lacra. Guarda primero. Adie Ajuste de cuentas de medianoche. Reserve de seis a siete segmentos según su elección. Reserva 6 o 7 gajos. Controla tu hambre antes de la conversación.",
+          "instruction": "Cuando hayan pasado 16 segmentos desde Our Rotten Roots, vuelve a la torre de Westridge. Guarda la partida y comprueba tu nivel de hambre antes de hablar con Lacra. Pospón Midnight Reckoning. Reserva 6 o 7 segmentos según tu elección.",
           "title": "Regreso a Westridge temprano en la tarde.",
           "quest": "07.06 · The Night of Horrors"
         },
@@ -5772,7 +5772,7 @@
           "quest": "07.13 · The Lunar Game"
         },
         "vale-07-14": {
-          "instruction": "Busque el anillo de piedra violeta. Ahorre antes de decidir qué mostrarle a Farkas. El costo varía entre 1 y 3 segmentos.",
+          "instruction": "Busca el anillo con la piedra morada. Guarda la partida antes de decidir qué mostrarle a Farkas. El coste varía entre 1 y 3 segmentos.",
           "title": "Busca el anillo morado",
           "quest": "07.14 · The Ring"
         },
@@ -5787,7 +5787,7 @@
           "quest": "08.01 · What Hunts the Night"
         },
         "vale-08-02": {
-          "instruction": "Sigue a Crake y Mevasser. Examina el grabado y, al llegar a la casa, el suelo cercano a la chimenea. Reserve de cuatro a seis segmentos y registre el costo real. Comprueba si el reloj de arena indica 4, 5 o 6 segmentos.",
+          "instruction": "Sigue a Crake y Mevasser. Examina el grabado y, al llegar a la casa, el suelo junto a la chimenea. Reserva entre 4 y 6 segmentos. Comprueba si el reloj de arena marca 4, 5 o 6 segmentos y anota el coste real.",
           "title": "Examina el suelo cerca de la chimenea.",
           "quest": "08.02 · What Moves the Dead"
         },
@@ -5802,7 +5802,7 @@
           "quest": "08.04 · A Closer Look"
         },
         "vale-08-05": {
-          "instruction": "Entra en la torre de Aurelius y completa la investigación. Preservar Crake. Rise at Dawn requiere al menos 32 segmentos de espera. Posponer la cita final.",
+          "instruction": "Entra en la torre de Aurelius y completa la investigación. Mantén a Crake con vida. Rise at Dawn requiere al menos 32 segmentos de espera. Pospón el compromiso final.",
           "title": "Entra en la Torre de Aurelio",
           "quest": "08.05 · Who Pulls the Strings"
         },
@@ -5817,7 +5817,7 @@
           "quest": "08.06a · Home Sweet Home"
         },
         "vale-08-06b": {
-          "instruction": "En el segundo grupo de la repetición, utiliza Focus on the Pit. Sigue la voz y atraviesa la cueva.",
+          "instruction": "Cuando se repita la secuencia, usa Focus en el pozo al llegar al segundo grupo. Sigue la voz y atraviesa la cueva.",
           "title": "examinar el pozo",
           "quest": "08.06b · Home Sweet Home"
         },
@@ -5832,7 +5832,7 @@
           "quest": "08.06d · Silts Tower"
         },
         "vale-08-07": {
-          "instruction": "Utilice Concéntrese en la casa, examine la caja y las semillas, investigue el cuerpo y plante la semilla en la maceta. Alimente la planta y observe el reloj de arena. Vuelve después de 16 segmentos. Aprovecha el descanso para otros pedidos. Consulta el coste de 2 o 3 segmentos.",
+          "instruction": "Usa Focus en la casa. Examina la caja, las semillas y el cuerpo. Planta la semilla en la maceta y alimenta a la planta. Anota la hora del reloj de arena y vuelve tras 16 segmentos. Aprovecha el intervalo para otros encargos. Comprueba si el coste es de 2 o 3 segmentos.",
           "title": "Investiga la casa de Oghasti.",
           "quest": "08.07 · The Hedgehog Herb"
         },
@@ -5937,12 +5937,12 @@
           "quest": "09.17 · The Cycle of Love"
         },
         "vale-10-01": {
-          "instruction": "Después de los tres enfrentamientos y la máxima infamia, mira el mensaje del día siguiente. Ahorre antes de confirmar el intercambio en Shrike's Crag. Priorizar el fin del acuerdo. Mantenga un mundo abierto guardado. Espere tres días para completarlo.",
+          "instruction": "Tras los tres enfrentamientos, cuando alcances la infamia máxima, revisa el mensaje del día siguiente. Guarda antes de confirmar la negociación en Shrike’s Crag. Prioriza el final por acuerdo. Conserva una partida del mundo abierto en otra ranura. Reserva tres días para terminar.",
           "title": "asistir a la negociación",
           "quest": "10.01 · A Deal with the Devil"
         },
         "vale-10-02": {
-          "instruction": "Sube a la torre por la noche y usa el brasero. Para llegar a un acuerdo, pida a la familia que regrese, diga que la oferta le parece razonable y confirme que la acepta. Evite las opciones de espada. Regresa a la entrada, consulta el diario y sigue las indicaciones hasta el escondite. Mantén el mundo abierto a salvo.",
+          "instruction": "Sube a la torre por la noche y usa el brasero. Para llegar a un acuerdo, pida a la familia que regrese, diga que la oferta le parece razonable y confirme que la acepta. Evite las opciones de espada. Regresa a la entrada, consulta el diario y sigue las indicaciones hasta el escondite. Conserva la partida guardada en el mundo abierto.",
           "title": "Enciende el cartel por la noche",
           "quest": "10.02 · A Deal with the Devil"
         }
@@ -6030,7 +6030,7 @@
         },
         "vale-01-18-alert": {
           "title": "Problemas de la aldea",
-          "detail": "Ahorra antes de esperar con Pieter. Echa un vistazo a Gremla, Crina, Gavril y Zdislav."
+          "detail": "Guarda la partida antes de esperar con Pieter. Comprueba que hayas hablado con Gremla, Crina, Gavril y Zdislav."
         },
         "vale-01-18-check": {
           "title": "Se acabó el entrenamiento y se puede ir a misa."
@@ -6043,7 +6043,7 @@
         },
         "vale-01-21-alert": {
           "title": "Últimas conversaciones",
-          "detail": "Guardar antes de sentarse. Mira la estatuilla y las conversaciones en la iglesia."
+          "detail": "Guarda antes de sentarte. Revisa la estatuilla y las conversaciones en la iglesia."
         },
         "vale-01-21-check": {
           "title": "Comenzó la ceremonia."
@@ -6066,7 +6066,7 @@
         },
         "vale-01-26-alert": {
           "title": "Inicio del calendario",
-          "detail": "Ahorra al ingresar al mundo abierto. Compara el reloj de arena con el reloj del Companion."
+          "detail": "Guarda la partida al entrar en el mundo abierto. Comprueba cuánto tiempo ha pasado en el reloj de arena del juego."
         },
         "vale-01-26-check": {
           "title": "El mapa abierto y la cancha están disponibles."
@@ -6161,7 +6161,7 @@
           "detail": "Controla tu hambre antes de hablar con el comerciante."
         },
         "vale-03-07-check": {
-          "title": "El médico tiene un parto disponible."
+          "title": "El médico tiene una entrega disponible."
         },
         "vale-03-08-alert": {
           "title": "Granja aislada",
@@ -6426,7 +6426,7 @@
         },
         "vale-07-14-alert": {
           "title": "Decisión de timbre",
-          "detail": "Ahorra antes de realizar la entrega."
+          "detail": "Guarda la partida antes de la entrega."
         },
         "vale-07-14-check": {
           "title": "El destino del anillo ha sido elegido."
@@ -6560,8 +6560,8 @@
           "title": "Has completado el encuentro con Xanthe y has comprobado la reliquia."
         },
         "vale-10-01-alert": {
-          "title": "Guardar mundo abierto",
-          "detail": "Complete los pedidos restantes y guarde por separado antes de confirmar la coincidencia."
+          "title": "Partida guardada en el mundo abierto",
+          "detail": "Completa los encargos pendientes y guarda en otra ranura antes de confirmar la salida."
         },
         "vale-10-01-check": {
           "title": "El diario emitió la señal nocturna."

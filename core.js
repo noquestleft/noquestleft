@@ -78,6 +78,56 @@
         ),
     };
   }
+  // Match the optional sync service without requiring a hosted map to restore.
+  function validIds(ids, limit) {
+    return (
+      Array.isArray(ids) &&
+      ids.length <= limit &&
+      ids.every(
+        (id) =>
+          typeof id === "string" &&
+          id.length > 0 &&
+          id.length <= 300 &&
+          !/[\0\uD800-\uDFFF]/u.test(id) &&
+          [...id].length <= 150,
+      ) &&
+      new Set(ids).size === ids.length
+    );
+  }
+
+  function validateSave(data, campaign, steps, guide) {
+    const fields = ["campaign", "version", "cursor", "checked", "visits"];
+    if (
+      data?.campaign !== campaign ||
+      data.version !== 1 ||
+      Object.keys(data).some((field) => !fields.includes(field)) ||
+      !Number.isInteger(data.cursor) ||
+      data.cursor < 0 ||
+      data.cursor > steps.length ||
+      !validIds(data.checked, 500) ||
+      (Object.hasOwn(data, "visits") && !validIds(data.visits, 12000))
+    )
+      throw Error("Invalid save");
+    if (guide) {
+      if (!review(steps, data.cursor, data.checked).valid)
+        throw Error("Invalid checklist");
+      return { ...data, visits: data.visits ?? [] };
+    }
+    const valid = steps
+      .slice(0, data.cursor + 1)
+      .flatMap((s) => (s.checks || []).map((_, i) => s.id + "/" + i));
+    if (
+      !data.checked.every((k) => valid.includes(k)) ||
+      steps
+        .slice(0, data.cursor)
+        .some((s) =>
+          s.checks?.some((_, i) => !data.checked.includes(s.id + "/" + i)),
+        )
+    )
+      throw Error("Invalid checklist");
+    return data;
+  }
+
   // A single atlas layer can contain several different kinds of pickups.
   function itemLabel(game, locale, [id, layer, title], instruction) {
     const [kind, canonical] = game.items?.[id] || [];
@@ -128,6 +178,7 @@
     };
   }
   const api = {
+    validateSave,
     itemLabel,
     localizedGuide,
     review,

@@ -287,7 +287,15 @@
       "rack": "Magazine rack",
       "magazines": "Magazines",
       "reading": "Reading material"
-    }
+    },
+    "tabChanged": "Progress changed in another tab. Reload to continue from the saved version.",
+    "unreadableSave": "This browser’s save could not be read. Download the original before restoring a backup or starting over.",
+    "failedWrite": "Could not save. Your last action was not applied.",
+    "reloadSave": "Reload",
+    "exportOriginal": "Download original",
+    "resetSave": "Start over",
+    "resetPrompt": "Replace the unreadable save with a new game?",
+    "mysteryComplete": "Mystery complete"
   },
   "pt-BR": {
     "headline": "Cada missão. Nada perdido.",
@@ -577,7 +585,15 @@
       "rack": "Revisteiro",
       "magazines": "Revistas",
       "reading": "Leitura"
-    }
+    },
+    "tabChanged": "O progresso mudou em outra aba. Recarregue para continuar de onde salvou.",
+    "unreadableSave": "Não foi possível ler o progresso deste navegador. Baixe o original antes de restaurar um backup ou recomeçar.",
+    "failedWrite": "Não foi possível salvar. Sua última ação não foi aplicada.",
+    "reloadSave": "Recarregar",
+    "exportOriginal": "Baixar original",
+    "resetSave": "Recomeçar",
+    "resetPrompt": "Substituir o progresso ilegível por uma nova campanha?",
+    "mysteryComplete": "Mistério concluído"
   },
   "es": {
     "headline": "Cada misión. Sin perderte nada.",
@@ -867,6 +883,14 @@
       "rack": "Revistero",
       "magazines": "Revistas",
       "reading": "Lectura"
-    }
+    },
+    "tabChanged": "El progreso cambió en otra pestaña. Recarga para continuar desde la versión guardada.",
+    "unreadableSave": "No se puede leer la partida del navegador. Descarga el original antes de restaurar una copia o empezar de nuevo.",
+    "failedWrite": "No se pudo guardar. Tu última acción no se aplicó.",
+    "reloadSave": "Recargar",
+    "exportOriginal": "Descargar original",
+    "resetSave": "Empezar de nuevo",
+    "resetPrompt": "¿Reemplazar la partida ilegible por una nueva?",
+    "mysteryComplete": "Misterio completado"
   }
 }

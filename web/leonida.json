@@ -2521,7 +2521,8 @@
           "instruction": "Brian asks Jason to meet with the Kingfishers. Go to Brian's marker and follow the group."
         },
         "1-18": {
-          "instruction": "Go to Donnie's trailer in Key Lento. Check the trunk of the red car while it is still accessible."
+          "instruction": "Go to Donnie's trailer in Key Lento. Check the trunk of the red car while it is still accessible.",
+          "title": "Mission 18 · title hidden"
         },
         "1-19": {
           "instruction": "Return to Jason's house and talk to Lucia. Follow the meeting with Cal."
@@ -2719,7 +2720,8 @@
           "instruction": "Stop by the Y Hotel reception and collect the letter. Afterwards, visit Raul's boat at the marina."
         },
         "4-25": {
-          "instruction": "Meet Andrea at Aqua Stadium for the service that closes this part of the campaign."
+          "instruction": "Meet Andrea at Aqua Stadium for the service that closes this part of the campaign.",
+          "title": "Mission 25 · title hidden"
         },
         "5-1": {
           "instruction": "Change clothes on the rooftop and meet up with the group near the elevators for the aerial inspection."
@@ -2740,7 +2742,8 @@
           "instruction": "Go to Abe's office after agreeing on the rate. Before proceeding through the door, check the activities you want to complete."
         },
         "5-7": {
-          "instruction": "The mission starts in sequence. Follow the active character through the hangar and rooftop. Cal's house is a reference point on the subsequent route."
+          "instruction": "The mission starts in sequence. Follow the active character through the hangar and rooftop. Cal's house is a reference point on the subsequent route.",
+          "title": "Mission 7 · title hidden"
         }
       },
       "tasks": {
@@ -2973,8 +2976,8 @@
           "detail": "Look for the letter on the refrigerator in the motel kitchen."
         },
         "motel-reads": {
-          "title": "Reading and chores at the motel",
-          "detail": "Please review room printouts and orders still active in Port Gellhorn before using the bathroom door."
+          "title": "Motel reading and errands",
+          "detail": "Check the reading material in your room and any outstanding requests in Port Gellhorn before using the bathroom door."
         },
         "side-join-a-street-race": {
           "title": "Join the Street Race",
@@ -2986,7 +2989,7 @@
         },
         "statue": {
           "title": "Halifax Statue",
-          "detail": "To open the sequel to Dubious Provenance, keep the statue in the first part. Save before choosing."
+          "detail": "Keep the statue in the first part to unlock the next part of Dubious Provenance. Save before choosing."
         },
         "side-buddy": {
           "title": "Buddy?",
@@ -3177,8 +3180,8 @@
           "detail": "In the Bayside apartment, check the laptop. Stop by Auntie’s Place for the clue and pick up the car at the Del Rio Boulevard garage before The Cartel Heist."
         },
         "bayside": {
-          "title": "Apartment Readings",
-          "detail": "Check out both prints in the Bayside apartment while the interior is accessible."
+          "title": "Bayside reading material",
+          "detail": "Check both pieces of reading material in the Bayside apartment while you still have access."
         },
         "shayna": {
           "title": "Pick Up Shayna",
@@ -3252,7 +3255,7 @@
       "mysteries": {
         "signal": {
           "title": "The tower signal",
-          "note": "Long route · reserve a save before starting. Use Jason. Avoid fast travel, character switching, arrest, or death during the sequence. If you lose game progress, reset the playlist. The chapter is a suggestion, with no confirmed unlock.",
+          "note": "Save in a separate slot before starting this long route as Jason. Avoid fast travel, switching characters, arrest and death during the sequence. If your progress resets in the game, undo the steps in this checklist. The suggested chapter is an estimate.",
           "steps": [
             [
               "Key Lento · Badger R&D tower",
@@ -3268,7 +3271,7 @@
             ],
             [
               "LPL 3/12 · Ei",
-              "Key Lento, north of the dive shop. Enter the building. It may trigger an alarm. Check out the blue “Hey” inscription. Only activate the command with a dot, once."
+              "Key Lento, north of the dive shop. Enter the building. It may trigger an alarm. Check out the blue “Ei” inscription. Only activate the command with a dot, once."
             ],
             [
               "LPL 4/12 · S",
@@ -3318,15 +3321,15 @@
           "steps": [
             [
               "Port Gellhorn surroundings",
-              "Look for a car that is running, with doors open and headlights flashing. Get down when you hear the noise. Use the flashlight and spotlight to follow the clothes across the floor."
+              "Find a car with its engine running, doors open and headlights flashing. Get out when you hear the noise. Use your flashlight and Focus to follow the trail of clothing."
             ],
             [
               "End of the trail",
-              "Help the person when you can interact. Try getting into the car again. Keep the name of the character who initiated the encounter."
+              "Help the person as soon as the interaction becomes available. Try to get back into the car. Remember which character started this encounter."
             ],
             [
               "Next rest",
-              "Sleep with the same character. When the scene changes, cross the room crouched, without running. Read the globe to open the door and solve the light panel. Score when returning to free play."
+              "Sleep with the same character. When the scene changes, cross the room crouched, without running. Read the globe to open the door and solve the light panel. Mark this step complete when you return to free roam."
             ]
           ]
         },
@@ -3348,17 +3351,17 @@
             ],
             [
               "Return to the lighthouse",
-              "Save before going up. After 1am, observe the sea to the northeast with binoculars. Book only after witnessing the event."
+              "Save before climbing. After 1 a.m., look northeast over the sea with your binoculars. Mark this step complete only after you see the event."
             ]
           ]
         },
         "estate": {
-          "title": "Four tickets",
+          "title": "Four notes",
           "note": "Lake Bonner, near Waning Sands · after midnight. Take the Cut-Off Tool from chapter 3. At each point examine the scene and read the note. If it dawns, come back the next night.",
           "steps": [
             [
               "South end of the condominium",
-              "Look for the clue about the color of the walls. Examine the ticket before leaving."
+              "Look for the clue about the wall color. Read the note before leaving."
             ],
             [
               "North garage",
@@ -3421,7 +3424,7 @@
             ],
             [
               "Last circuit",
-              "In the laboratory, enlarge the photo until the screen changes color and collect the item. Use the watch once more. On your computer, choose Break the Cycle. Go through the red doors and complete the objective to the end of the hallway."
+              "In the laboratory, enlarge the photo until the screen changes color and collect the item. Use the clock once more. On your computer, choose Break the Cycle. Go through the red doors and complete the objective to the end of the hallway."
             ]
           ]
         }
@@ -3527,7 +3530,8 @@
           "instruction": "Brian le pide a Jason que se reúna con los Kingfishers. Ve al marcador de Brian y sigue al grupo."
         },
         "1-18": {
-          "instruction": "Ve al tráiler de Donnie en Key Lento. Revisa el maletero del coche rojo mientras aún sea accesible."
+          "instruction": "Ve al tráiler de Donnie en Key Lento. Revisa el maletero del coche rojo mientras aún sea accesible.",
+          "title": "Misión 18 · título oculto"
         },
         "1-19": {
           "instruction": "Regresa a la casa de Jason y habla con Lucia. Sigue la reunión con Cal."
@@ -3629,7 +3633,7 @@
           "instruction": "Busque a Nicole en Waning Sands. Sigue a Jason por la casa y revisa la habitación indicada."
         },
         "3-19": {
-          "instruction": "Como Jason, busca a Dre'Quan fuera del club para que te ayude."
+          "instruction": "Con Jason, busca a Dre’Quan fuera del club para ayudarlo."
         },
         "3-20": {
           "instruction": "Encuentra a Brian en Hamlet. Luego, sigue la carga en el aeródromo y ayuda a cargar las cajas en el camión."
@@ -3725,7 +3729,8 @@
           "instruction": "Pasa por la recepción del Y Hotel y recoge la carta. Luego, visite el barco de Raúl en el puerto deportivo."
         },
         "4-25": {
-          "instruction": "Reúnete con Andrea en Aqua Stadium para el servicio que cierra esta parte de la campaña."
+          "instruction": "Reúnete con Andrea en Aqua Stadium para el servicio que cierra esta parte de la campaña.",
+          "title": "Misión 25 · título oculto"
         },
         "5-1": {
           "instruction": "Cámbiate de ropa en la azotea y reúnete con el grupo cerca de los ascensores para la inspección aérea."
@@ -3746,7 +3751,8 @@
           "instruction": "Ve a la oficina de Abe después de acordar la tarifa. Antes de cruzar la puerta, marque las actividades que desea completar."
         },
         "5-7": {
-          "instruction": "La misión comienza en secuencia. Sigue al personaje activo a través del hangar y la azotea. La casa de Cal es un punto de referencia en el siguiente recorrido."
+          "instruction": "La misión comienza en secuencia. Sigue al personaje activo a través del hangar y la azotea. La casa de Cal es un punto de referencia en el siguiente recorrido.",
+          "title": "Misión 7 · título oculto"
         }
       },
       "tasks": {
@@ -3779,7 +3785,7 @@
           "detail": "Con Jason, visita la joyería."
         },
         "haircut": {
-          "title": "conseguir la chuleta",
+          "title": "Córtate el pelo",
           "detail": "Pasa por la barbería con Jason."
         },
         "andy-clothes": {
@@ -3908,7 +3914,7 @@
         },
         "side-steal-vehicles-for-moses": {
           "title": "Robar vehículos para Moisés",
-          "detail": "Consulte la lista de pedidos en los datos de contacto de Moisés."
+          "detail": "Consulta la lista de encargos en la ficha de contacto de Moses."
         },
         "side-ufo-abduction": {
           "title": "Abducción OVNI",
@@ -3979,8 +3985,8 @@
           "detail": "Busque la carta en el refrigerador de la cocina del motel."
         },
         "motel-reads": {
-          "title": "Lectura y tareas domésticas en el motel.",
-          "detail": "Revise las impresiones de las habitaciones y los pedidos aún activos en Port Gellhorn antes de usar la puerta del baño."
+          "title": "Lecturas y encargos del motel",
+          "detail": "Antes de usar la puerta del baño, revisa las lecturas de la habitación y los encargos pendientes en Port Gellhorn."
         },
         "side-join-a-street-race": {
           "title": "Únete a la carrera callejera",
@@ -3992,7 +3998,7 @@
         },
         "statue": {
           "title": "Estatua de Halifax",
-          "detail": "Para abrir la secuela de Dubious Provenance, mantén la estatua en la primera parte. Ahorra antes de elegir."
+          "detail": "Conserva la estatua en la primera parte para desbloquear la continuación de Dubious Provenance. Guarda la partida antes de elegir."
         },
         "side-buddy": {
           "title": "¿Compañero?",
@@ -4183,8 +4189,8 @@
           "detail": "En el apartamento de Bayside, revisa la computadora portátil. Pase por Auntie's Place para obtener una pista y recoja el auto en el garaje de Del Rio Boulevard antes de The Cartel Heist."
         },
         "bayside": {
-          "title": "Lecturas del apartamento",
-          "detail": "Vea ambas impresiones en el departamento de Bayside mientras se puede acceder al interior."
+          "title": "Lecturas del apartamento de Bayside",
+          "detail": "Revisa las dos lecturas del apartamento de Bayside mientras puedas entrar."
         },
         "shayna": {
           "title": "Recoger a Shayna",
@@ -4196,7 +4202,7 @@
         },
         "felipe": {
           "title": "¡Mal conductor!",
-          "detail": "Haz una salva antes de tomar la decisión."
+          "detail": "Guarda la partida antes de decidir."
         },
         "eddie": {
           "title": "Asiste a la fiesta de Eddie Acosta",
@@ -4258,7 +4264,7 @@
       "mysteries": {
         "signal": {
           "title": "La señal de la torre",
-          "note": "Ruta larga · reservar una parada antes de empezar. Usa a Jason. Evite viajes rápidos, cambios de personajes, arrestos o muerte durante la secuencia. Si pierdes el progreso del juego, reinicia la lista de reproducción. El capítulo es una sugerencia, sin desbloqueo confirmado.",
+          "note": "Guarda en otra ranura antes de empezar esta ruta larga con Jason. Evita los viajes rápidos, los cambios de personaje, los arrestos y las muertes durante la secuencia. Si pierdes el progreso en el juego, deshaz los pasos de esta lista. El capítulo sugerido es una estimación.",
           "steps": [
             [
               "Key Lento · Torre de I+D Badger",
@@ -4274,7 +4280,7 @@
             ],
             [
               "LPL 3/12 · Ei",
-              "Key Lento, al norte de la tienda de buceo. Ingrese al edificio. Puede activar una alarma. Mira la inscripción azul \"Hola\". Active el comando con un punto solo una vez."
+              "Key Lento, al norte de la tienda de buceo. Ingrese al edificio. Puede activar una alarma. Mira la inscripción azul \"Ei\". Active el comando con un punto solo una vez."
             ],
             [
               "LPL 4/12 · S",
@@ -4302,7 +4308,7 @@
             ],
             [
               "LPL 10/12 · Me",
-              "Alrededor de Gellhorn Raceway, al noroeste de Whisler Motorsport. Mira la inscripción azul \"Yo\". Active el comando W solo una vez."
+              "Alrededor de Gellhorn Raceway, al noroeste de Whisler Motorsport. Mira la inscripción azul \"Me\". Active el comando W solo una vez."
             ],
             [
               "LPL 11/12 · B",
@@ -4328,17 +4334,17 @@
             ],
             [
               "Fin del sendero",
-              "Ayude a la persona cuando pueda interactuar. Intente subir al auto nuevamente. Mantén el nombre del personaje que inició el encuentro."
+              "Ayuda a la persona cuando puedas interactuar. Intenta volver a subir al coche. Recuerda con qué personaje iniciaste el encuentro."
             ],
             [
               "próximo descanso",
-              "Duerme con el mismo personaje. Cuando la escena cambie, cruza la habitación agachado, sin correr. Lee el globo para abrir la puerta y resuelve el panel de luz. Puntuación al volver al juego libre."
+              "Duerme con el mismo personaje. Cuando la escena cambie, cruza la habitación agachado, sin correr. Lee el globo para abrir la puerta y resuelve el panel de luz. Marca este paso al volver al modo libre."
             ]
           ]
         },
         "beacon": {
           "title": "El diario del faro",
-          "note": "Sugerencia de visita · disponer de embarcación con equipo de buceo y prismáticos. Pruébalo solo. Guardar antes de la última observación, que puede ser única.",
+          "note": "Lleva un barco con equipo de buceo y prismáticos. Inténtalo a solas. Guarda la partida antes de la última observación, ya que quizás solo tengas una oportunidad.",
           "steps": [
             [
               "Isla Little Hardin · noreste del condado de Leonard",
@@ -4354,17 +4360,17 @@
             ],
             [
               "Regreso al faro",
-              "Ahorra antes de subir. Después de la 1 de la madrugada, observe el mar hacia el noreste con binoculares. Reserva sólo después de presenciar el evento."
+              "Guarda la partida antes de subir. Después de la 1 de la madrugada, mira hacia el noreste sobre el mar con los prismáticos. Marca este paso solo después de presenciar el evento."
             ]
           ]
         },
         "estate": {
-          "title": "cuatro boletos",
+          "title": "Cuatro notas",
           "note": "Lago Bonner, cerca de Waning Sands · después de medianoche. Tome la herramienta de corte del capítulo 3. En cada punto, examine la escena y lea la nota. Si amanece, vuelve la noche siguiente.",
           "steps": [
             [
               "Extremo sur del condominio.",
-              "Busca la pista sobre el color de las paredes. Examina el billete antes de salir."
+              "Busca la pista sobre el color de las paredes. Lee la nota antes de salir."
             ],
             [
               "Garaje norte",
@@ -4410,7 +4416,7 @@
         },
         "rumba": {
           "title": "Proyecto Rumba",
-          "note": "Después de las pistas de José · primero elige el personaje que debería recibir el bono de concentración. Guardar antes de sentarse. Los escalones internos no tienen pasadores separados.",
+          "note": "Después de Las pistas de José, elige al personaje que recibirá la bonificación de concentración. Guarda antes de sentarte. Los pasos en el interior no tienen marcadores individuales.",
           "steps": [
             [
               "Gran Pino · sala de control",
@@ -4422,12 +4428,12 @@
             ],
             [
               "Recepción · puerta a la derecha",
-              "Abra la puerta del teclado y elija Buscar la fuente en la computadora. Dirígete al laboratorio, contesta el teléfono y regresa al reloj.",
+              "Abre la puerta con el teclado y elige Find the Source (Buscar la fuente) en la computadora. Ve al laboratorio, contesta el teléfono y vuelve al reloj.",
               "Puerta 090607 · contraseña del juego President Russo 0612."
             ],
             [
               "Último circuito",
-              "En el laboratorio, amplía la foto hasta que la pantalla cambie de color y recoge el objeto. Usa el reloj una vez más. En su computadora, elija Romper el ciclo. Atraviesa las puertas rojas y completa el objetivo hasta el final del pasillo."
+              "En el laboratorio, amplía la foto hasta que la pantalla cambie de color y recoge el objeto. Usa el reloj una vez más. En la computadora, elige Break the Cycle (Romper el ciclo). Atraviesa las puertas rojas y completa el objetivo hasta el final del pasillo."
             ]
           ]
         }

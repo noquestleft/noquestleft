@@ -35,6 +35,7 @@ function navigation(game, key, redraw, deck) {
     shrine;
   let routeId,
     waypoint,
+    atlasTarget,
     lastTarget,
     checkedStory = [];
   const guided = () => el("layer").value === "mystery";
@@ -43,13 +44,33 @@ function navigation(game, key, redraw, deck) {
     const gap = r.steps.findIndex((_, i) => !visited.has(mark(r, i)));
     return gap < 0 ? r.steps.length : gap;
   }
+  // Keep the location in More and the canvas label in sync without moving the map.
+  function describeTarget() {
+    const route = points[chosen];
+    const mystery = guided();
+    const row = mystery ? waypoint : atlasTarget;
+    const title = mystery
+      ? el("scene").textContent
+      : row
+        ? describe(row)
+        : route?.title;
+    const point = row ? row.slice(3, 5) : mystery ? null : route?.point;
+    const precision = row ? t.reference : t[route?.precision] || t.reference;
+    const coordinates = point
+      ? precision + " · " + point.map(Math.round).join(", ")
+      : "";
+    el("coordinates").textContent = coordinates;
+    el("coordinates").hidden = !point;
+    canvas.setAttribute(
+      "aria-label",
+      [title, coordinates].filter(Boolean).join(" · "),
+    );
+  }
   function focusClue() {
     if (!waypoint) return;
     center = world(waypoint.slice(3));
     scale = 0.85;
-    el("coordinates").textContent =
-      t.reference + " · " + waypoint.slice(3, 5).join(", ");
-    canvas.setAttribute("aria-label", el("scene").textContent);
+    describeTarget();
     refresh();
   }
   function selectMode(value) {
@@ -70,7 +91,6 @@ function navigation(game, key, redraw, deck) {
     el("modes").hidden = false;
     el("mysteryBox").hidden = !active;
     el("targets").hidden = active;
-    el("coordinates").hidden = active && !waypoint;
     el("stops").hidden = active;
     for (const k of ["easteregg", "clue", "mystery"]) {
       const b = el(k + "Mode");
@@ -131,12 +151,12 @@ function navigation(game, key, redraw, deck) {
       current.chapter;
     el("scene").textContent = step
       ? t.step + " " + (n + 1) + " · " + step[1]
-      : t.completeGuide;
+      : t.mysteryComplete;
     el("secretDetail").textContent = step
       ? step[2]
       : route.side
         ? t.checkStory
-        : t.completeText;
+        : t.separate;
     el("tips").textContent = route.note;
     el("tipTitle").textContent = t.prep;
     el("solution").hidden = !step?.[4];
@@ -166,7 +186,7 @@ function navigation(game, key, redraw, deck) {
       waypoint = lookup.get(waypoint?.[0] === step[0] ? step[3] : step[0]);
       focusClue();
     };
-    el("coordinates").hidden = !waypoint;
+    describeTarget();
     el("secretNoPin").hidden = !!waypoint || !step;
     el("secretNoPin").textContent = t.noPin;
     el("homePin").disabled = !waypoint;
@@ -181,6 +201,10 @@ function navigation(game, key, redraw, deck) {
     return Companion.itemLabel(game, t, row, instruction);
   }
   function listRows(rows) {
+    if (rows.length) {
+      atlasTarget = rows[0];
+      describeTarget();
+    }
     const out = el("pinList");
     out.replaceChildren();
     for (const r of rows) {
@@ -578,6 +602,7 @@ function navigation(game, key, redraw, deck) {
     chosen = index;
     const p = points[index];
     if (!p) return;
+    atlasTarget = undefined;
     center = world(p.point);
     const distances = game.landmarks
       .map(([, x, y]) => Math.hypot(x - p.point[0], y - p.point[1]))
@@ -604,17 +629,11 @@ function navigation(game, key, redraw, deck) {
       ];
     }
     el("targets").value = String(index);
-    el("coordinates").textContent =
-      (t[p.precision] || t.reference) +
-      " · " +
-      p.point.map((n) => Math.round(n)).join(", ");
-    canvas.setAttribute(
-      "aria-label",
-      p.title + " · " + el("coordinates").textContent,
-    );
+    describeTarget();
     refresh();
   }
   function fit() {
+    if (canvas.clientWidth <= 55 || canvas.clientHeight <= 55) return;
     const coords = [
       ...points.map((p) => world(p.point)),
       ...game.landmarks.map(([, x, y]) => world([x, y])),
@@ -667,7 +686,7 @@ function navigation(game, key, redraw, deck) {
       ArrowUp: [0, 50],
       ArrowDown: [0, -50],
       ArrowLeft: [50, 0],
-      ArrowRight: [-50],
+      ArrowRight: [-50, 0],
     }[e.key];
     if (delta) {
       e.preventDefault();
@@ -1078,9 +1097,6 @@ function navigation(game, key, redraw, deck) {
     if (guided()) {
       el("homePin").disabled = !waypoint;
       el("mapHint").textContent = t.separate;
-      if (waypoint)
-        el("coordinates").textContent =
-          t.reference + " · " + waypoint.slice(3, 5).join(", ");
       return;
     }
     el("homePin").disabled = false;
@@ -1113,10 +1129,7 @@ function navigation(game, key, redraw, deck) {
     } else {
       chosen = next;
       el("targets").value = String(next);
-      el("coordinates").textContent =
-        (t[points[chosen].precision] || t.reference) +
-        " · " +
-        points[chosen].point.map((n) => Math.round(n)).join(", ");
+      describeTarget();
       refresh();
     }
   };

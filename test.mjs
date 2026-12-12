@@ -144,6 +144,41 @@ test("Keep chapter gates, undo, imports and reloads consistent across languages"
   assert.equal(raw, backup);
   await vm.runInContext("start()", context);
   assert.match(ids.chapter.textContent, /02/);
+
+  // A second tab has changed this save since it was opened.
+  raw = JSON.stringify({ ...JSON.parse(backup), cursor: 4 });
+  next();
+  assert.equal(ids.saveIssue.hidden, false);
+  assert.equal(ids.progress.value, 3);
+  assert.equal(JSON.parse(raw).cursor, 4);
+  changeLanguage("es");
+  assert.match(ids.saveProblem.textContent, /otra pestaña/);
+  await restore(backup);
+  assert.equal(JSON.parse(raw).cursor, 4);
+
+  raw = "{broken";
+  await vm.runInContext("start()", context);
+  assert.equal(ids.saveIssue.hidden, false);
+  assert.equal(ids.restoreSave.hidden, false);
+  next();
+  assert.equal(raw, "{broken");
+  assert.equal(ids.progress.value, 0);
+  context.confirm = () => false;
+  await restore(backup);
+  assert.equal(raw, "{broken");
+  context.confirm = () => true;
+  await restore(backup);
+  assert.equal(raw, backup);
+  assert.equal(ids.saveIssue.hidden, true);
+  await vm.runInContext("start()", context);
+  assert.equal(ids.progress.value, 3);
+  context.localStorage.setItem = () => {
+    throw Error("QuotaExceededError");
+  };
+  next();
+  assert.equal(ids.progress.value, 3);
+  assert.equal(ids.saveIssue.hidden, false);
+  assert.equal(raw, backup);
 });
 test("Translations cover every step and preserve checklist positions", async () => {
   const { steps } = JSON.parse((await get("/demo.json")).body);
@@ -492,5 +527,62 @@ test("Identify individual pickups in the same map layer across language changes"
       ),
       "Visit the house.",
     );
+  }
+});
+
+test("Match save validation across local restores and optional sync", async () => {
+  const game = JSON.parse((await get("/leonida.json")).body);
+  const base = { campaign: game.id, version: 1, cursor: 0, checked: [] };
+  const validate = (save) =>
+    engine.validateSave(save, game.id, game.steps, true);
+  assert.deepEqual(validate(base), { ...base, visits: [] });
+  const visits = ["future/marker", "mystery/new/0", "🌎".repeat(150)];
+  assert.deepEqual(validate({ ...base, visits }).visits, visits);
+  for (const invalid of [
+    null,
+    "x",
+    ["a", "a"],
+    [""],
+    [null],
+    ["a\0b"],
+    ["\udfff"],
+    ["z".repeat(151)],
+    Array.from({ length: 12001 }, (_, i) => String(i)),
+  ])
+    assert.throws(() => validate({ ...base, visits: invalid }));
+  assert.throws(() => validate({ ...base, extra: "unexpected" }));
+  assert.throws(() => validate({ ...base, campaign: "leonida-ultimate" }));
+  const demo = JSON.parse((await get("/demo.json")).body);
+  const copy = JSON.parse((await get("/locales.json")).body).en.steps;
+  const steps = demo.steps.map((s) => ({ ...s, ...copy[s.id] }));
+  const restore = (save) => engine.validateSave(save, demo.id, steps, false);
+  const valid = { ...base, campaign: demo.id, cursor: 2, checked: ["barco/0"] };
+  assert.deepEqual(restore(valid), valid);
+  assert.throws(() => restore({ ...valid, checked: ["barco/0", "barco/0"] }));
+  assert.throws(() => restore({ ...valid, cursor: 3 }));
+  assert.throws(() => restore({ ...valid, extra: true }));
+});
+
+test("Keep puzzle inscriptions literal and mission spoilers hidden across languages", async () => {
+  const g = JSON.parse((await get("/leonida.json")).body);
+  for (const lang of ["pt-BR", "en", "es"]) {
+    const { mysteries, steps } = engine.localizedGuide(g, lang);
+    const clues = mysteries
+      .find((m) => m.id === "signal")
+      .steps.filter(([, title]) => title.startsWith("LPL "));
+    assert.equal(clues.length, 12);
+    for (const [, title, detail] of clues)
+      assert.equal(
+        detail.match(/[“"]([^”"]+)[”"]/)?.[1],
+        title.split(" · ").at(-1),
+      );
+    for (const id of ["1-18", "4-25", "5-7"]) {
+      const suffix = {
+        "pt-BR": "nome oculto",
+        en: "title hidden",
+        es: "título oculto",
+      }[lang];
+      assert.ok(steps.find((step) => step.id === id).title.endsWith(suffix));
+    }
   }
 });

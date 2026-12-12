@@ -317,16 +317,17 @@ function guideDeck(game) {
     map.hideVisited(unvisited.checked);
     results();
   };
+  el("layer").addEventListener("change", () => size(1), true);
   el("layer").addEventListener("change", () => {
     if (map.layer === "mystery") {
       open("secrets", 1);
       return;
     }
-    size(1);
     results();
   });
+  // Reveal the map before a secret layer's click handler measures it to fit the pins.
+  el("modes").addEventListener("click", () => size(1), true);
   el("modes").addEventListener("click", () => {
-    size(1);
     body.scrollTop = 0;
     render();
   });
@@ -428,7 +429,7 @@ function guideDeck(game) {
           b.className = "primary";
           b.onclick = () => {
             map.toggle(p.visit);
-            if (!checked) {
+            if (!checked && map.visited.has(p.visit)) {
               const i = map.points.findIndex(
                 (r) => r.visit && !map.visited.has(r.visit),
               );

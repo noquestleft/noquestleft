@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Prevented false progress after failed writes and stale guest tabs. Added on-screen recovery, original file downloads and confirmed backup restores for unreadable guest saves.
+- Aligned import validation with account sync and kept offline notices in the selected language.
+- Fixed keyboard panning, secret layer framing on small phones and map labels after search or language changes.
+- Corrected translated puzzle inscriptions, hidden mission titles, save reminders and time guidance. Finishing a mystery now has its own completion message.
+
 - Added localized item types next to collectible names in GTA VI route instructions, nearby stops, map details and search results.
 
 - Kept numbered map pins clear of floating controls on narrow screens.
