@@ -441,8 +441,27 @@ function navigation(game, key, redraw, deck) {
       chosen,
       ...points.map((_, i) => i).filter((i) => i !== chosen),
     ];
+    // Keep numbered pins clear of floating controls. Leader lines retain the actual coordinates.
+    const bounds = canvas.getBoundingClientRect();
+    const controls = [
+      "mapBar",
+      "expand",
+      "plus",
+      "minus",
+      "wide",
+      "recenter",
+      "credit",
+    ]
+      .map((id) => el(id).getBoundingClientRect())
+      .filter((r) => r.width && r.height);
     const occupied = (x, y) =>
-      placed.some((p) => Math.hypot(x - p.x, y - p.y) < 34);
+      controls.some(
+        (r) =>
+          x + bounds.left >= r.left - 18 &&
+          x + bounds.left <= r.right + 18 &&
+          y + bounds.top >= r.top - 18 &&
+          y + bounds.top <= r.bottom + (dw ? 36 : 18),
+      ) || placed.some((p) => Math.hypot(x - p.x, y - p.y) < 34);
     for (const i of order) {
       if (i !== chosen && scale < 0.05) continue;
       const [a, b] = targets[i];
@@ -454,6 +473,10 @@ function navigation(game, key, redraw, deck) {
           rad = 39 + Math.floor(j / 8) * 34;
         x = Math.max(18, Math.min(width - 18, a + Math.cos(ang) * rad));
         y = Math.max(18, Math.min(height - 18, b + Math.sin(ang) * rad));
+      }
+      if (occupied(x, y)) {
+        x = a;
+        y = b;
       }
       placed.push({ x, y, i });
       if (a !== x || b !== y) {
