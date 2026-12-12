@@ -1,5 +1,5 @@
 "use strict";
-function navigation(game, key) {
+function navigation(game, key, redraw) {
   const dw = key === "vale",
     canvas = el("chart"),
     ctx = canvas.getContext("2d");
@@ -19,6 +19,322 @@ function navigation(game, key) {
     frame,
     tiles,
     epoch = 0;
+  const base = "./cartography/v1/" + key + "/";
+  let data,
+    visited = new Set(),
+    onVisit,
+    hosted = false,
+    hit = [],
+    selected = [],
+    stops = [],
+    near = [],
+    icons = {},
+    lookup = new Map(),
+    groups = new Map(),
+    shrine;
+  function toggle(id) {
+    const next = new Set(visited);
+    if (!next.delete(id)) next.add(id);
+    onVisit([...next]);
+  }
+  function listRows(rows) {
+    const out = el("pinList");
+    out.replaceChildren();
+    for (const r of rows) {
+      const label = document.createElement("label"),
+        box = document.createElement("input");
+      box.type = "checkbox";
+      box.checked = visited.has(r[0]);
+      box.onchange = () => toggle(r[0]);
+      label.append(box, t.kinds[r[1]] + " · " + r[2]);
+      out.append(label);
+    }
+    out.hidden = !rows.length;
+  }
+  function loadLayer() {
+    const type = el("layer").value;
+    const rows = groups.get(type) || [];
+    const count = rows.filter((r) => visited.has(r[0])).length;
+    el("layerCount").textContent = rows.length
+      ? count + " / " + rows.length + " · " + t.collected
+      : "";
+    listRows(selected);
+    refresh();
+  }
+  el("layer").onchange = () => {
+    selected = [];
+    loadLayer();
+  };
+  el("expand").onclick = () => {
+    const full = el("navigator").classList.toggle("expanded");
+    el("expand").textContent = full ? "×" : "⛶";
+    el("expand").setAttribute("aria-label", full ? t.closeMap : t.expandMap);
+  };
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && el("navigator").classList.contains("expanded"))
+      el("expand").click();
+  });
+  function setup() {
+    if (!data) return;
+    if (el("layer").lang === document.documentElement.lang) {
+      loadLayer();
+      return;
+    }
+    el("layer").lang = document.documentElement.lang;
+    const type = el("layer").value || "near";
+    const items = [new Option(t.near, "near"), new Option(t.only, "none")];
+    if (dw) items.push(new Option(t.boundaries, "regions"));
+    for (const [k, rows] of [...groups].sort(([a], [b]) =>
+      t.kinds[a].localeCompare(t.kinds[b]),
+    ))
+      items.push(new Option(t.kinds[k] + " · " + rows.length, k));
+    el("layer").replaceChildren(...items);
+    el("layer").value = type;
+    el("layer").setAttribute("aria-label", t.layers);
+    el("layer").hidden = false;
+    el("boundaryCredit").hidden = !dw;
+    loadLayer();
+  }
+  function loadStops() {
+    const route = data?.guide?.[current.id]?.stops || [];
+    const used = new Set(route.map(([id]) => id));
+    const dist = (r) =>
+      Math.hypot(current.point[0] - r[3], current.point[1] - r[4]);
+    const sorted = (rows) => rows.slice().sort((a, b) => dist(a) - dist(b));
+    shrine =
+      dw && !current.margin ? sorted(groups.get("shrines") || [])[0] : null;
+    near =
+      dw ||
+      route.length >= 4 ||
+      current.precision === "area" ||
+      current.id === "1-1"
+        ? []
+        : sorted(
+            data?.near
+              .flatMap((k) => groups.get(k) || [])
+              .filter((r) => !used.has(r[0]) && dist(r) <= 135) || [],
+          ).slice(0, 3);
+    stops = [
+      ...route,
+      ...near.map((r) => [r[0], t.kinds[r[1]] + " · " + r[2]]),
+    ].flatMap(([id, title]) => {
+      const row = lookup.get(id);
+      return row
+        ? [
+            {
+              id: "stop-" + current.id + "-" + id,
+              visit: id,
+              title,
+              point: row.slice(3),
+            },
+          ]
+        : [];
+    });
+    el("stops").replaceChildren();
+    for (const [i, p] of stops.entries()) {
+      const div = document.createElement("div"),
+        box = document.createElement("input"),
+        button = document.createElement("button");
+      box.type = "checkbox";
+      box.checked = visited.has(p.visit);
+      box.setAttribute("aria-label", p.title);
+      box.onchange = () => toggle(p.visit);
+      button.textContent = i + 1 + " · " + p.title;
+      button.onclick = () => {
+        locate(i + 1);
+        canvas.scrollIntoView({ block: "center" });
+      };
+      div.append(box, button);
+      el("stops").append(div);
+    }
+  }
+  function glyph(kind, x, y, r) {
+    if (dw) return;
+    if (!icons[kind]) {
+      const img = new Image();
+      img.onload = refresh;
+      icons[kind] = img;
+      img.src = base + "icons/" + kind + ".svg";
+    }
+    if (icons[kind].naturalWidth)
+      ctx.drawImage(icons[kind], x - r, y - r, 2 * r, 2 * r);
+  }
+  function overlays(screen, dot, label) {
+    hit = [];
+    if (!data) return;
+    const layer = el("layer").value;
+    if (layer === "regions") {
+      ctx.strokeStyle = "#ffdc85";
+      ctx.lineWidth = 2;
+      for (const region of data.regions)
+        for (const polygon of region)
+          for (const ring of polygon) {
+            ctx.beginPath();
+            for (const p of ring) ctx.lineTo(...screen(p));
+            ctx.closePath();
+            ctx.stroke();
+          }
+    }
+    const defaults = dw
+      ? data.places
+      : [
+          "shop",
+          "store",
+          "safehouse",
+          "food",
+          "transport",
+          "vehicle",
+          "magazine",
+          "flamingo",
+          "card",
+          "treasure",
+        ];
+    const rows =
+      layer === "near"
+        ? defaults.flatMap((k) => groups.get(k) || [])
+        : groups.get(layer) || [];
+    const cells = new Map();
+    const reserved = points.map((p) => screen(world(p.point)));
+    for (const r of rows) {
+      const [x, y] = screen(world([r[3], r[4]]));
+      if (x < 0 || y < 0 || x > width || y > height) continue;
+      if (
+        layer === "near" &&
+        (scale < 0.08 ||
+          reserved.some(
+            ([px, py]) => Math.hypot(px - x, py - y) < (stops.length ? 85 : 40),
+          ))
+      )
+        continue;
+      const spacing = layer === "near" ? 68 : 44;
+      const id = Math.floor(x / spacing) + ":" + Math.floor(y / spacing);
+      if (!cells.has(id)) cells.set(id, { x, y, rows: [] });
+      cells.get(id).rows.push(r);
+    }
+    for (const item of cells.values()) {
+      const { x, y, rows } = item,
+        k = rows[0][1],
+        color = data.colors[k] || "#ffcf78";
+      const done = rows.every((r) => visited.has(r[0]));
+      if (dw) {
+        dot(x, y - 10, 11, "#131d18");
+        dot(x, y - 10, 9, done ? "#687371" : "#364f41");
+        dot(x, y - 10, 4, color);
+      } else {
+        dot(x, y, 14, color);
+        dot(x, y, 12, "#15272e");
+        glyph(k, x, y, 9);
+      }
+      if (done || rows.length > 1) {
+        dot(x + 9, y - 12, 10, "#102428");
+        label(done ? "✓" : String(rows.length), x + 9, y - 8);
+      }
+      hit.push({ ...item, y: dw ? y - 10 : y });
+    }
+  }
+  function routePins(screen, dot, label) {
+    const placed = [];
+    const targets = points.map((p) => screen(world(p.point)));
+    const start = targets[chosen];
+    const order = [
+      chosen,
+      ...points.map((_, i) => i).filter((i) => i !== chosen),
+    ];
+    const occupied = (x, y) =>
+      placed.some((p) => Math.hypot(x - p.x, y - p.y) < 34);
+    for (const i of order) {
+      if (i !== chosen && scale < 0.05) continue;
+      const [a, b] = targets[i];
+      let x = a,
+        y = b;
+      if (a < -18 || b < -18 || a > width + 18 || b > height + 18) continue;
+      for (let j = 0; j < 48 && occupied(x, y); j++) {
+        const ang = ((j + 2) * Math.PI) / 4,
+          rad = 39 + Math.floor(j / 8) * 34;
+        x = Math.max(18, Math.min(width - 18, a + Math.cos(ang) * rad));
+        y = Math.max(18, Math.min(height - 18, b + Math.sin(ang) * rad));
+      }
+      placed.push({ x, y, i });
+      if (a !== x || b !== y) {
+        ctx.strokeStyle = "#17292b";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(a, b);
+        ctx.lineTo(x, y);
+        ctx.stroke();
+      }
+    }
+    for (const { x, y, i } of placed.reverse()) {
+      const p = points[i];
+      if (i === chosen) dot(x, y, 21, "#fff8");
+      if (dw) {
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.lineTo(x - 13, y - 16);
+        ctx.arc(x, y - 20, 14, Math.PI * 0.9, Math.PI * 2.1);
+        ctx.closePath();
+        ctx.fillStyle = "#be4034";
+        ctx.fill();
+        ctx.strokeStyle = "#fff6da";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      } else {
+        dot(x, y, 16, "#15272e");
+        dot(
+          x,
+          y,
+          14,
+          i === 0 ? "#ff91bd" : visited.has(p.visit) ? "#65847a" : "#a2f0cc",
+        );
+        if (!i) {
+          if (data) glyph("mission", x, y, 10);
+          else label("◆", x, y + 4);
+        } else {
+          ctx.fillStyle = "#102428";
+          ctx.font = "bold 14px system-ui";
+          ctx.fillText(visited.has(p.visit) ? "✓" : String(i), x, y + 5);
+        }
+      }
+      hit.push({ x, y: dw ? y - 18 : y, i });
+    }
+    const [cx, cy] = start;
+    ctx.font = "bold 12px system-ui";
+    if (!stops.length && scale > 0.05 && !dw)
+      label(
+        chosen ? points[chosen].title.slice(0, 30) : current.place.slice(0, 30),
+        cx,
+        cy - (dw ? 42 : 26),
+        "#ffdfaa",
+      );
+  }
+  const fetchJSON = async (path) => {
+    const res = await fetch(base + path + ".json");
+    if (!res.ok) throw Error();
+    return res.json();
+  };
+  Promise.all([fetchJSON("index"), fetchJSON("layers")])
+    .then(([index, pack]) => {
+      if (tiles || !index || !Array.isArray(pack.rows)) return;
+      data = pack;
+      for (const r of data.rows) {
+        lookup.set(r[0], r);
+        if (!groups.has(r[1])) groups.set(r[1], []);
+        groups.get(r[1]).push(r);
+      }
+      const files = new Map();
+      for (const [prefix, ys] of Object.entries(index))
+        for (const y of ys) {
+          const id = prefix + "/" + y;
+          files.set(id, base + id + (dw ? ".webp" : ".jpg"));
+        }
+      tiles = files;
+      hosted = true;
+      if (current) redraw();
+    })
+    .catch(() => {
+      if (t && !tiles) el("mapState").textContent = t.schematic;
+    });
+
   function refresh() {
     if (!frame)
       frame = requestAnimationFrame(() => {
@@ -44,6 +360,17 @@ function navigation(game, key) {
             (Math.min(canvas.clientWidth, canvas.clientHeight) * 0.44) /
               distances[4],
           );
+    if (tiles && dw && p.margin) {
+      scale = Math.max(
+        canvas.clientWidth / 12288,
+        canvas.clientHeight / 15360,
+        0.045,
+      );
+      center = [
+        Math.min(center[0], 12288 - canvas.clientWidth / (2 * scale)),
+        Math.max(canvas.clientHeight / (2 * scale), center[1]),
+      ];
+    }
     el("targets").value = String(index);
     el("coordinates").textContent =
       (t[p.precision] || t.reference) +
@@ -136,6 +463,15 @@ function navigation(game, key) {
       (e) => fingers.delete(e.pointerId);
   canvas.onclick = (e) => {
     if (!tap || Math.hypot(e.offsetX - tap[0], e.offsetY - tap[1]) > 6) return;
+    for (const pin of hit.slice().reverse()) {
+      if (Math.hypot(pin.x - e.offsetX, pin.y - e.offsetY) > 19) continue;
+      if (pin.i != null) locate(pin.i);
+      else {
+        selected = pin.rows;
+        listRows(selected);
+      }
+      return;
+    }
     const distances = points.map((p) => {
       const [x, y] = world(p.point);
       return Math.hypot(
@@ -145,12 +481,17 @@ function navigation(game, key) {
     });
     const min = Math.min(...distances);
     if (min < 20) locate(distances.indexOf(min));
+    else {
+      selected = [];
+      listRows([]);
+    }
   };
   function drawTiles(left, top) {
     if (!tiles) return;
     const z = Math.min(native, Math.max(0, Math.ceil(Math.log2(scale * 32))));
     const span = (size * 32) / 2 ** z;
     const generation = epoch;
+    let pending = 0;
     for (
       let x = Math.floor(left / span);
       x <= (left + width / scale) / span;
@@ -175,9 +516,17 @@ function navigation(game, key) {
           );
           continue;
         }
+        pending++;
         if (cache.has(id)) continue;
         cache.set(id, null);
-        createImageBitmap(tile)
+        (typeof tile === "string"
+          ? fetch(tile).then((res) => {
+              if (!res.ok) throw Error();
+              return res.blob();
+            })
+          : Promise.resolve(tile)
+        )
+          .then((blob) => createImageBitmap(blob))
           .then((bitmap) => {
             if (
               generation !== epoch ||
@@ -196,9 +545,12 @@ function navigation(game, key) {
             refresh();
           })
           .catch(() => {
-            el("mapState").textContent = t.badMap;
+            if (generation !== epoch) return;
+            cache.delete(id);
+            el("mapState").textContent = hosted ? t.mapError : t.badMap;
           });
       }
+    canvas.setAttribute("aria-busy", String(pending > 0));
   }
   function drawChart() {
     if (!current || !canvas.clientWidth) return;
@@ -227,7 +579,7 @@ function navigation(game, key) {
     ctx.scale(scale, scale);
     ctx.translate(-left, -top);
     const grid = 2 ** Math.ceil(Math.log2(48 / scale));
-    ctx.fillStyle = "#e3fff51c";
+    ctx.fillStyle = tiles ? "transparent" : "#e3fff51c";
     for (
       let x = Math.ceil(left / grid) * grid;
       x < left + width / scale;
@@ -277,69 +629,63 @@ function navigation(game, key) {
         return [x - 13, y - 13, x + 13, y + 13];
       }),
     ];
-    for (const [name, u, v] of game.landmarks) {
-      const [x, y] = screen(world([u, v]));
-      if (x < 0 || y < 0 || x > width || y > height) continue;
-      const half = ctx.measureText(name).width / 2 + 5;
-      dot(x, y, 3, "#b7dfcb");
-      if (half > width / 2 - 4) continue;
-      for (const offset of [18, -15, 37, -34, 56, -53, 75, -72]) {
-        const tx = Math.min(width - half - 3, Math.max(half + 3, x)),
-          ty = y + offset;
-        if (
-          ty < 16 ||
-          ty > height - 34 ||
-          boxes.some(
-            ([l, t, r, b]) =>
-              tx + half > l && tx - half < r && ty + 6 > t && ty - 14 < b,
+    if (!tiles)
+      for (const [name, u, v] of game.landmarks) {
+        const [x, y] = screen(world([u, v]));
+        if (x < 0 || y < 0 || x > width || y > height) continue;
+        const half = ctx.measureText(name).width / 2 + 5;
+        dot(x, y, 3, "#b7dfcb");
+        if (half > width / 2 - 4) continue;
+        for (const offset of [18, -15, 37, -34, 56, -53, 75, -72]) {
+          const tx = Math.min(width - half - 3, Math.max(half + 3, x)),
+            ty = y + offset;
+          if (
+            ty < 16 ||
+            ty > height - 34 ||
+            boxes.some(
+              ([l, t, r, b]) =>
+                tx + half > l && tx - half < r && ty + 6 > t && ty - 14 < b,
+            )
           )
-        )
-          continue;
-        boxes.push([tx - half, ty - 14, tx + half, ty + 6]);
-        ctx.beginPath();
-        ctx.moveTo(x, y);
-        ctx.lineTo(tx, ty + (offset > 0 ? -12 : 5));
-        ctx.strokeStyle = "#b7dfcb99";
-        ctx.lineWidth = 1;
-        ctx.stroke();
-        label(name, tx, ty);
-        break;
+            continue;
+          boxes.push([tx - half, ty - 14, tx + half, ty + 6]);
+          ctx.beginPath();
+          ctx.moveTo(x, y);
+          ctx.lineTo(tx, ty + (offset > 0 ? -12 : 5));
+          ctx.strokeStyle = "#b7dfcb99";
+          ctx.lineWidth = 1;
+          ctx.stroke();
+          label(name, tx, ty);
+          break;
+        }
       }
-    }
     const prev =
       game.steps[game.steps.findIndex((s) => s.id === current.id) - 1];
-    const origin = chosen ? current : prev;
-    if (origin) {
-      const [x, y] = screen(world(origin.point));
+    const path = stops.length
+      ? [current, ...stops]
+      : chosen
+        ? [current, points[chosen]]
+        : shrine
+          ? [{ point: shrine.slice(3) }, current]
+          : prev && !dw
+            ? [prev, current]
+            : [];
+    if (path.length) {
       ctx.beginPath();
-      ctx.moveTo(x, y);
-      ctx.lineTo(cx, cy);
+      for (const p of path) ctx.lineTo(...screen(world(p.point)));
       ctx.setLineDash([7, 6]);
-      ctx.strokeStyle = "#a2f0cc";
+      ctx.strokeStyle = dw ? "#ffd78a" : "#87ffde";
       ctx.lineWidth = 3;
       ctx.stroke();
       ctx.setLineDash([]);
-      dot(x, y, 11, "#122a2a");
-      label("✓", x, y + 4);
+      if (shrine) {
+        const [x, y] = screen(world(shrine.slice(3)));
+        dot(x, y, 10, "#2c4435");
+        label("✦", x, y + 4);
+      }
     }
-    for (const [i, p] of points.entries()) {
-      if (i === chosen) continue;
-      const [x, y] = screen(world(p.point));
-      dot(x, y, 11, "#14272a");
-      label(i ? String(i) : "◆", x, y + 4);
-    }
-    dot(cx, cy, 25, "#ffca7840");
-    dot(cx, cy, 16, "#122126");
-    dot(cx, cy, 13, "#ffcd82");
-    ctx.fillStyle = "#14272a";
-    ctx.font = "bold 12px system-ui";
-    ctx.fillText(chosen ? String(chosen) : "◆", cx, cy + 4);
-    label(
-      chosen ? points[chosen].title.slice(0, 32) : current.place.slice(0, 32),
-      cx,
-      cy - 26,
-      "#ffdfaa",
-    );
+    overlays(screen, dot, label);
+    routePins(screen, dot, label);
     label("N ↑", 25, 24);
     label(t.units + " · " + Math.round(65 / scale), width / 2, height - 13);
     ctx.fillStyle = "#d8e7e6";
@@ -384,6 +730,7 @@ function navigation(game, key) {
       }
       if (pos !== file.size || next.size !== data.index.length) throw Error();
       tiles = next;
+      hosted = false;
       epoch++;
       for (const b of cache.values()) b?.close();
       cache.clear();
@@ -394,20 +741,39 @@ function navigation(game, key) {
     }
   };
   new ResizeObserver(refresh).observe(canvas);
-  return (index, active, checked, copy) => {
+  let ready = false;
+  return (index, active, checked, copy, visits, visit) => {
+    visited = new Set(visits);
+    onVisit = visit;
+    el("expand").setAttribute("aria-label", copy.expandMap);
     t = copy;
     const step = game.steps[index];
     el("navigator").hidden = !step;
     if (!step) {
       current = null;
+      el("navigator").classList.remove("expanded");
+      el("stops").replaceChildren();
       return;
     }
-    const reset = current?.id !== step.id;
+    const reset = current?.id !== step.id || (!ready && data);
+    ready = !!data;
     const last = points[chosen]?.id;
     current = step;
+    if (reset) {
+      selected = [];
+      hit = [];
+    }
+    setup();
+    loadStops();
     points = [
       step,
-      ...active.filter((r) => r.point && !checked.includes(r.id)),
+      ...stops,
+      ...active.filter(
+        (r) =>
+          r.point &&
+          !checked.includes(r.id) &&
+          !stops.some((p) => String(p.point) === String(r.point)),
+      ),
     ];
     el("targets").replaceChildren(
       ...points.map(
@@ -419,7 +785,12 @@ function navigation(game, key) {
     for (const id of ["wide", "loadMap", "homePin"]) el(id).textContent = t[id];
     for (const id of ["plus", "minus", "targets"])
       el(id).setAttribute("aria-label", t[id]);
-    el("mapState").textContent = tiles ? t.localMap : t.schematic;
+    el("loadMap").hidden = hosted;
+    el("mapState").textContent = hosted
+      ? t.online
+      : tiles
+        ? t.localMap
+        : t.schematic;
     el("sourceMap").href = dw
       ? "https://dawnwalkergameguide.wiki/map?marker=" +
         encodeURIComponent(step.marker)
@@ -427,15 +798,38 @@ function navigation(game, key) {
     el("sourceMap").textContent = dw
       ? "Dawnwalker Wiki ↗"
       : "Gator Map · Rockstar Games / GTADB ↗";
-    el("mapHint").textContent = step.margin ? t.margin : t.mapHint;
+    el("mapHint").textContent = step.margin
+      ? t.margin
+      : hosted
+        ? t.onlineHint
+        : t.mapHint;
     const next = reset
       ? 0
       : Math.max(
           0,
           points.findIndex((p) => p.id === last),
         );
-    if (reset || points[next]?.id !== last) locate(next);
-    else {
+    if (reset || points[next]?.id !== last) {
+      locate(next);
+      if (stops.length && next === 0 && reset) {
+        const route = [step, ...stops].map((p) => world(p.point));
+        const xs = route.map((p) => p[0]),
+          ys = route.map((p) => p[1]);
+        const maxX = Math.max(...xs),
+          minX = Math.min(...xs),
+          maxY = Math.max(...ys),
+          minY = Math.min(...ys);
+        center = [(maxX + minX) / 2, (maxY + minY) / 2];
+        scale = Math.min(
+          2,
+          Math.max(0.01, (canvas.clientWidth - 124) / Math.max(1, maxX - minX)),
+          Math.max(
+            0.01,
+            (canvas.clientHeight - 120) / Math.max(1, maxY - minY),
+          ),
+        );
+      }
+    } else {
       chosen = next;
       el("targets").value = String(next);
       el("coordinates").textContent =

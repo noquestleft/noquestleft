@@ -48,3 +48,11 @@ node pack-map.mjs leonida /path/to/tiles/oficial ~/Leonida.nqlmap
 ```
 
 Vale expects 512px WebP tiles at z/x/y.webp (native level 5). Leonida expects 256px JPEG tiles at z/z,y,x.jpg (level 0 uses 32 units per pixel). Select **Local map** in the matching guide and open the file. Only use trusted files. The browser reads tiles locally and releases the file when you leave or reload the page. The map is separate from your progress export.
+
+### Hosted map layers
+
+The live site loads map imagery and category icons separately from the engine. Credits go to Rockstar Games, GTADB and Gator Map for Leonida, Dawnwalker Game Guide for Vale Sangora and dawnwalker.org for its borders. These assets are outside the MIT distribution. The source package retains the offline chart and local file option.
+
+A host can supply its own authorized layers under `/cartography/v1/{leonida,vale}/`. The tile index in `index.json` maps zoom/column strings to row numbers. Images use zoom/column/row.jpg for Leonida and .webp for Vale. Define `layers.json` with rows of [id, category, display name, x, y], a colors dictionary, and category lists named near (Leonida) or places (Vale). Optional regions are arrays of polygons with rings in atlas coordinates. Render trusted category icons from icons/category.svg. Keep private saves and source directories outside the web root.
+
+On the live site choose a layer and tap a marker to review nearby entries. Marking a visit does not complete a quest. Visit IDs travel with the campaign export. Switching editions keeps progress separate.

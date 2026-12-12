@@ -9,13 +9,15 @@ async function start() {
   const [game, links, locales] = await Promise.all(
     [guide ? choice + ".json" : "demo.json", "games.json", "locales.json"].map(
       async (path) => {
-        const response = await fetch(path);
+        const response = await fetch(
+          guide && path === "locales.json" ? path + "?v=atlas2" : path,
+        );
         if (!response.ok) throw Error(path);
         return response.json();
       },
     ),
   );
-  const renderChart = guide ? navigation(game, choice) : null;
+  const renderChart = guide ? navigation(game, choice, draw) : null;
   if (guide) {
     if (ultimate) game.id += "-ultimate";
     for (const s of game.steps)
@@ -109,6 +111,13 @@ async function start() {
     )
       throw Error();
     if (guide) {
+      const visits = data.visits ?? [];
+      if (
+        !Array.isArray(visits) ||
+        visits.length > 12000 ||
+        !visits.every((k) => typeof k === "string" && k.length <= 150)
+      )
+        throw Error();
       if (!Companion.review(steps, data.cursor, data.checked).valid)
         throw Error();
       return {
@@ -116,6 +125,7 @@ async function start() {
         version: 1,
         cursor: data.cursor,
         checked: data.checked,
+        visits,
       };
     }
     const valid = steps
@@ -180,7 +190,9 @@ async function start() {
     tasks.replaceChildren();
     if (guide) {
       const { active, pending } = Companion.review(steps, n, state.checked);
-      renderChart(n, active, state.checked, t);
+      renderChart(n, active, state.checked, t, state.visits || [], (visits) =>
+        save({ ...state, visits }),
+      );
       el("advance").disabled = !step || pending.length > 0;
       el("advance").hidden = !step;
       el("undo").disabled = n === 0;
@@ -389,7 +401,7 @@ async function start() {
     const file = e.target.files[0];
     if (!file) return;
     try {
-      if (file.size > 50000) throw Error();
+      if (file.size > (guide ? 2000000 : 50000)) throw Error();
       const data = validate(JSON.parse(await file.text()));
       if (confirm(t.replace + " · " + data.cursor)) save(data);
     } catch {
