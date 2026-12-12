@@ -252,7 +252,7 @@ function navigation(game, key, redraw, deck) {
   el("layer").onchange = () => selectMode(el("layer").value);
   deck.connect({
     searchLabel(row, includeCategory = false) {
-      return game.items?.[row[0]] || includeCategory ? describe(row) : row[2];
+      return Companion.itemLabel(game, t, row, undefined, includeCategory);
     },
     hideVisited(value) {
       omitVisited = value;

@@ -129,15 +129,20 @@
   }
 
   // A single atlas layer can contain several different kinds of pickups.
-  function itemLabel(game, locale, [id, layer, title], instruction) {
+  function itemLabel(
+    game,
+    locale,
+    [id, layer, title],
+    instruction,
+    includeCategory = true,
+  ) {
     const [kind, canonical] = game.items?.[id] || [];
     const name = game.itemNames?.[id] ?? canonical ?? title;
     const type = locale.itemTypes?.[kind];
     if (instruction)
       return instruction.replace(" {type}", type ? " (" + type + ")" : "");
-    return type
-      ? name + " (" + type + ")"
-      : locale.kinds[layer] + " · " + title;
+    if (type) return name + " (" + type + ")";
+    return includeCategory ? locale.kinds[layer] + " · " + name : name;
   }
 
   // Always start from the original language. IDs and coordinates never come from translations.

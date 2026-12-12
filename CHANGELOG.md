@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Localized GTA VI nearby stops, map details and search results in all three guide languages. Gone Fishing now describes the optional cabin graffiti separately from Brian’s cash.
+
 - Prevented false progress after failed writes and stale guest tabs. Added on-screen recovery, original file downloads and confirmed backup restores for unreadable guest saves.
 - Aligned import validation with account sync and kept offline notices in the selected language.
 - Fixed keyboard panning, secret layer framing on small phones and map labels after search or language changes.

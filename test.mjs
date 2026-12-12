@@ -412,7 +412,7 @@ test("Translate all guide steps, tasks, stops and mysteries without changing pro
         assert.equal(Object.keys(stopLabels["1-3"]).length, 4);
         assert.equal(
           Object.values(stopLabels).flatMap(Object.values).length,
-          11,
+          12,
         );
         for (const [i, m] of mysteries.entries()) {
           const route = g.mysteries[i];
@@ -528,6 +528,50 @@ test("Identify individual pickups in the same map layer across language changes"
       "Visit the house.",
     );
   }
+});
+
+test("Localize nearby visits separately from required objectives and preserve the in-game inscription", async () => {
+  const source = JSON.parse((await get("/leonida.json")).body);
+  const locales = JSON.parse((await get("/locales.json")).body);
+  const game = { ...source };
+  const id = "easter-egg-001";
+  const row = [id, "easteregg", "Easter egg: «Hay que encontrarlo»"];
+  const visits = [id];
+  for (const [lang, title, hint] of [
+    ["pt-BR", "Grafite na cabana", "parede externa da cabana"],
+    ["en", "Cabin graffiti", "outside wall of the cabin"],
+    ["es", "Grafiti en la cabaña", "pared exterior de la cabaña"],
+    ["pt-BR", "Grafite na cabana", "parede externa da cabana"],
+  ]) {
+    Object.assign(game, engine.localizedGuide(source, lang));
+    const t = locales[lang];
+    const short = engine.itemLabel(game, t, row, undefined, false);
+    assert.ok(short.startsWith(title));
+    assert.equal(
+      engine.itemLabel(game, t, row),
+      t.kinds.easteregg + " · " + short,
+    );
+    const stop = engine.itemLabel(game, t, row, game.stopLabels["1-2"][id]);
+    assert.ok(stop.includes(hint));
+    assert.ok(stop.includes("HE MUST BE FOUND"));
+    assert.doesNotMatch(stop + short, /Hay que encontrarlo/);
+    const save = engine.validateSave(
+      { campaign: game.id, version: 1, cursor: 1, checked: [], visits },
+      game.id,
+      game.steps,
+      true,
+    );
+    assert.deepEqual(save.visits, [id]);
+    assert.deepEqual(
+      engine.review(game.steps, 1, save.checked).pending.map((task) => task.id),
+      ["cash-trailer"],
+    );
+    assert.equal(
+      engine.review(game.steps, 1, ["cash-trailer"]).pending.length,
+      0,
+    );
+  }
+  assert.equal(row[2], "Easter egg: «Hay que encontrarlo»");
 });
 
 test("Match save validation across local restores and optional sync", async () => {
