@@ -128,6 +128,53 @@
     return data;
   }
 
+  // Some atlas revisions assigned more than one ID to the same pickup.
+  // Resolve old visits for display without rewriting a stored save on load.
+  function guideVisits(game, visits) {
+    const aliases = game.visitAliases || {};
+    return new Set(
+      visits.map((id) => (Object.hasOwn(aliases, id) ? aliases[id] : id)),
+    );
+  }
+
+  function guideStops(game, step, atlas = [], candidates = []) {
+    const route = step.route ?? atlas.map(([id, title]) => ({ id, title }));
+    const result = route
+      .filter((r) => !r.ultimate || game.id.endsWith("-ultimate"))
+      .map(({ id, point, from, title, separate }) => ({
+        id,
+        point,
+        visit: separate ? "stop-" + step.id + "-" + id : id,
+        instruction: game.stopLabels?.[from ?? step.id]?.[id] ?? title,
+      }));
+    if (
+      step.route ||
+      game.id === "vale" ||
+      step.precision === "area" ||
+      step.id === "1-1" ||
+      route.length >= 4
+    )
+      return result;
+    const used = new Set(route.map(({ id }) => id));
+    const distance = (r) =>
+      Math.hypot(step.point[0] - r[3], step.point[1] - r[4]);
+    const near = candidates
+      .filter(
+        (r) =>
+          !used.has(r[0]) && !game.visitAliases?.[r[0]] && distance(r) <= 135,
+      )
+      .sort((a, b) => distance(a) - distance(b))
+      .slice(0, 3);
+    return result.concat(
+      near.map(([id]) => ({
+        id,
+        visit: id,
+        instruction: game.stopLabels?.[step.id]?.[id],
+        nearby: true,
+      })),
+    );
+  }
+
   // A single atlas layer can contain several different kinds of pickups.
   function itemLabel(
     game,
@@ -184,6 +231,8 @@
   }
   const api = {
     validateSave,
+    guideVisits,
+    guideStops,
     itemLabel,
     localizedGuide,
     review,

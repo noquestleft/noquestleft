@@ -396,7 +396,7 @@ function guideDeck(game) {
     next.hidden = !upcoming || !reading;
     routeDetails.hidden = !route.length;
     routeSummary.textContent =
-      m.routeStops +
+      (route.every((p) => p.nearby) ? t.near : m.routeStops) +
       " · " +
       route.filter((p) => map.visited.has(p.visit)).length +
       " / " +
@@ -407,7 +407,14 @@ function guideDeck(game) {
     if (upcoming) {
       const i = map.points.indexOf(upcoming);
       next.replaceChildren(
-        node("small", m.nextStop + " · " + i + "/" + route.length),
+        node(
+          "small",
+          (upcoming.nearby ? t.near : m.nextStop) +
+            " · " +
+            i +
+            "/" +
+            route.length,
+        ),
         node("span", upcoming.title),
       );
       next.onclick = () => {
@@ -418,11 +425,16 @@ function guideDeck(game) {
     if (focused) {
       el("focusDetail").replaceChildren();
       const p = map.points[focus];
-      el("focusLabel").textContent = p
-        ? m.stop + " " + focus + " · " + current.title
-        : m.places;
+      el("focusLabel").textContent = !p
+        ? m.places
+        : !focus
+          ? current.place
+          : p.visit || game === "vale"
+            ? m.stop + " " + focus + " · " + current.title
+            : "! · " + (p.deadline === current.id ? t[p.timing] : t.suggested);
       if (p) {
         el("focusDetail").append(node("h2", p.title));
+        if (!p.visit && p.detail) el("focusDetail").append(node("p", p.detail));
         if (p.visit) {
           const checked = map.visited.has(p.visit);
           const b = node("button", checked ? "✓ " + m.visited : m.visit);

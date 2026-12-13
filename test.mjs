@@ -410,10 +410,9 @@ test("Translate all guide steps, tasks, stops and mysteries without changing pro
       }
       if (name === "leonida" && lang !== "pt-BR") {
         assert.equal(Object.keys(stopLabels["1-3"]).length, 7);
-        assert.equal(
-          Object.values(stopLabels).flatMap(Object.values).length,
-          15,
-        );
+        assert.deepEqual(Object.keys(stopLabels), Object.keys(g.stops));
+        for (const [key, labels] of Object.entries(stopLabels))
+          assert.deepEqual(Object.keys(labels), Object.keys(g.stops[key]));
         for (const [i, m] of mysteries.entries()) {
           const route = g.mysteries[i];
           assert.notEqual(m.note, route.note);
@@ -494,7 +493,7 @@ test("Identify individual pickups in the same map layer across language changes"
     for (const [step, id, title] of [
       ["1-3", "magazine-045", "Orca"],
       ["1-3", "magazine-041", "Lethal by Design"],
-      ["1-21", "magazine-058", "Passion B.C."],
+      ["1-19", "magazine-058", "Passion B.C."],
       ["3-15", "magazine-109", "Lethal by Design"],
     ]) {
       const row = [id, "magazine", title];
@@ -507,7 +506,7 @@ test("Identify individual pickups in the same map layer across language changes"
       engine.itemLabel(game, t, [id, "magazine", name]);
     assert.equal(
       label("magazine-014", "High Rollerz 3"),
-      "High Rollerz 3 (" + magazine + ")",
+      "High Rollerz #37 (" + magazine + ")",
     );
     assert.equal(
       label("comics-006", "Children of Wizard Wang"),
@@ -703,4 +702,148 @@ test("Keep puzzle inscriptions literal and mission spoilers hidden across langua
       assert.ok(steps.find((step) => step.id === id).title.endsWith(suffix));
     }
   }
+});
+
+test("Every authored route works with no layers, including return visits and edition restrictions", async () => {
+  const source = JSON.parse((await get("/leonida.json")).body);
+  const locales = JSON.parse((await get("/locales.json")).body);
+  for (const lang of ["pt-BR", "en", "es"]) {
+    const game = { ...source, ...engine.localizedGuide(source, lang) };
+    const earlier = new Map();
+    for (const step of game.steps) {
+      const rows = engine.guideStops(game, step);
+      assert.equal(
+        new Set(rows.map((r) => r.visit)).size,
+        rows.length,
+        step.id,
+      );
+      if (step.note && lang !== "pt-BR")
+        assert.notEqual(
+          step.note,
+          source.steps.find((s) => s.id === step.id).note,
+        );
+      for (const { id, point, instruction } of rows) {
+        assert.ok(
+          instruction && point.length === 2 && point.every(Number.isFinite),
+          id,
+        );
+        const text = engine.itemLabel(game, locales[lang], [id], instruction);
+        assert.doesNotMatch(text, /\{type\}|undefined/);
+        if (game.items[id])
+          assert.ok(
+            text.includes(
+              "(" + locales[lang].itemTypes[game.items[id][0]] + ")",
+            ),
+            text,
+          );
+      }
+      for (const row of step.route || [])
+        if (row.from) {
+          const origin = earlier.get(row.from);
+          assert.ok(origin, step.id);
+          assert.deepEqual(
+            row.point,
+            origin.route.find((r) => r.id === row.id).point,
+          );
+        }
+      for (const task of step.tasks)
+        for (const id of task.visits || [])
+          assert.ok(
+            rows.some((r) => r.visit === id),
+            task.id,
+          );
+      earlier.set(step.id, step);
+    }
+    const garage = earlier.get("5-5");
+    assert.equal(engine.guideStops(game, garage).length, 0);
+    assert.deepEqual(
+      engine
+        .guideStops({ ...game, id: game.id + "-ultimate" }, garage)
+        .map((r) => r.id),
+      ["standout-vehicle-268"],
+    );
+    assert.match(
+      earlier.get("3-4").tasks.find((t) => t.id === "statue").detail,
+      /Bobby Ambrose/,
+    );
+    assert.match(earlier.get("3-14").note, /1010xGROTTI/);
+    assert.equal(
+      engine
+        .guideStops(game, earlier.get("3-14"))
+        .filter((r) => r.id.startsWith("mural-")).length,
+      5,
+    );
+  }
+});
+
+test("A second visit to the same house can track a different activity without losing earlier pickups", async () => {
+  const game = JSON.parse((await get("/leonida.json")).body);
+  const route = (id) =>
+    engine.guideStops(
+      game,
+      game.steps.find((s) => s.id === id),
+    );
+  const original = [
+    "safehouse-001",
+    "magazine-045",
+    "magazine-027",
+    "card-vice-city-narcos-001",
+    "card-vice-city-narcos-029",
+    "collectible-card-092",
+    "card-right-wing-035",
+    "constructor",
+    "mystery/signal/1",
+  ];
+  const saved = structuredClone(original);
+  const seen = engine.guideVisits(game, original);
+  assert.deepEqual(original, saved);
+  assert.ok(seen.has("constructor") && seen.has("mystery/signal/1"));
+  const marked = (id) =>
+    route(id)
+      .filter((s) => seen.has(s.visit))
+      .map((s) => s.id);
+  assert.deepEqual(marked("1-14"), []);
+  assert.deepEqual(marked("1-20"), ["magazine-045", "magazine-027"]);
+  assert.deepEqual(marked("2-11"), [
+    "card-vice-city-narcos-029",
+    "card-los-santos-corkers-033",
+  ]);
+  assert.deepEqual(marked("3-26"), ["card-right-wing-014"]);
+  assert.equal(route("1-20").length, 5);
+  assert.equal(route("2-11").length, 5);
+  assert.equal(route("1-21").length, 0);
+  assert.ok(route("1-19").some((r) => r.id === "magazine-058"));
+  assert.ok(route("5-4").some((r) => r.id === "luxury-watch-022"));
+  assert.ok(route("1-10").every((r) => r.id !== "hidden-package-124"));
+});
+
+test("An older atlas cannot override a route or reintroduce stops during a locked sequence", async () => {
+  const game = JSON.parse((await get("/leonida.json")).body);
+  const atlas = [["safehouse-001", "old house stop"]];
+  const candidates = [
+    ["hidden-package-124", "package", "", -2349, -5532],
+    ["magazine-040", "magazine", "", -2349, -5536],
+  ];
+  const stops = (id) =>
+    engine.guideStops(
+      game,
+      game.steps.find((s) => s.id === id),
+      atlas,
+      candidates,
+    );
+  assert.deepEqual(stops("1-21"), []);
+  assert.equal(stops("1-3").length, 7);
+  assert.ok(stops("1-10").every((r) => r.id !== "hidden-package-124"));
+  const [hosted, nearest] = engine.guideStops(
+    game,
+    { id: "sample", point: [-2349, -5536] },
+    atlas,
+    candidates,
+  );
+  assert.equal(hosted.instruction, "old house stop");
+  assert.ok(nearest.nearby && nearest.id === "magazine-040");
+  assert.deepEqual(
+    engine.guideStops({ id: "vale" }, { id: "sample" }, [], candidates),
+    [],
+  );
 });

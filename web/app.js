@@ -12,7 +12,7 @@ async function start() {
       async (path) => {
         const response = await fetch(
           ["locales.json", "leonida.json", "vale.json"].includes(path)
-            ? path + "?v=gear1"
+            ? path + "?v=routes1"
             : path,
         );
         if (!response.ok) throw Error(path);
@@ -279,6 +279,8 @@ async function start() {
     );
     const step = Companion.plan(steps, status).next;
     const end = step && steps[n + 1]?.chapter !== step.chapter;
+    const chapter = steps.filter((s) => s.chapter === step?.chapter);
+    const offset = chapter.indexOf(step);
     el("count").textContent = n + " / " + steps.length + " " + t.count;
     document.querySelector("progress").max = steps.length;
     document.querySelector("progress").value = n;
@@ -287,7 +289,7 @@ async function start() {
         " " +
         step.chapter +
         " · " +
-        (end ? t.last : t.step + " " + (n + 1))
+        (end ? t.last : t.step + " " + (offset + 1))
       : t.end;
     el("title").textContent = step?.title || (guide ? t.completeGuide : t.done);
     el("instruction").textContent =
@@ -314,12 +316,17 @@ async function start() {
               r.timing === "before" &&
               !state.checked.includes(r.id),
           ));
-      el("warning").hidden = !(step?.gate || end || upcoming);
-      el("warning").textContent = step?.gate
+      const warning = step?.gate
         ? t.gate
         : end
           ? t.last
-          : t.upcoming;
+          : upcoming
+            ? t.upcoming
+            : "";
+      el("warning").hidden = !(step?.note || warning);
+      el("warning").textContent = [step?.note, warning]
+        .filter(Boolean)
+        .join(" ");
       el("region").textContent = choice === "vale" ? "Vale Sangora" : "Leonida";
       el("area").textContent = step?.place || t.end;
       el("quest").textContent = [
@@ -329,8 +336,6 @@ async function start() {
       ]
         .filter(Boolean)
         .join(" · ");
-      const chapter = steps.filter((s) => s.chapter === step?.chapter);
-      const offset = chapter.indexOf(step);
       el("position").textContent = step
         ? t.chapter +
           " " +
@@ -361,6 +366,7 @@ async function start() {
           (a, b) =>
             Number(b.deadline === step.id) - Number(a.deadline === step.id),
         );
+      const visited = Companion.guideVisits(game, state.visits || []);
       for (const row of ordered) {
         const label = document.createElement("label"),
           box = document.createElement("input"),
@@ -377,6 +383,16 @@ async function start() {
         if (row.deadline === step.id || pending.length) copy.append(tag);
         copy.append(row.title);
         if (row.detail) copy.append(" · " + row.detail);
+        if (row.visits?.length) {
+          const progress = document.createElement("small");
+          progress.textContent =
+            t.mobile.routeStops +
+            " · " +
+            row.visits.filter((id) => visited.has(id)).length +
+            " / " +
+            row.visits.length;
+          copy.append(progress);
+        }
         if (needed.length)
           copy.append(
             " · " +

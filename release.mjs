@@ -4,6 +4,8 @@ import { randomUUID } from "node:crypto";
 process.chdir(import.meta.dirname);
 const files = [
   "README.md",
+  "ROUTE-REVIEW.md",
+  "audit-routes.mjs",
   "llms.txt",
   "LICENSE",
   "core.js",

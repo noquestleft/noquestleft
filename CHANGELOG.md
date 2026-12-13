@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Reviewed the 91 GTA VI guide steps. Added localized stops, earlier warnings and return visits for time-sensitive items across all five chapters. Corrected a chapter 3 choice that could cost players a watch.
+- Added visit counts to home checklists, merged duplicate pins for three cards and separated numbered route stops from checklist tasks. Chapter numbering now matches the chapter log.
+- Added the [route review and source notes](ROUTE-REVIEW.md) and a reusable map audit command.
+
 - Added Ashes of Glory, Off the Hook and Body Copy to Gear Up in all three languages. The guide now shows all five readings at Jason’s house before Chuck’s shop, including the magazine by the punching bag. Existing visits carry over.
 - Kept route markers clear of the expanded mobile panel when several stops share a location.
 

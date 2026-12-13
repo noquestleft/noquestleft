@@ -11,7 +11,8 @@
       "gate": false,
       "tasks": [],
       "point": [-2976, -2860],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     },
     {
       "id": "1-2",
@@ -30,7 +31,11 @@
         }
       ],
       "point": [-3477, -4497],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "landmark-002", "point": [-2557, -5862] },
+        { "id": "easter-egg-001", "point": [-3441, -4367] }
+      ]
     },
     {
       "id": "1-3",
@@ -52,34 +57,13 @@
       "point": [-2131, -5539],
       "precision": "place",
       "route": [
-        {
-          "id": "safehouse-001",
-          "point": [-2355, -5533]
-        },
-        {
-          "id": "magazine-045",
-          "point": [-2358, -5517]
-        },
-        {
-          "id": "magazine-041",
-          "point": [-2362, -5530]
-        },
-        {
-          "id": "magazine-040",
-          "point": [-2349, -5536]
-        },
-        {
-          "id": "magazine-027",
-          "point": [-2346, -5526]
-        },
-        {
-          "id": "magazine-026",
-          "point": [-2349, -5520]
-        },
-        {
-          "id": "ammu-nation-006",
-          "point": [-2131, -5539]
-        }
+        { "id": "safehouse-001", "point": [-2355, -5533] },
+        { "id": "magazine-045", "point": [-2358, -5517] },
+        { "id": "magazine-041", "point": [-2362, -5530] },
+        { "id": "magazine-040", "point": [-2349, -5536] },
+        { "id": "magazine-027", "point": [-2346, -5526] },
+        { "id": "magazine-026", "point": [-2349, -5520] },
+        { "id": "ammu-nation-006", "point": [-2131, -5539] }
       ]
     },
     {
@@ -91,18 +75,23 @@
       "gate": false,
       "tasks": [],
       "point": [-3085, -6611],
-      "precision": "place"
+      "precision": "place",
+      "route": [{ "id": "magazine-090", "point": [-2944, -6530] }]
     },
     {
       "id": "1-5",
       "chapter": "1",
       "title": "Lab Fees",
-      "place": "Cayo Lento",
-      "instruction": "Jason vai à Moonstone Boutique cobrar o aluguel de Brian. Procure as encomendas na loja e acompanhe a entrega até o depósito.",
+      "place": "The Wonder Whale · referência",
+      "instruction": "A Moonstone Boutique fica atrás da loja The Wonder Whale, no sudoeste de Key Lento. Antes de entrar, escaneie a baleia e procure a carta no café ao lado. Depois, siga a entrega até o depósito.",
       "gate": false,
       "tasks": [],
-      "point": [-2491, -6093],
-      "precision": "area"
+      "point": [-2938, -6432],
+      "precision": "reference",
+      "route": [
+        { "id": "waink-sculpture-022", "point": [-2938, -6432] },
+        { "id": "hidden-package-013", "point": [-2931, -6416] }
+      ]
     },
     {
       "id": "1-6",
@@ -120,13 +109,13 @@
       "chapter": "1",
       "title": "Pipework",
       "place": "Mandy's House",
-      "instruction": "Atenda Brian e visite Mandy. Entre com ela e confira os reparos em cada cômodo da casa.",
+      "instruction": "Encontre Mandy em casa. Pegue o desentupidor no banheiro e use-o na pia da cozinha. Ao sair, recolha a caixa de charutos Macizo que ela joga na rua, em frente à casa.",
       "gate": false,
       "tasks": [
         {
           "id": "rum",
           "title": "Get Shirley's Rum",
-          "detail": "Fale com Shirley ao lado da casa de Jason.",
+          "detail": "Quando Pipework estiver disponível, passe a pé pela casa de Shirley, vizinha de Jason. Aceite o pedido, peça o rum ao atendente da Three Sheets Liquor e entregue a garrafa.",
           "deadline": "1-20",
           "timing": "before",
           "point": [-2301, -5543]
@@ -134,7 +123,7 @@
         {
           "id": "scooter",
           "title": "Steal the Scooter",
-          "detail": "Volte a Shirley depois do primeiro pedido.",
+          "detail": "Cerca de um dia no jogo depois de entregar o rum, volte à casa de Shirley. Quando ela chamar, aceite o pedido e estacione a scooter de Peggy dentro da varanda de Shirley.",
           "requires": ["rum"],
           "deadline": "1-20",
           "timing": "before",
@@ -142,7 +131,12 @@
         }
       ],
       "point": [-2207, -5454],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "hidden-package-072", "point": [-2199, -5462] },
+        { "id": "random-event-075", "point": [-2301, -5543] }
+      ],
+      "note": "A caixa de charutos aparece na saída. Pegue-a antes de ir embora."
     },
     {
       "id": "1-8",
@@ -160,11 +154,15 @@
       "chapter": "1",
       "title": "Island Dreams",
       "place": "Island Dreams Boat Charters",
-      "instruction": "Visite a loja de Kenton e acompanhe a saída de barco. A missão apresenta a busca de objetos submersos.",
+      "instruction": "Na Dolphin Dr, confira a estante em forma de tartaruga. No píer, pegue a carta no barril antes de entrar na loja de Kenton para o passeio de barco.",
       "gate": false,
       "tasks": [],
       "point": [-2006, -5710],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "book-swap-007", "point": [-1936, -5485] },
+        { "id": "hidden-package-001", "point": [-2032, -5709] }
+      ]
     },
     {
       "id": "1-10",
@@ -177,7 +175,7 @@
         {
           "id": "groceries",
           "title": "Pick Up Groceries",
-          "detail": "Após Feng Shui, compre três itens marcados no Mini Mart e leve a sacola para casa.",
+          "detail": "Compre três produtos marcados em rosa no Mini Mart e guarde a sacola na geladeira de Jason.",
           "deadline": "1-11",
           "timing": "before",
           "point": [-2800, -6294]
@@ -185,14 +183,14 @@
         {
           "id": "flowers",
           "title": "Buy Flowers",
-          "detail": "Depois de Feng Shui, procure a banca no sul de Key Lento.",
+          "detail": "Siga o ícone de flores em Key Lento e peça a entrega. Até o buquê de $5 serve.",
           "deadline": "1-11",
           "timing": "before"
         },
         {
           "id": "necklace",
           "title": "Buy Lucia a Necklace",
-          "detail": "Com Jason, visite a joalheria.",
+          "detail": "Encomende o colar na The Siren’s Chest por $475.",
           "deadline": "1-11",
           "timing": "before",
           "point": [-3174, -6666]
@@ -200,9 +198,10 @@
         {
           "id": "haircut",
           "title": "Get The Chop",
-          "detail": "Passe no barbeiro com Jason.",
+          "detail": "Na Barnacle Beauties, compre um corte de cabelo ou mude a barba de Jason.",
           "deadline": "1-11",
-          "timing": "before"
+          "timing": "before",
+          "point": [-3203, -6688]
         },
         {
           "id": "andy-clothes",
@@ -231,14 +230,23 @@
         }
       ],
       "point": [-2355, -5533],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "smash-n-grab-001", "point": [-3174, -6666] },
+        { "id": "haircut-004", "point": [-3203, -6688] },
+        { "id": "convenience-store-007", "point": [-2800, -6294] },
+        { "id": "magazine-043", "point": [-1984, -5338] },
+        { "id": "magazine-068", "point": [-1983, -5332] },
+        { "id": "bar-013", "point": [-1898, -5504] }
+      ],
+      "note": "Faça as compras após arrumar a casa. Antes de buscar Lucia, confira os cinco pedidos no diário. A ligação de Andy pode demorar."
     },
     {
       "id": "1-11",
       "chapter": "1",
       "title": "Coming Home",
       "place": "Main Prison Building",
-      "instruction": "Aguarde a ligação de Lucia e dirija até a penitenciária de Hamlet para buscá-la.",
+      "instruction": "Aguarde a ligação de Lucia e dirija até a penitenciária de Hamlet para buscá-la. Se parar no Rusty Anchor e Rhonda pedir ajuda, use o Foco nos arbustos do outro lado da rua e devolva a iguana.",
       "gate": false,
       "tasks": [
         {
@@ -250,14 +258,16 @@
         }
       ],
       "point": [-2976, -2860],
-      "precision": "place"
+      "precision": "place",
+      "route": [],
+      "note": "Antes de sair, confira os reparos e as roupas no porta-malas. Use o mesmo carro para buscar Lucia."
     },
     {
       "id": "1-12",
       "chapter": "1",
       "title": "Buck Me",
       "place": "Fleeca - Key Lento",
-      "instruction": "Encontre Lucia na agência Fleeca de Key Lento para abrir a conta e conhecer o banco pelo celular.",
+      "instruction": "Encontre Lucia na agência Fleeca de Key Lento para abrir a conta e conhecer o banco pelo celular. No BuckMe, abra Checking Account e use Buck Yourself para transferir $100 para Family Savings. O dinheiro dessa poupança não pode ser sacado.",
       "gate": false,
       "tasks": [],
       "point": [-2685, -6154],
@@ -268,7 +278,7 @@
       "chapter": "1",
       "title": "Clean Up After Donnie",
       "place": "Hamlet",
-      "instruction": "Procure a encomenda de Donnie. Vá para o lado oeste de Hamlet e acompanhe o sinal no jogo até o ponto de pesca.",
+      "instruction": "Procure a encomenda de Donnie. Vá para o lado oeste de Hamlet e acompanhe o sinal no jogo até o ponto de pesca. Depois da entrega em Key Lento, olhe para a torre em frente ao trailer. Há um ponto de WAiNK na rua e uma carta na sala de controle.",
       "gate": false,
       "tasks": [
         {
@@ -281,14 +291,18 @@
         }
       ],
       "point": [-2731, -3191],
-      "precision": "area"
+      "precision": "area",
+      "route": [
+        { "id": "waink-landmark-028", "point": [-2646, -6035] },
+        { "id": "collectible-card-085", "point": [-2643, -6032] }
+      ]
     },
     {
       "id": "1-14",
       "chapter": "1",
       "title": "Down to Earth",
       "place": "Brian's Boat Works & Marina",
-      "instruction": "Reúna-se com Cal e Donnie na marina de Brian para outra entrega. A visita à varanda é para depois.",
+      "instruction": "Na marina de Brian, confira o livro no escritório antes de sair com Cal e Donnie. Depois da missão, volte de manhã à casa de Jason para meditar com Lucia.",
       "gate": false,
       "tasks": [
         {
@@ -310,20 +324,24 @@
         }
       ],
       "point": [-2557, -5862],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "magazine-030", "point": [-2554, -5878] },
+        { "id": "safehouse-001", "point": [-2355, -5533], "separate": true }
+      ]
     },
     {
       "id": "1-15",
       "chapter": "1",
       "title": "Clear Skies",
       "place": "Sherwin Boatworks Seaplane Strip",
-      "instruction": "Atenda à chamada de Brian e encontre Donnie em Sherwin Boatworks. Vocês vão tratar com os motociclistas.",
+      "instruction": "Atenda à ligação de Brian e encontre Donnie na Sherwin Boatworks. Se quiser ler Remote Strike, faça a parada em Southwind antes de se juntar a ele.",
       "gate": false,
       "tasks": [
         {
           "id": "balcony",
           "title": "Meditate with Lucia",
-          "detail": "Volte à varanda pela manhã.",
+          "detail": "Depois de Down to Earth, converse com Lucia pela manhã na casa de Jason. Quando ela mencionar a meditação, siga-a até a varanda dos pesos e aceite o convite.",
           "deadline": "1-20",
           "timing": "before",
           "point": [-2355, -5533]
@@ -338,7 +356,8 @@
         }
       ],
       "point": [-6300, -6420],
-      "precision": "place"
+      "precision": "place",
+      "route": [{ "id": "magazine-032", "point": [-6256, -6509] }]
     },
     {
       "id": "1-16",
@@ -359,46 +378,55 @@
         {
           "id": "yacht-glasses",
           "title": "Óculos para Lucia",
-          "detail": "Enquanto estiver no iate, converse com o casal no convés intermediário antes de sair.",
+          "detail": "Enquanto procura Mattia, aproxime Lucia do casal junto à grade no convés intermediário. Use Inspecionar e aceite os óculos oferecidos pela mulher antes de descer.",
           "deadline": "1-16",
           "timing": "during"
         }
       ],
       "point": [-2272, -5257],
-      "precision": "place"
+      "precision": "place",
+      "note": "No iate, pegue os óculos de Lucia antes de reencontrar Mattia. O casal está junto à grade, no topo da escada que desce do convés intermediário.",
+      "route": [
+        { "id": "easter-egg-162", "point": [-2245, -5263] },
+        { "id": "collectible-card-082", "point": [-2240, -5267] }
+      ]
     },
     {
       "id": "1-17",
       "chapter": "1",
       "title": "Swamped",
-      "place": "Cayo Lento",
-      "instruction": "Brian chama Jason para um encontro com os Kingfishers. Vá ao marcador de Brian e acompanhe o grupo.",
+      "place": "Marina de Brian",
+      "instruction": "A caminho da marina, confira a mensagem de Cal. Se ele convidar Jason para o Rusty Anchor, passe primeiro no bar. Depois, encontre Brian na marina.",
       "gate": false,
       "tasks": [
         {
           "id": "clockout",
           "title": "Clock Out",
-          "detail": "Dê prioridade à ligação e confira o horário.",
+          "detail": "Se Lucia ligar durante o dia após Day Release, aceite a corrida. Chegue de carro ao Key Lento Community Center antes das 16h no jogo e leve Lucia para casa.",
           "deadline": "1-20",
           "timing": "before"
         },
         {
           "id": "bell",
           "title": "Ring the Bell!",
-          "detail": "Leia a mensagem de Cal antes de Swamped.",
+          "detail": "Ao receber a mensagem de Cal, vá ao Rusty Anchor antes de encontrar Brian. Tome uma bebida com Cal, ofereça carona e ajude-o a subir a escada de casa.",
           "deadline": "1-17",
           "timing": "before",
           "point": [-2253, -5274]
         }
       ],
-      "point": [-2491, -6093],
-      "precision": "area"
+      "point": [-2557, -5862],
+      "precision": "reference",
+      "route": [
+        { "id": "food-and-drink-002", "point": [-2253, -5274] },
+        { "id": "clothing-pickups-014", "point": [-2261, -5258] }
+      ]
     },
     {
       "id": "1-18",
       "chapter": "1",
       "title": "Missão 18 · nome oculto",
-      "place": "Cayo Lento",
+      "place": "Trailer de Donnie",
       "instruction": "Vá ao trailer de Donnie em Key Lento. Confira o porta-malas do carro vermelho enquanto ele ainda está acessível.",
       "gate": false,
       "tasks": [
@@ -418,8 +446,13 @@
           "timing": "during"
         }
       ],
-      "point": [-2491, -6093],
-      "precision": "area"
+      "point": [-2679, -6055],
+      "precision": "reference",
+      "note": "Antes de sair do trailer, coloque os óculos amarelos de Donnie e vire a folha com os horários dos voos para ver a foto no verso.",
+      "route": [
+        { "id": "clothing-077", "point": [-2679, -6055] },
+        { "id": "hidden-package-138", "point": [-6382, -6717] }
+      ]
     },
     {
       "id": "1-19",
@@ -439,7 +472,11 @@
         }
       ],
       "point": [-2355, -5533],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "card-los-santos-panic-001", "point": [-2397, -5594] },
+        { "id": "magazine-058", "point": [-2472, -5657] }
+      ]
     },
     {
       "id": "1-20",
@@ -452,9 +489,10 @@
         {
           "id": "mandy",
           "title": "Caixa de charutos",
-          "detail": "Depois de Pipework, procure a caixa no gramado da casa de Mandy antes da saída dos Keys.",
+          "detail": "Confira se pegou a caixa de charutos Macizo ao sair de Pipework. Ela cai na rua em frente à casa de Mandy.",
           "deadline": "1-20",
-          "timing": "before"
+          "timing": "before",
+          "point": [-2207, -5454]
         },
         {
           "id": "reading",
@@ -462,7 +500,14 @@
           "detail": "Antes de iniciar Tourist Trap, confira as cinco leituras da casa de Jason. Na sala, Orca e Lethal by Design. No quarto, Ashes of Glory. No depósito, Off the Hook. Na varanda, Body Copy.",
           "deadline": "1-20",
           "timing": "before",
-          "point": [-2355, -5533]
+          "point": [-2355, -5533],
+          "visits": [
+            "magazine-045",
+            "magazine-041",
+            "magazine-040",
+            "magazine-027",
+            "magazine-026"
+          ]
         },
         {
           "id": "savings",
@@ -500,26 +545,35 @@
         }
       ],
       "point": [-2671, -4756],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "magazine-045", "point": [-2358, -5517], "from": "1-3" },
+        { "id": "magazine-041", "point": [-2362, -5530], "from": "1-3" },
+        { "id": "magazine-040", "point": [-2349, -5536] },
+        { "id": "magazine-027", "point": [-2346, -5526], "from": "1-3" },
+        { "id": "magazine-026", "point": [-2349, -5520], "from": "1-3" }
+      ],
+      "note": "Salve em outro espaço antes de começar. As cinco paradas da casa usam as marcações de Gear Up. Confira as leituras no jogo antes de fechar a lista."
     },
     {
       "id": "1-21",
       "chapter": "1",
       "title": "Home Sweet Home",
       "place": "Jason's House",
-      "instruction": "Volte à casa em Key Lento e procure o esconderijo de Jason. Antes de sair, confira o livro no canto do balcão.",
+      "instruction": "Na casa de Jason, pegue a foto de Tomás na pequena prateleira à esquerda da porta da frente, a caminho da saída. Já do lado de fora, ligue para Andy e chegue ao carro dela sem ser vista para ganhar a jaqueta.",
       "gate": false,
       "tasks": [
         {
           "id": "andy-jacket",
           "title": "Jaqueta de Andy",
-          "detail": "Na saída da casa, chegue ao carro de Andy sem ser visto. Faça um save separado antes de Tourist Trap, quando ainda pode explorar livremente.",
+          "detail": "Ligue para Andy assim que sair da casa. Siga o marcador até o carro dela sem ser vista. A jaqueta é a recompensa por sair com Andy.",
           "deadline": "1-21",
           "timing": "during"
         }
       ],
       "point": [-2355, -5533],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     },
     {
       "id": "1-22",
@@ -530,7 +584,8 @@
       "gate": false,
       "tasks": [],
       "point": [-1053, 912],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     },
     {
       "id": "2-1",
@@ -541,7 +596,8 @@
       "gate": false,
       "tasks": [],
       "point": [-5354, 3462],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     },
     {
       "id": "2-2",
@@ -552,7 +608,8 @@
       "gate": false,
       "tasks": [],
       "point": [-5354, 3462],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     },
     {
       "id": "2-3",
@@ -563,18 +620,30 @@
       "gate": false,
       "tasks": [],
       "point": [-5354, 3462],
-      "precision": "place"
+      "precision": "place",
+      "note": "Fale com Linda na recepção antes das compras para evitar o aumento da diária. Examine o mapa na parede para revelar Port Gellhorn.",
+      "route": [
+        { "id": "waink-curiosity-037", "point": [-5338, 3501] },
+        { "id": "card-delights-002", "point": [-5344, 3507] },
+        { "id": "card-vice-city-narcos-029", "point": [-5363, 3474] },
+        { "id": "book-swap-009", "point": [-5344, 3430] },
+        { "id": "card-los-santos-corkers-033", "point": [-5335, 3438] },
+        { "id": "comics-008", "point": [-5283, 3586] },
+        { "id": "magazine-077", "point": [-5284, 3584] }
+      ]
     },
     {
       "id": "2-4",
       "chapter": "2",
       "title": "Girls' Trip",
       "place": "Delights",
-      "instruction": "Lucia conhece uma nova companhia em Port Gellhorn. Delights é um dos locais ligados ao encontro.",
+      "instruction": "Com Lucia, procure Vicki no quarto 10 do Starlet Motel. Acompanhe-a até o Delights e confira o salão antes de sair à procura de Dunk.",
       "gate": false,
       "tasks": [],
       "point": [-6373, 3577],
-      "precision": "place"
+      "precision": "place",
+      "note": "Para ver o show opcional de Vicki, comece cedo. Depois da missão, volte ao Delights com Lucia entre 15h e 18h do mesmo dia e aguarde o anúncio do DJ.",
+      "route": [{ "id": "collectible-card-024", "point": [-6365, 3578] }]
     },
     {
       "id": "2-5",
@@ -644,13 +713,13 @@
       "chapter": "2",
       "title": "Slam Dunk",
       "place": "Dunk's Trailer",
-      "instruction": "Aguarde a ligação de Dunk. Como Lucia, encontre-o no trailer para o trabalho em dupla.",
+      "instruction": "Aguarde a ligação de Dunk. Como Lucia, encontre-o no trailer para o trabalho em dupla. Depois da missão, atenda à ligação de Dunk para receber as dicas de Lost Vista e Scattered Pines.",
       "gate": false,
       "tasks": [
         {
           "id": "side-behind-on-payments",
           "title": "Behind on Payments",
-          "detail": "Com Lucia, confira o pedido ligado ao colar antes de sair do motel.",
+          "detail": "Antes de Checking Out, pague a conta do motel a Linda na recepção com Lucia. Se deixou o colar como garantia, você o recebe de volta.",
           "deadline": "2-11",
           "timing": "review",
           "point": [-5354, 3462]
@@ -665,7 +734,12 @@
         }
       ],
       "point": [-6435, 3690],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "card-legends-of-ratface-003", "point": [-6758, 3798] },
+        { "id": "magazine-039", "point": [-6758, 3811] },
+        { "id": "collectible-card-104", "point": [-6416, 2739] }
+      ]
     },
     {
       "id": "2-8",
@@ -717,7 +791,7 @@
       "chapter": "2",
       "title": "Coffee Break",
       "place": "Starlet Motel",
-      "instruction": "Encontre Jason e Lucia no motel para conversar sobre os próximos passos.",
+      "instruction": "Encontre Jason e Lucia no motel para conversar sobre os próximos passos. Se ainda faltam os cartazes ou os folhetos, confira a recepção antes de voltar ao quarto.",
       "gate": false,
       "tasks": [
         {
@@ -741,7 +815,7 @@
         {
           "id": "side-missing-persons",
           "title": "Missing Persons",
-          "detail": "Volte sozinho ao galpão em frente à loja de Moses.",
+          "detail": "Salve em outro espaço antes de voltar à sala de troféus em frente à loja de Moses. Para pegar os óculos de Alvan, vá com os dois, controle Jason e procure os óculos ao terminar. Ir sozinho abre uma sequência diferente.",
           "requires": ["side-gellhorns-missing-tourists"],
           "deadline": "2-11",
           "timing": "review",
@@ -766,7 +840,15 @@
         }
       ],
       "point": [-5354, 3462],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "side-mission-041", "point": [-5368, 3474] },
+        { "id": "side-mission-042", "point": [-5342, 3458] },
+        { "id": "magazine-157", "point": [-5354, 3509] },
+        { "id": "magazine-156", "point": [-5332, 3513] },
+        { "id": "magazine-155", "point": [-5349, 3512] },
+        { "id": "magazine-083", "point": [-5312, 3462] }
+      ]
     },
     {
       "id": "2-10",
@@ -811,7 +893,7 @@
         {
           "id": "side-hit-kingpin-bowling",
           "title": "Hit Kingpin Bowling",
-          "detail": "Com Lucia, siga o pedido no boliche.",
+          "detail": "No serviço opcional com Lucia, procure o relógio Crowex Octane “Orca” na mesinha redonda do escritório no lado sul do boliche.",
           "deadline": "2-11",
           "timing": "review",
           "point": [-6387, 3216]
@@ -825,7 +907,9 @@
         }
       ],
       "point": [-6373, 3577],
-      "precision": "place"
+      "precision": "place",
+      "note": "Para ver a cena opcional de Jason, escolha ajudar Mario e Frankie. Volte pela carta de Jason quando o Delights reabrir no capítulo 3.",
+      "route": []
     },
     {
       "id": "2-11",
@@ -847,60 +931,88 @@
         {
           "id": "vicki",
           "title": "Carta Vicki",
-          "detail": "Confira o banheiro da recepção do Starlet Motel.",
+          "detail": "No banheiro atrás da recepção do Starlet Motel, procure Vicki no chão ao lado do vaso sanitário.",
           "deadline": "2-11",
           "timing": "before",
-          "point": [-5354, 3462]
+          "point": [-5344, 3507],
+          "visits": ["card-delights-002"]
         },
         {
           "id": "bryson",
           "title": "Carta Bryson Powers",
-          "detail": "Procure a carta na lavanderia do motel.",
+          "detail": "Confira se pegou Bryson Powers em cima da máquina de lavar da direita na lavanderia do motel.",
           "deadline": "2-11",
           "timing": "before",
-          "point": [-5354, 3462]
+          "point": [-5363, 3474],
+          "visits": ["card-vice-city-narcos-029"]
         },
         {
           "id": "victor",
           "title": "Carta Victor Maravilla",
-          "detail": "Procure a carta sobre a geladeira na cozinha do motel.",
+          "detail": "Confira se pegou Victor Maravilla em cima da geladeira da cozinha compartilhada do motel.",
           "deadline": "2-11",
           "timing": "before",
-          "point": [-5354, 3462]
+          "point": [-5335, 3438],
+          "visits": ["card-los-santos-corkers-033"]
         },
         {
           "id": "motel-reads",
           "title": "Leituras e afazeres no motel",
-          "detail": "Revise os impressos do quarto e os pedidos ainda ativos em Port Gellhorn antes de usar a porta do banheiro.",
+          "detail": "Antes de sair, confira Help Me, Help You, Help Me na mesa da recepção e Children of Wizard Wang na mesa do refeitório. Resolva as pendências com Linda.",
           "deadline": "2-11",
           "timing": "before",
-          "point": [-5354, 3462]
+          "point": [-5338, 3501],
+          "visits": ["waink-curiosity-037", "book-swap-009"]
         }
       ],
       "point": [-5354, 3462],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "waink-curiosity-037", "point": [-5338, 3501], "from": "2-3" },
+        { "id": "card-delights-002", "point": [-5344, 3507], "from": "2-3" },
+        {
+          "id": "card-vice-city-narcos-029",
+          "point": [-5363, 3474],
+          "from": "2-3"
+        },
+        { "id": "book-swap-009", "point": [-5344, 3430], "from": "2-3" },
+        {
+          "id": "card-los-santos-corkers-033",
+          "point": [-5335, 3438],
+          "from": "2-3"
+        }
+      ]
     },
     {
       "id": "3-1",
       "chapter": "3",
       "title": "Welcome to Vice City",
       "place": "Jack of Hearts",
-      "instruction": "Após a ligação de Dre’Quan, procure a entrada lateral do Jack of Hearts para encontrá-lo.",
+      "instruction": "Após a ligação de Dre’Quan, procure a entrada lateral do Jack of Hearts para encontrá-lo. Depois da visita ao clube, entre no apartamento 201 de Bayside para concluir a missão.",
       "gate": false,
       "tasks": [],
       "point": [-686, 1195],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "collectible-card-023", "point": [-6381, 3587] },
+        { "id": "collectible-card-024", "point": [-6365, 3578] }
+      ]
     },
     {
       "id": "3-2",
       "chapter": "3",
       "title": "Dealer's Choice",
       "place": "Jack of Hearts",
-      "instruction": "Suba ao estúdio do Jack of Hearts. Espere Dre’Quan terminar a gravação e acompanhe a entrega.",
+      "instruction": "Suba ao estúdio do Jack of Hearts. Espere Dre’Quan terminar a gravação e acompanhe a entrega. Quando puder explorar o andar do estúdio, confira o corredor e a cabine leste.",
       "gate": false,
       "tasks": [],
       "point": [-686, 1195],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "magazine-014", "point": [-691, 1210] },
+        { "id": "playlist-004", "point": [-678, 1200] }
+      ],
+      "note": "Depois da missão, procure a publicação de @1010 com a Grotti no Snapmatic. Abra os comentários para ativar os murais. Se ainda não aparecer, confira de novo a cada missão."
     },
     {
       "id": "3-3",
@@ -926,7 +1038,13 @@
         }
       ],
       "point": [-474, 1219],
-      "precision": "place"
+      "precision": "place",
+      "note": "Aproveite a visita ao apartamento 201 para ler os dois livros antes de The Cartel Heist.",
+      "route": [
+        { "id": "card-right-wing-014", "point": [-490, 1225] },
+        { "id": "magazine-057", "point": [-479, 1224] },
+        { "id": "magazine-056", "point": [-478, 1218] }
+      ]
     },
     {
       "id": "3-4",
@@ -939,13 +1057,19 @@
         {
           "id": "statue",
           "title": "Estátua de Halifax",
-          "detail": "Para abrir a continuação de Dubious Provenance, conserve a estátua na primeira parte. Salve antes da escolha.",
+          "detail": "Aceite a avaliação de Halifax no primeiro encontro. Ele deixa o Crowex Octane “Bobby Ambrose” (Relógio) como garantia. Se já recusou, use a ligação opcional para retomar a sequência.",
           "deadline": "3-4",
           "timing": "during"
         }
       ],
       "point": [-474, 1219],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "card-right-wing-014", "point": [-490, 1225], "from": "3-3" },
+        { "id": "magazine-057", "point": [-479, 1224], "from": "3-3" },
+        { "id": "magazine-056", "point": [-478, 1218], "from": "3-3" }
+      ],
+      "note": "Salve antes de falar com Halifax. Entregue a estátua na primeira oferta para receber o relógio e seguir com a missão."
     },
     {
       "id": "3-5",
@@ -1033,7 +1157,9 @@
         }
       ],
       "point": [-1292, 819],
-      "precision": "place"
+      "precision": "place",
+      "note": "Se o post de @1010 já apareceu, abra os comentários antes de fotografar o mural perto daqui. Espere a confirmação no celular.",
+      "route": [{ "id": "mural-003", "point": [-1325, 739] }]
     },
     {
       "id": "3-9",
@@ -1075,7 +1201,7 @@
         {
           "id": "side-dunks-robbery-tips",
           "title": "Dunk's Robbery Tips",
-          "detail": "Confira as dicas que Dunk enviou no celular.",
+          "detail": "Após a ligação de Dunk, confira as pistas no celular. No trailer vermelho com antena em Lost Vista, pegue Swallow (Carta roxa) na estante da sala e leia Dicked Down in Deep Space na estante do quarto. Em Scattered Pines, procure General Surgeon (Carta rosa) junto ao rádio sobre a geladeira vermelha.",
           "deadline": "3-26",
           "timing": "review"
         },
@@ -1098,7 +1224,11 @@
         }
       ],
       "point": [-686, 1195],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "magazine-014", "point": [-691, 1210], "from": "3-2" },
+        { "id": "playlist-004", "point": [-678, 1200], "from": "3-2" }
+      ]
     },
     {
       "id": "3-11",
@@ -1120,7 +1250,7 @@
         {
           "id": "side-climbing-the-cellerichain",
           "title": "Climbing the Cellerichain",
-          "detail": "Aguarde o SMS de Andy com o endereço em Belville e faça as três entregas com Lucia.",
+          "detail": "Depois do SMS de Andy, faça as três entregas com Lucia. Ao buscar a terceira caixa na garagem em Belville, leia Help Me Help You: The Pyramid of Success na mesa ao lado.",
           "deadline": "3-26",
           "timing": "review"
         },
@@ -1142,7 +1272,11 @@
         }
       ],
       "point": [-686, 1195],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "magazine-014", "point": [-691, 1210], "from": "3-2" },
+        { "id": "playlist-004", "point": [-678, 1200], "from": "3-2" }
+      ]
     },
     {
       "id": "3-12",
@@ -1206,7 +1340,12 @@
         }
       ],
       "point": [-474, 1219],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "card-right-wing-014", "point": [-490, 1225], "from": "3-3" },
+        { "id": "magazine-057", "point": [-479, 1224], "from": "3-3" },
+        { "id": "magazine-056", "point": [-478, 1218], "from": "3-3" }
+      ]
     },
     {
       "id": "3-14",
@@ -1249,7 +1388,16 @@
         }
       ],
       "point": [-355, 1741],
-      "precision": "place"
+      "precision": "place",
+      "note": "Salve antes de avançar. Abra os comentários de “NEW 1010xGROTTI COLLAB” no Snapmatic. O post pode sumir. Assim que o mapa atualizar, faça as cinco fotos em exploração livre.",
+      "route": [
+        { "id": "mural-001", "point": [1395, 1366] },
+        { "id": "mural-002", "point": [-656, 970] },
+        { "id": "mural-003", "point": [-1325, 739] },
+        { "id": "mural-004", "point": [-477, -125] },
+        { "id": "mural-005", "point": [-490, -477] },
+        { "id": "vehicle-spawn-030", "point": [-1410, -1278] }
+      ]
     },
     {
       "id": "3-15",
@@ -1269,7 +1417,8 @@
         }
       ],
       "point": [-381, 1670],
-      "precision": "place"
+      "precision": "place",
+      "route": [{ "id": "magazine-109", "point": [-330, 1671] }]
     },
     {
       "id": "3-16",
@@ -1343,13 +1492,22 @@
         }
       ],
       "point": [-963, -1245],
-      "precision": "place"
+      "precision": "place",
+      "note": "Antes de iniciar, confira o Snapmatic e a coleção de murais de 1010. Recomendamos terminar as fotos agora. O momento em que o post some varia entre relatos.",
+      "route": [
+        { "id": "mural-001", "point": [1395, 1366], "from": "3-14" },
+        { "id": "mural-002", "point": [-656, 970], "from": "3-14" },
+        { "id": "mural-003", "point": [-1325, 739], "from": "3-14" },
+        { "id": "mural-004", "point": [-477, -125], "from": "3-14" },
+        { "id": "mural-005", "point": [-490, -477], "from": "3-14" },
+        { "id": "vehicle-spawn-030", "point": [-1410, -1278], "from": "3-14" }
+      ]
     },
     {
       "id": "3-18",
       "chapter": "3",
       "title": "Security Expert",
-      "place": "Waning Sands",
+      "place": "Casa em Waning Sands",
       "instruction": "Procure Nicole em Waning Sands. Acompanhe Jason pela casa e confira o quarto indicado.",
       "gate": false,
       "tasks": [
@@ -1371,8 +1529,13 @@
           "point": [-5710, -1639]
         }
       ],
-      "point": [-328, 4357],
-      "precision": "area"
+      "point": [-11, 3512],
+      "precision": "reference",
+      "note": "Antes de carregar Nicole, confira a estante da sala e a cômoda do quarto.",
+      "route": [
+        { "id": "magazine-007", "point": [0, 3507] },
+        { "id": "luxury-watch-003", "point": [-11, 3512] }
+      ]
     },
     {
       "id": "3-19",
@@ -1402,7 +1565,11 @@
         }
       ],
       "point": [-686, 1195],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "magazine-014", "point": [-691, 1210], "from": "3-2" },
+        { "id": "playlist-004", "point": [-678, 1200], "from": "3-2" }
+      ]
     },
     {
       "id": "3-20",
@@ -1455,7 +1622,10 @@
         }
       ],
       "point": [-2592, -3880],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "card-los-santos-pounders-004", "point": [-2598, -3894] }
+      ]
     },
     {
       "id": "3-21",
@@ -1549,7 +1719,12 @@
         }
       ],
       "point": [-474, 1219],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "card-right-wing-014", "point": [-490, 1225], "from": "3-3" },
+        { "id": "magazine-057", "point": [-479, 1224], "from": "3-3" },
+        { "id": "magazine-056", "point": [-478, 1218], "from": "3-3" }
+      ]
     },
     {
       "id": "3-25",
@@ -1573,7 +1748,7 @@
         {
           "id": "halifax",
           "title": "Continuação de Dubious Provenance",
-          "detail": "Se guardou a estátua, faça a ligação opcional e conclua os trabalhos seguintes antes do golpe.",
+          "detail": "Conclua as partes 2 e 3 antes do golpe. Se recusou a primeira oferta, ligue para Halifax enquanto a opção aparecer.",
           "deadline": "3-26",
           "timing": "before"
         },
@@ -1588,14 +1763,21 @@
         {
           "id": "bayside",
           "title": "Leituras do apartamento",
-          "detail": "Confira os dois impressos no apartamento de Bayside enquanto o interior está acessível.",
+          "detail": "Antes do golpe, confira as duas leituras no apartamento 201 de Bayside. Two Pricks in the Bush fica na mesa de vidro em frente à TV e Passion B.C. ao lado da banheira.",
           "deadline": "3-26",
           "timing": "before",
-          "point": [-474, 1219]
+          "point": [-479, 1224],
+          "visits": ["magazine-057", "magazine-056"]
         }
       ],
       "point": [-963, -1245],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "card-right-wing-014", "point": [-490, 1225], "from": "3-3" },
+        { "id": "magazine-057", "point": [-479, 1224], "from": "3-3" },
+        { "id": "magazine-056", "point": [-478, 1218], "from": "3-3" },
+        { "id": "safehouse-007", "point": [-979, 1377] }
+      ]
     },
     {
       "id": "4-1",
@@ -1606,7 +1788,11 @@
       "gate": false,
       "tasks": [],
       "point": [1958, 1590],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "waink-sculpture-009", "point": [1990, 1562] },
+        { "id": "safehouse-005", "point": [2000, 1584] }
+      ]
     },
     {
       "id": "4-2",
@@ -1617,7 +1803,9 @@
       "gate": false,
       "tasks": [],
       "point": [2000, 1584],
-      "precision": "place"
+      "precision": "place",
+      "note": "Após Another Life, aceite o convite de Lucia na varanda para iniciar Pool Day. Ao voltar do bar da piscina, ouça Eddie até o fim para receber o convite da festa.",
+      "route": [{ "id": "magazine-142", "point": [2013, 1598] }]
     },
     {
       "id": "4-3",
@@ -1628,7 +1816,12 @@
       "gate": false,
       "tasks": [],
       "point": [1958, 1590],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "magazine-129", "point": [1903, 1579] },
+        { "id": "car-dealership-001", "point": [-550, 1452] },
+        { "id": "standout-vehicle-215", "point": [2024, 1577] }
+      ]
     },
     {
       "id": "4-4",
@@ -1646,7 +1839,7 @@
       "chapter": "4",
       "title": "Party Hard",
       "place": "Megamundo",
-      "instruction": "Acompanhe o serviço de segurança de Andrés. O percurso passa pelo aeroporto, por Little Cuba e pelo prédio da Megamundo.",
+      "instruction": "Acompanhe o serviço de segurança de Andrés. O percurso passa pelo aeroporto, por Little Cuba e pelo prédio da Megamundo. Depois, confira o recado de Andrea sobre Felipe. Bad Driver! fica disponível até o início de Power Play.",
       "gate": false,
       "tasks": [],
       "point": [-470, -303],
@@ -1669,7 +1862,8 @@
         }
       ],
       "point": [1421, 1766],
-      "precision": "place"
+      "precision": "place",
+      "route": [{ "id": "magazine-010", "point": [1430, 1747] }]
     },
     {
       "id": "4-7",
@@ -1689,7 +1883,7 @@
         {
           "id": "felipe",
           "title": "Bad Driver!",
-          "detail": "Faça um save antes da decisão.",
+          "detail": "Antes de Power Play, procure Felipe no bar de Millport. Salve antes da escolha. Deixe Felipe ir para liberar a missão do presente e o Impaler.",
           "deadline": "4-16",
           "timing": "before"
         }
@@ -1702,20 +1896,20 @@
       "chapter": "4",
       "title": "Making Gainz",
       "place": "Ajax Gym",
-      "instruction": "Como Lucia, encontre Raul na sala de planejamento. Na Ajax Gym, procure Nate no andar dos bancos de musculação.",
+      "instruction": "Como Lucia, encontre Raul na sala de planejamento. Na Ajax Gym, procure Nate no andar dos bancos de musculação. Depois de Making Gainz, volte com Lucia à Ajax Gym para o treino Blood Sweat and Gear.",
       "gate": false,
       "tasks": [
         {
           "id": "eddie",
           "title": "Attend Eddie Acosta's Party",
-          "detail": "Visite a piscina do Y Hotel. Após o SMS, vá sozinho a Heathcliff Heights.",
+          "detail": "Depois de falar com Eddie no bar da piscina em Pool Day, aguarde o SMS. Vá a Heathcliff Heights sem seu parceiro e encontre Eddie no elevador.",
           "deadline": "4-24",
           "timing": "before"
         },
         {
           "id": "impaler",
           "title": "Collect Felipe's Gift",
-          "detail": "Confira a mensagem de Felipe e o carro no ponto indicado.",
+          "detail": "Se deixou Felipe ir, espere o SMS e siga o marcador roxo. Pegue o Impaler preto no gramado junto à capela do cemitério Lost Heaven, em Millport.",
           "requires": ["felipe"],
           "deadline": "4-16",
           "timing": "before",
@@ -1723,7 +1917,11 @@
         }
       ],
       "point": [1421, 1766],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "magazine-130", "point": [1425, 1745] },
+        { "id": "card-liberty-city-wrath-009", "point": [1409, 1759] }
+      ]
     },
     {
       "id": "4-9",
@@ -1742,7 +1940,12 @@
         }
       ],
       "point": [1900, 1721],
-      "precision": "area"
+      "precision": "area",
+      "note": "Na Nola, escolha Refined ou Relaxed antes que Dre’Quan decida. Jason só fica com um dos dois trajes.",
+      "route": [
+        { "id": "stunt-jump-076", "point": [1488, 486] },
+        { "id": "clothing-036", "point": [1763, -147] }
+      ]
     },
     {
       "id": "4-10",
@@ -1773,7 +1976,8 @@
       "gate": false,
       "tasks": [],
       "point": [1421, 1766],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     },
     {
       "id": "4-12",
@@ -1794,7 +1998,11 @@
         }
       ],
       "point": [-381, 1785],
-      "precision": "area"
+      "precision": "area",
+      "route": [
+        { "id": "magazine-061", "point": [-464, 1791] },
+        { "id": "card-americas-next-top-hooker-018", "point": [-1131, -986] }
+      ]
     },
     {
       "id": "4-13",
@@ -1805,7 +2013,11 @@
       "gate": false,
       "tasks": [],
       "point": [-2383, -775],
-      "precision": "reference"
+      "precision": "reference",
+      "route": [
+        { "id": "luxury-watch-031", "point": [-2334, -773] },
+        { "id": "card-vice-city-narcos-027", "point": [-2313, -753] }
+      ]
     },
     {
       "id": "4-14",
@@ -1836,18 +2048,24 @@
       "gate": false,
       "tasks": [],
       "point": [-686, 1195],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "magazine-014", "point": [-691, 1210] },
+        { "id": "playlist-004", "point": [-678, 1200] }
+      ]
     },
     {
       "id": "4-16",
       "chapter": "4",
       "title": "Power Play",
-      "place": "Salton",
+      "place": "Departamento de águas de Vice-Dale",
       "instruction": "Encontre Kordell em Salton e procure a recepção do departamento de águas para obter informações.",
       "gate": false,
       "tasks": [],
-      "point": [-1555, -153],
-      "precision": "area"
+      "point": [-1235, -413],
+      "precision": "reference",
+      "note": "Antes de começar, termine Bad Driver! em Millport. Para liberar o presente e o Impaler, deixe Felipe ir.",
+      "route": [{ "id": "collectible-card-063", "point": [-1235, -413] }]
     },
     {
       "id": "4-17",
@@ -1924,7 +2142,8 @@
       "gate": false,
       "tasks": [],
       "point": [1421, 1766],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     },
     {
       "id": "4-22",
@@ -1935,7 +2154,15 @@
       "gate": false,
       "tasks": [],
       "point": [-2383, -775],
-      "precision": "reference"
+      "precision": "reference",
+      "route": [
+        { "id": "luxury-watch-031", "point": [-2334, -773], "from": "4-13" },
+        {
+          "id": "card-vice-city-narcos-027",
+          "point": [-2313, -753],
+          "from": "4-13"
+        }
+      ]
     },
     {
       "id": "4-23",
@@ -1991,7 +2218,9 @@
         }
       ],
       "point": [1958, 1590],
-      "precision": "place"
+      "precision": "place",
+      "note": "Antes de pegar a carta na recepção, termine as pendências do capítulo e salve em outro espaço. A missão seguinte começa automaticamente.",
+      "route": []
     },
     {
       "id": "4-25",
@@ -2002,7 +2231,8 @@
       "gate": false,
       "tasks": [],
       "point": [589, -1839],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     },
     {
       "id": "5-1",
@@ -2013,18 +2243,24 @@
       "gate": false,
       "tasks": [],
       "point": [-19, -932],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     },
     {
       "id": "5-2",
       "chapter": "5",
       "title": "Taking Liberties",
       "place": "Pegassi Residences",
-      "instruction": "Na cobertura, encontre Giorgio no spa perto da academia. Acompanhe-o até o escritório.",
+      "instruction": "Na cobertura, encontre Giorgio no spa perto da academia. Acompanhe-o até o escritório. Depois da conversa no escritório, explore a cobertura antes de iniciar a próxima missão. Cada título só conta na primeira leitura.",
       "gate": false,
       "tasks": [],
       "point": [-19, -932],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "magazine-128", "point": [-6, -950] },
+        { "id": "magazine-116", "point": [-10, -952] },
+        { "id": "safehouse-006", "point": [-19, -932] }
+      ]
     },
     {
       "id": "5-3",
@@ -2037,14 +2273,15 @@
         {
           "id": "mattia",
           "title": "Trajeto opcional com Mattia",
-          "detail": "No elevador, aceite acompanhar Mattia.",
+          "detail": "Quando surgir a escolha no elevador, aceite acompanhar Mattia para jogar o trecho de carro. Se recusar, essa parte é pulada.",
           "deadline": "5-3",
           "timing": "during",
           "point": [-19, -932]
         }
       ],
       "point": [-19, -932],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     },
     {
       "id": "5-4",
@@ -2055,18 +2292,25 @@
       "gate": false,
       "tasks": [],
       "point": [-19, -932],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "card-liberty-city-swingers-013", "point": [233, -319] },
+        { "id": "luxury-watch-022", "point": [237, -328] }
+      ]
     },
     {
       "id": "5-5",
       "chapter": "5",
       "title": "Operation Savage Glory",
       "place": "Pegassi Residences",
-      "instruction": "Procure Vinny no andar superior da cobertura. Acompanhe o personagem ativo durante a recuperação da carga.",
+      "instruction": "Procure Vinny no andar superior da cobertura. Acompanhe o personagem ativo durante a recuperação da carga. Ao sair da cobertura depois da missão, faça a primeira visita a Abe em Downtown. A exploração livre volta depois dessa conversa.",
       "gate": false,
       "tasks": [],
       "point": [-19, -932],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        { "id": "standout-vehicle-268", "point": [-55, -946], "ultimate": true }
+      ]
     },
     {
       "id": "5-6",
@@ -2085,7 +2329,8 @@
         }
       ],
       "point": [-537, 198],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     },
     {
       "id": "5-7",
@@ -2096,7 +2341,8 @@
       "gate": false,
       "tasks": [],
       "point": [-2976, -6648],
-      "precision": "place"
+      "precision": "place",
+      "route": []
     }
   ],
   "landmarks": [
@@ -2512,56 +2758,65 @@
           "instruction": "Take Ganado to Coastal Auto Care. Talk to Joey outside, get in the car and check the workshop menu for painting and engine repairs."
         },
         "1-5": {
-          "instruction": "Jason goes to Moonstone Boutique to collect rent from Brian. Look for orders in the store and track delivery to the warehouse."
+          "instruction": "Moonstone Boutique is behind The Wonder Whale in southwest Key Lento. Before going in, scan the whale and look for the card at the café next door. Then follow the delivery to the lockup.",
+          "place": "The Wonder Whale · landmark"
         },
         "1-6": {
           "instruction": "Find Cal at the fishing spot next to the bridge and follow him to Hamlet to resolve Brian's request."
         },
         "1-7": {
-          "instruction": "Meet Brian and visit Mandy. Go in with her and check out the repairs in each room of the house."
+          "instruction": "Meet Mandy at her house. Pick up the plunger in the bathroom and use it on the kitchen sink. On your way out, grab the Macizo cigar box she throws into the street in front of the house.",
+          "note": "The cigar box appears on your way out. Pick it up before leaving."
         },
         "1-8": {
           "instruction": "Brian and Cal need help locating a broker. The radar station is a reference for the route."
         },
         "1-9": {
-          "instruction": "Visit the Kenton store and follow the boat departure. The mission features the search for submerged objects."
+          "instruction": "Check the tortoise-shaped bookcase on Dolphin Dr. At the pier, grab the card on the barrel before entering Kenton’s shop for the boat trip."
         },
         "1-10": {
-          "instruction": "Find Cal at Jason's house. Get the drink from the kitchen and help arrange the furniture."
+          "instruction": "Find Cal at Jason's house. Get the drink from the kitchen and help arrange the furniture.",
+          "note": "Run the errands after tidying up. Check all five requests in the journal before picking up Lucia. Andy’s call can come later."
         },
         "1-11": {
-          "instruction": "Wait for Lucia's call and drive to Hamlet penitentiary to pick her up."
+          "instruction": "Wait for Lucia's call and drive to Hamlet penitentiary to pick her up. If you stop at the Rusty Anchor and Rhonda asks for help, use Focus in the bushes across the street and return her iguana.",
+          "note": "Before leaving, check the repairs and the clothes in the trunk. Take the same car to pick up Lucia."
         },
         "1-12": {
-          "instruction": "Meet Lucia at the Fleeca branch in Key Lento to open an account and try mobile banking."
+          "instruction": "Meet Lucia at the Fleeca branch in Key Lento to open an account and try mobile banking. In BuckMe, open Checking Account and use Buck Yourself to move $100 into Family Savings. You can’t withdraw money from that account."
         },
         "1-13": {
-          "instruction": "Find Donnie’s package. Go to the west side of Hamlet and follow the in-game signal to the fishing spot."
+          "instruction": "Find Donnie’s package. Go to the west side of Hamlet and follow the in-game signal to the fishing spot. After the delivery in Key Lento, look at the tower across from the trailer. Scan it from the street and check the control room for a card."
         },
         "1-14": {
-          "instruction": "Reúna-se com Cal e Donnie na marina de Brian para outra entrega. The visit to the balcony is for later."
+          "instruction": "At Brian’s marina, check the office for a book before heading out with Cal and Donnie. After the mission, return to Jason’s house in the morning to meditate with Lucia."
         },
         "1-15": {
-          "instruction": "Atenda à chamada de Brian e encontre Donnie em Sherwin Boatworks. You will deal with the motorcyclists."
+          "instruction": "Take Brian’s call and meet Donnie at Sherwin Boatworks. If you want to read Remote Strike, stop in Southwind before joining him."
         },
         "1-16": {
-          "instruction": "Meet the group at the Rusty Anchor in Key Lento and order a drink to start the outing with Mattia."
+          "instruction": "Meet the group at the Rusty Anchor in Key Lento and order a drink to start the outing with Mattia.",
+          "note": "On the yacht, get Lucia’s sunglasses before rejoining Mattia. Look for the couple at the railing by the stairs leading down from the middle deck."
         },
         "1-17": {
-          "instruction": "Brian asks Jason to meet with the Kingfishers. Go to Brian's marker and follow the group."
+          "instruction": "On your way to the marina, check for Cal’s text. If he invites Jason to the Rusty Anchor, visit the bar first. Then meet Brian at the marina.",
+          "place": "Brian’s Marina"
         },
         "1-18": {
           "instruction": "Go to Donnie's trailer in Key Lento. Check the trunk of the red car while it is still accessible.",
-          "title": "Mission 18 · title hidden"
+          "title": "Mission 18 · title hidden",
+          "note": "Before leaving the trailer, put on Donnie’s yellow aviators and turn over the flight schedule to see the photo on the back.",
+          "place": "Donnie’s trailer"
         },
         "1-19": {
           "instruction": "Return to Jason's house and talk to Lucia. Follow the meeting with Cal."
         },
         "1-20": {
-          "instruction": "Jason and Lucia accept a pickup service. Find Lucia on the beach south of Key Lento. The visitor center is a reference point on the route."
+          "instruction": "Jason and Lucia accept a pickup service. Find Lucia on the beach south of Key Lento. The visitor center is a reference point on the route.",
+          "note": "Save in a separate slot before starting. The five stops at the house carry over from Gear Up. Check the readings in-game before closing the list."
         },
         "1-21": {
-          "instruction": "Return to the house in Key Lento and look for Jason’s hiding place. Check the book at the corner of the counter before leaving."
+          "instruction": "On your way out of Jason’s house, take Tomás’s photo from the small shelf left of the front door. Once outside, call Andy and reach her car unseen to unlock her jacket."
         },
         "1-22": {
           "instruction": "As Lucia, ask for information at the hospital reception. Go up to the infirmary and follow the signs to Jason's room."
@@ -2573,10 +2828,12 @@
           "instruction": "Lucia needs to remove the ambulance from the motel. Get behind the wheel and follow the indicated destination."
         },
         "2-3": {
-          "instruction": "Leave the motel and go to the Alpha convenience store to buy supplies."
+          "instruction": "Leave the motel and go to the Alpha convenience store to buy supplies.",
+          "note": "Speak to Linda at reception before shopping to avoid a higher room charge. Inspect the wall map to reveal Port Gellhorn."
         },
         "2-4": {
-          "instruction": "Lucia meets a new company in Port Gellhorn. Delights is one of the places linked to the meeting."
+          "instruction": "As Lucia, find Vicki in room 10 at the Starlet Motel. Go with her to Delights and check the main floor before leaving to find Dunk.",
+          "note": "Start early for Vicki’s optional show. After the mission, return to Delights as Lucia between 3 and 6 p.m. that same day and wait for the DJ’s announcement."
         },
         "2-5": {
           "instruction": "Take a vehicle to Moses' workshop and talk to him to learn about the car opening tool."
@@ -2585,31 +2842,35 @@
           "instruction": "Moses asks for a Crawler. Locate the vehicle in Port Gellhorn and make delivery."
         },
         "2-7": {
-          "instruction": "Wait for Dunk's call. As Lucia, meet him in the trailer for duo work."
+          "instruction": "Wait for Dunk's call. As Lucia, meet him in the trailer for duo work. After the mission, take Dunk’s call for the Lost Vista and Scattered Pines tips."
         },
         "2-8": {
           "instruction": "Follow Jason and Lucia to Hank’s Waffles in Port Gellhorn for breakfast."
         },
         "2-9": {
-          "instruction": "Meet Jason and Lucia at the motel to talk about next steps."
+          "instruction": "Meet Jason and Lucia at the motel to talk about next steps. If you missed the notices or brochures, check reception before returning to your room."
         },
         "2-10": {
-          "instruction": "Vicki asks Delights for help. Go to the nightclub and follow the objective with the character who started the mission."
+          "instruction": "Vicki asks Delights for help. Go to the nightclub and follow the objective with the character who started the mission.",
+          "note": "Choose to help Mario and Frankie for Jason’s optional scene. Return for Jason’s card when Delights reopens in Chapter 3."
         },
         "2-11": {
           "instruction": "Return to the Starlet Motel room and interact with the bathroom door when you are ready to move forward."
         },
         "3-1": {
-          "instruction": "After Dre'Quan's call, look for the Jack of Hearts side entrance to find him."
+          "instruction": "After Dre'Quan's call, look for the Jack of Hearts side entrance to find him. After the club visit, enter Bayside apartment 201 to finish the mission."
         },
         "3-2": {
-          "instruction": "Go up to Jack of Hearts' studio. Wait for Dre’Quan to finish recording and follow the delivery."
+          "instruction": "Go up to Jack of Hearts' studio. Wait for Dre’Quan to finish recording and follow the delivery. When you can explore the studio floor, check the hallway and the eastern recording booth.",
+          "note": "After the mission, look for @1010’s Grotti post on Snapmatic. Open the comments to activate the murals. If it’s missing, check again after each mission."
         },
         "3-3": {
-          "instruction": "After Brian's invitation, look for the clothes bag in the room of the Bayside apartment and get ready for dinner."
+          "instruction": "After Brian's invitation, look for the clothes bag in the room of the Bayside apartment and get ready for dinner.",
+          "note": "Use this visit to apartment 201 to read both books before The Cartel Heist."
         },
         "3-4": {
-          "instruction": "Look for the bag in the apartment closet and take the piece to the antiques store in Capri for evaluation."
+          "instruction": "Look for the bag in the apartment closet and take the piece to the antiques store in Capri for evaluation.",
+          "note": "Save before talking to Halifax. Hand over the statue on his first offer to get the watch and continue the quest."
         },
         "3-5": {
           "instruction": "As Lucia, meet Mia and follow her tour of the property in Hamlet. Check the rooms before returning to the entrance."
@@ -2621,7 +2882,8 @@
           "instruction": "As Jason, go to Tyrone's apartment in La Perle and knock on the door to ask about work."
         },
         "3-8": {
-          "instruction": "Look for clues about Charles in Rockridge. Examine the apartment and listen to what the neighbor has to say."
+          "instruction": "Look for clues about Charles in Rockridge. Examine the apartment and listen to what the neighbor has to say.",
+          "note": "If @1010’s post is up, open the comments before photographing the nearby mural. Wait for confirmation on your phone."
         },
         "3-9": {
           "instruction": "As Lucia, locate the Schafter V12 under the cover and take the vehicle to Leonida Auto World."
@@ -2639,7 +2901,8 @@
           "instruction": "Return to the Bayside apartment with Jason and Lucia. Examine the door and follow the objectives to retrieve the bags."
         },
         "3-14": {
-          "instruction": "The approach depends on the character. With Lucia, look for Raul at the Courtyard Bar. With Jason, find Karim near the La Perle docks."
+          "instruction": "The approach depends on the character. With Lucia, look for Raul at the Courtyard Bar. With Jason, find Karim near the La Perle docks.",
+          "note": "Save before continuing. Open the comments on “NEW 1010xGROTTI COLLAB” in Snapmatic. The post can disappear. When the map updates, take all five photos in free roam."
         },
         "3-15": {
           "instruction": "Raul wants to find the pair. Look for the intercom near Vice Vinyl and follow the visit to the place."
@@ -2648,10 +2911,13 @@
           "instruction": "Go to the Hathaway Apartments in Ocean Beach and look for the Zorruso commissioned by Randy."
         },
         "3-17": {
-          "instruction": "Meet the group outside the bank in Tequesta to prepare the hit."
+          "instruction": "Meet the group outside the bank in Tequesta to prepare the hit.",
+          "note": "Before starting, check Snapmatic and the 1010 mural collection. We recommend finishing the photos now. Reports differ on when the post disappears."
         },
         "3-18": {
-          "instruction": "Look for Nicole in Waning Sands. Follow Jason around the house and check out the indicated room."
+          "instruction": "Look for Nicole in Waning Sands. Follow Jason around the house and check out the indicated room.",
+          "note": "Check the living room bookshelf and the bedroom dresser before carrying Nicole out.",
+          "place": "House in Waning Sands"
         },
         "3-19": {
           "instruction": "As Jason, find Dre'Quan outside the club to help you."
@@ -2681,7 +2947,8 @@
           "instruction": "Leave your Bayside apartment and hand over your car to the Y Hotel concierge. Look for Valentina at reception."
         },
         "4-2": {
-          "instruction": "Pick up the phone in the hotel suite and follow Lucia's memory. Observe the controls next to the radio."
+          "instruction": "Pick up the phone in the hotel suite and follow Lucia's memory. Observe the controls next to the radio.",
+          "note": "After Another Life, accept Lucia’s invitation on the balcony to start Pool Day. On the way back from the pool bar, hear Eddie out to get the party invitation."
         },
         "4-3": {
           "instruction": "Talk to Santino in the hotel lobby and visit the dealership to choose your car."
@@ -2690,7 +2957,7 @@
           "instruction": "Go to the law office in Downtown. Speak to reception before going up to see Abe."
         },
         "4-5": {
-          "instruction": "Follow Andrés' security service. The route passes by the airport, Little Cuba and the Megamundo building."
+          "instruction": "Follow Andrés' security service. The route passes by the airport, Little Cuba and the Megamundo building. Afterwards, check Andrea’s message about Felipe. Bad Driver! is available until you start Power Play."
         },
         "4-6": {
           "instruction": "Collect the device from the warehouse and deliver it to Raul's boat. The Ajax academy is another stop on this mission."
@@ -2699,10 +2966,11 @@
           "instruction": "Accept Dre’Quan’s invitation in Tequesta. Go up to the terrace and use Lucia's camera to photograph the Dimez."
         },
         "4-8": {
-          "instruction": "As Lucia, find Raul in the planning room. At Ajax Gym, look for Nate on the weight bench floor."
+          "instruction": "As Lucia, find Raul in the planning room. At Ajax Gym, look for Nate on the weight bench floor. After Making Gainz, return to Ajax Gym as Lucia for the Blood Sweat and Gear workout."
         },
         "4-9": {
-          "instruction": "Look for Dre’Quan in Washington Beach to deal with a club owner. In the garage, follow the ramps to the roof."
+          "instruction": "Look for Dre’Quan in Washington Beach to deal with a club owner. In the garage, follow the ramps to the roof.",
+          "note": "At Nola, choose Refined or Relaxed before Dre’Quan decides. Jason keeps only one of the two outfits."
         },
         "4-10": {
           "instruction": "Talk to Nate at Muscle Beach. When he asks, get the bag from the trunk."
@@ -2723,7 +2991,9 @@
           "instruction": "Find Dre’Quan to search for blackmail material. The stage at the Starfish Island mansion takes place at night."
         },
         "4-16": {
-          "instruction": "Find Kordell in Salton and see the water department front desk for information."
+          "instruction": "Find Kordell in Salton and see the water department front desk for information.",
+          "note": "Finish Bad Driver! in Millport before starting. Let Felipe go to unlock the gift and the Impaler.",
+          "place": "Vice-Dale Water Department"
         },
         "4-17": {
           "instruction": "Find Andrés at Megamundo headquarters to help you. Follow the commands on the rails stage."
@@ -2747,7 +3017,8 @@
           "instruction": "Meet in the planning room in Stockyard to begin airport operations."
         },
         "4-24": {
-          "instruction": "Stop by the Y Hotel reception and collect the letter. Afterwards, visit Raul's boat at the marina."
+          "instruction": "Stop by the Y Hotel reception and collect the letter. Afterwards, visit Raul's boat at the marina.",
+          "note": "Finish any chapter errands and save in a separate slot before collecting the letter at reception. The next mission begins automatically."
         },
         "4-25": {
           "instruction": "Meet Andrea at Aqua Stadium for the service that closes this part of the campaign.",
@@ -2757,7 +3028,7 @@
           "instruction": "Change clothes on the rooftop and meet up with the group near the elevators for the aerial inspection."
         },
         "5-2": {
-          "instruction": "On the rooftop, meet Giorgio at the spa near the gym. Follow him to the office."
+          "instruction": "On the rooftop, meet Giorgio at the spa near the gym. Follow him to the office. After the office conversation, explore the penthouse before starting another mission. Each title counts only on the first read."
         },
         "5-3": {
           "instruction": "Talk to Kat and Mattia at the penthouse. The response in the elevator decides whether you participate in the car ride."
@@ -2766,7 +3037,7 @@
           "instruction": "Find Vinny near the rooftop pool and follow the search for the merchandise."
         },
         "5-5": {
-          "instruction": "Look for Vinny on the top floor of the penthouse. Accompany the active character during charge recovery."
+          "instruction": "Look for Vinny on the top floor of the penthouse. Accompany the active character during charge recovery. When you leave the penthouse after the mission, make the first visit to Abe in Downtown. Free roam resumes after that conversation."
         },
         "5-6": {
           "instruction": "Go to Abe's office after agreeing on the rate. Before proceeding through the door, check the activities you want to complete."
@@ -2787,27 +3058,27 @@
         },
         "rum": {
           "title": "Get Shirley's Rum",
-          "detail": "Talk to Shirley next to Jason's house."
+          "detail": "Once Pipework is available, walk past Shirley’s house next to Jason’s. Accept her request, ask the clerk at Three Sheets Liquor for the rum and bring it back."
         },
         "scooter": {
           "title": "Steal the Scooter",
-          "detail": "Return to Shirley after the first order."
+          "detail": "About one in-game day after delivering the rum, return to Shirley’s house. When she calls out, accept the favor and park Peggy’s scooter inside Shirley’s porch."
         },
         "groceries": {
           "title": "Pick Up Groceries",
-          "detail": "After Feng Shui, buy three marked items at Mini Mart and take the bag home."
+          "detail": "Buy three pink-marked items at the Mini Mart and put the bag in Jason’s fridge."
         },
         "flowers": {
           "title": "Buy Flowers",
-          "detail": "After Feng Shui, look for the stall in the south of Key Lento."
+          "detail": "Follow the flower icon in Key Lento and arrange delivery. The $5 bouquet works."
         },
         "necklace": {
           "title": "Buy Lucia a Necklace",
-          "detail": "With Jason, visit the jewelry store."
+          "detail": "Order the $475 necklace at The Siren’s Chest."
         },
         "haircut": {
           "title": "Get The Chop",
-          "detail": "Stop by the barbershop with Jason."
+          "detail": "At Barnacle Beauties, buy a haircut or change Jason’s beard."
         },
         "andy-clothes": {
           "title": "Get Lucia's Clothes",
@@ -2839,7 +3110,7 @@
         },
         "balcony": {
           "title": "Meditate with Lucia",
-          "detail": "Return to the porch in the morning."
+          "detail": "After Down to Earth, talk to Lucia in the morning at Jason’s house. When she mentions meditation, follow her to the balcony with the weights and accept her invitation."
         },
         "side-find-the-lost-drugs": {
           "title": "Find the Lost Drugs",
@@ -2851,15 +3122,15 @@
         },
         "yacht-glasses": {
           "title": "Glasses for Lucia",
-          "detail": "Talk to the couple on the middle deck before leaving the yacht."
+          "detail": "While looking for Mattia, walk Lucia over to the couple at the middle-deck railing. Choose Inspect and accept the woman’s sunglasses before going downstairs."
         },
         "clockout": {
           "title": "Clock Out",
-          "detail": "Prioritize the call and check the time."
+          "detail": "If Lucia calls during the day after Day Release, agree to pick her up. Reach Key Lento Community Center by car before 4 PM in-game and drive her home."
         },
         "bell": {
           "title": "Ring the Bell!",
-          "detail": "Read Cal's message before Swamped."
+          "detail": "When Cal texts, go to the Rusty Anchor before meeting Brian. Have a drink with Cal, offer him a ride home and help him up the stairs."
         },
         "side-retest-freddies-defenses": {
           "title": "Retest Freddie's Defenses",
@@ -2875,7 +3146,7 @@
         },
         "mandy": {
           "title": "Cigar box",
-          "detail": "After Pipework, look for the box on Mandy’s lawn before leaving the Keys."
+          "detail": "Check that you picked up the Macizo cigar box as you left in Pipework. It lands in the street outside Mandy’s house."
         },
         "reading": {
           "title": "Books and magazines at home",
@@ -2899,7 +3170,7 @@
         },
         "andy-jacket": {
           "title": "Andy's jacket",
-          "detail": "When leaving the house, get to Andy's car without being seen. Make a separate save before Tourist Trap, when you can still explore freely."
+          "detail": "Call Andy as soon as you leave the house. Follow the marker to her car without being spotted. Leaving with Andy this way earns her jacket."
         },
         "side-pick-up-a-gun": {
           "title": "Pick Up a Gun",
@@ -2923,7 +3194,7 @@
         },
         "side-behind-on-payments": {
           "title": "Behind on Payments",
-          "detail": "With Lucia, check the order attached to the necklace before leaving the motel."
+          "detail": "Before Checking Out, pay Linda at the motel front desk as Lucia. If you left the necklace as collateral, you get it back."
         },
         "ambulance": {
           "title": "Ambulance Chaser",
@@ -2955,7 +3226,7 @@
         },
         "side-missing-persons": {
           "title": "Missing Persons",
-          "detail": "Return alone to the shed in front of Moses' shop."
+          "detail": "Save separately before returning to the trophy room opposite Moses’ shop. To get Alvan’s glasses, bring both characters, play as Jason and look for the glasses at the end. Going alone opens a different sequence."
         },
         "side-manhunt-hyde-island": {
           "title": "Manhunt (Hyde Island)",
@@ -2983,7 +3254,7 @@
         },
         "side-hit-kingpin-bowling": {
           "title": "Hit Kingpin Bowling",
-          "detail": "With Lucia, follow the order at the bowling alley."
+          "detail": "On this optional job with Lucia, look for the Crowex Octane “Orca” watch on the small round table in the office on the south side of the bowling alley."
         },
         "side-impounded-vehicle": {
           "title": "Impounded Vehicle",
@@ -2995,19 +3266,19 @@
         },
         "vicki": {
           "title": "Vicki Letter",
-          "detail": "Check out the Starlet Motel reception bathroom."
+          "detail": "Look for Vicki on the floor beside the toilet in the bathroom behind Starlet Motel reception."
         },
         "bryson": {
           "title": "Bryson Powers Letter",
-          "detail": "Look for the letter in the motel laundry room."
+          "detail": "Check that you picked up Bryson Powers on the right-hand washer in the motel laundry room."
         },
         "victor": {
           "title": "Letter Victor Maravilla",
-          "detail": "Look for the letter on the refrigerator in the motel kitchen."
+          "detail": "Check that you picked up Victor Maravilla on top of the fridge in the shared motel kitchen."
         },
         "motel-reads": {
           "title": "Motel reading and errands",
-          "detail": "Check the reading material in your room and any outstanding requests in Port Gellhorn before using the bathroom door."
+          "detail": "Before leaving, check Help Me, Help You, Help Me on the reception table and Children of Wizard Wang on the cafeteria table. Settle any outstanding bill with Linda."
         },
         "side-join-a-street-race": {
           "title": "Join the Street Race",
@@ -3019,7 +3290,7 @@
         },
         "statue": {
           "title": "Halifax Statue",
-          "detail": "Keep the statue in the first part to unlock the next part of Dubious Provenance. Save before choosing."
+          "detail": "Accept Halifax’s appraisal at the first meeting. He leaves the Crowex Octane “Bobby Ambrose” (Watch) as collateral. If you already declined, use the optional call to resume the quest."
         },
         "side-buddy": {
           "title": "Buddy?",
@@ -3051,7 +3322,7 @@
         },
         "side-dunks-robbery-tips": {
           "title": "Dunk's Robbery Tips",
-          "detail": "Check out the tips that Dunk sent on his cell phone."
+          "detail": "Check your phone after Dunk calls. In the red trailer with a satellite dish at Lost Vista, pick up Swallow (Purple Card) on the living room shelf and read Dicked Down in Deep Space on the bedroom shelf. At Scattered Pines, look for General Surgeon (Pink Card) by the stereo on the red fridge."
         },
         "side-maritime-disputes": {
           "title": "Maritime Disputes",
@@ -3067,7 +3338,7 @@
         },
         "side-climbing-the-cellerichain": {
           "title": "Climbing the Cellerichain",
-          "detail": "Wait for Andy's SMS with the address in Belville and make the three deliveries with Lucia."
+          "detail": "After Andy’s text, make all three deliveries as Lucia. When you collect the third box in the Belville garage, read Help Me Help You: The Pyramid of Success on the table next to it."
         },
         "side-pay-the-cellerica-fee": {
           "title": "Pay the Cellerica Fee",
@@ -3203,7 +3474,7 @@
         },
         "halifax": {
           "title": "Continuation of Dubious Provenance",
-          "detail": "If you saved the statue, make the optional connection and complete the following jobs before the strike."
+          "detail": "Finish parts 2 and 3 before the heist. If you declined the first offer, call Halifax while the option is still available."
         },
         "growler": {
           "title": "Vanessa's Pink Pfister Growler",
@@ -3211,7 +3482,7 @@
         },
         "bayside": {
           "title": "Bayside reading material",
-          "detail": "Check both pieces of reading material in the Bayside apartment while you still have access."
+          "detail": "Before the heist, check both books in Bayside apartment 201. Two Pricks in the Bush is on the glass table in front of the TV and Passion B.C. is beside the bathtub."
         },
         "shayna": {
           "title": "Pick Up Shayna",
@@ -3223,15 +3494,15 @@
         },
         "felipe": {
           "title": "Bad Driver!",
-          "detail": "Make a save before making the decision."
+          "detail": "Before Power Play, find Felipe at the Millport bar. Save before deciding. Let him go to unlock the gift mission and the Impaler."
         },
         "eddie": {
           "title": "Attend Eddie Acosta's Party",
-          "detail": "Visit the Y Hotel pool. After the SMS, go alone to Heathcliff Heights."
+          "detail": "After talking to Eddie at the pool bar in Pool Day, wait for his text. Go to Heathcliff Heights alone and meet him at the elevator."
         },
         "impaler": {
           "title": "Collect Felipe's Gift",
-          "detail": "Check Felipe's message and the car at the indicated point."
+          "detail": "If you let Felipe go, wait for his text and follow the purple marker. Pick up the black Impaler on the grass beside the Lost Heaven Cemetery chapel in Millport."
         },
         "side-drequans-gift": {
           "title": "Dre'Quan's Gift",
@@ -3275,7 +3546,7 @@
         },
         "mattia": {
           "title": "Optional route with Mattia",
-          "detail": "In the elevator, agree to accompany Mattia."
+          "detail": "When the choice appears at the elevator, agree to go with Mattia to play the driving section. Declining skips it."
         },
         "end-save": {
           "title": "Save for incompatible choices",
@@ -3473,23 +3744,170 @@
           "magazine-026": "Examine Body Copy {type} on the table by the weights on the back deck.",
           "ammu-nation-006": "Each new title you read adds to the counter at the top right. Check all 3 books and 2 magazines before heading to Chuck’s shop."
         },
+        "1-4": {
+          "magazine-090": "After the garage, head east to the psychic shop. Read Dicked Down in Deep Space {type} on the table by the ladder out back."
+        },
+        "1-5": {
+          "waink-sculpture-022": "On foot, open WAiNK and scan the whale sculpture outside The Wonder Whale.",
+          "hidden-package-013": "Pick up the blue Wokester card from The Legends of Ratface on the bench at Sand Crab Cafe next door."
+        },
+        "1-7": {
+          "hidden-package-072": "After collecting the cigars, check Mandy’s backyard for a plastic barrel and a patch of freshly turned soil.",
+          "random-event-075": "On your way back, walk past the house of Jason’s neighbor Shirley and listen for her request."
+        },
+        "1-9": {
+          "book-swap-007": "Read Killer Prom (Book Swap) on the tortoise-shaped shelf outside a house on Dolphin Dr.",
+          "hidden-package-001": "Pick up the Marquise Bernard card from the Los Santos Panic set on the barrel left of the Island Dreams entrance."
+        },
+        "1-10": {
+          "smash-n-grab-001": "After tidying up, order Lucia’s necklace at the counter in The Siren’s Chest. Set aside $475.",
+          "haircut-004": "Change Jason’s hair or beard at Barnacle Beauties. On the way back, follow the in-game flower marker and order a bouquet for delivery.",
+          "convenience-store-007": "Buy three pink-marked items at the Mini Mart. Take the bag to Jason’s fridge before switching cars.",
+          "magazine-043": "Read RX Men {type} on the rack at the Key Lento 24/7 gas station store.",
+          "bar-013": "When you get the call, head to Manatee’s Rest. Ask the bartender “Andy?”, follow Andy and keep the clothes in the car for Lucia.",
+          "magazine-068": "If you missed Off the Hook {type} in the shed, look for another copy on the same rack. Skip it if already read."
+        },
+        "1-13": {
+          "waink-landmark-028": "Scan the Badger R&D Tower across the street from Donnie’s trailer with WAiNK.",
+          "collectible-card-085": "Climb to the control room at the top of the tower. Pick up the Delights card featuring Thelma beside the small TV. Also check the yellow phone box on the balcony for a random card."
+        },
         "1-14": {
-          "safehouse-001": "Optional return to the balcony after the mission."
+          "magazine-030": "Examine The Cowboy’s Prayer Is to Die Young {type} in the upstairs office of the main marina building.",
+          "safehouse-001": "After the mission, talk to Lucia in the morning and follow her to the balcony with the weights. Accept her invitation to meditate."
+        },
+        "1-15": {
+          "magazine-032": "Optional stop in Southwind. Examine Remote Strike {type} on the table between two chairs northeast of the Tiki Bar."
+        },
+        "1-16": {
+          "easter-egg-162": "If Kirk isn’t in your contacts yet, read the Skunk Ape flyer on the noticeboard to the right of the Rusty Anchor entrance.",
+          "collectible-card-082": "As Jason, look for the pink Amie card from the Nine1Nine set on top of the toilet in the Rusty Anchor men’s room."
+        },
+        "1-17": {
+          "food-and-drink-002": "Before meeting Brian, find Cal at the back bar of the Rusty Anchor to start Ring the Bell!",
+          "clothing-pickups-014": "After Ring the Bell!, wait for Cal’s next text. Return to the Rusty Anchor to buy the bar’s white T-shirt and cap."
+        },
+        "1-18": {
+          "clothing-077": "Take Donnie’s aviators from the shelf beside the bathroom sink and round mirror. Keep them on until you can save the outfit at a wardrobe.",
+          "hidden-package-138": "After the mission, follow the photo if you like. Climb the stairs at the back of the SBW hangar, use the crates by the flag to reach the office roof and check the bag beside the mattress."
+        },
+        "1-19": {
+          "card-los-santos-panic-001": "West of Jason’s house, enter the yellow and white trailer on Peach Palm Dr. Pick up the Los Santos Panic card featuring Santiago Lopez on the nightstand.",
+          "magazine-058": "Optional stop before Tourist Trap. Examine Passion B.C. {type} on the corner of the bar at Tiki Touchdown, southwest of Jason’s house."
         },
         "1-20": {
-          "safehouse-001": "Final inspection of the house before the mission."
+          "magazine-040": "Bedroom · check for Ashes of Glory {type} on the dresser by the bed."
         },
-        "1-21": {
-          "magazine-058": "On your way out, look for Passion B.C. {type} at the corner of the counter."
+        "2-3": {
+          "waink-curiosity-037": "Read Help Me, Help You, Help Me {type} on the table by the entrance to Starlet Motel reception.",
+          "card-delights-002": "Pick up Vicki (Card) on the floor beside the toilet in the bathroom behind reception.",
+          "card-vice-city-narcos-029": "In the motel laundry room, pick up Bryson Powers (Card) on top of the right-hand washer.",
+          "book-swap-009": "Read Children of Wizard Wang {type} on the table in the motel cafeteria.",
+          "card-los-santos-corkers-033": "Pick up Victor Maravilla (Card) on top of the fridge in the shared motel kitchen.",
+          "comics-008": "At Alpha, read The Johnsons {type} on the magazine rack before paying for groceries.",
+          "magazine-077": "Read Foiled #329 {type} on the same magazine rack at Alpha."
         },
-        "2-11": {
-          "safehouse-003": "Review the Starlet Motel."
+        "2-4": {
+          "collectible-card-024": "At Delights, pick up Harley (Card) on the red booth seat along the east wall under the “Thirst Trap Thursdays” poster."
+        },
+        "2-7": {
+          "card-legends-of-ratface-003": "Only after Dunk calls. Enter the red trailer with the satellite dish at Lost Vista. Find Swallow (Purple Card) on the cassette shelf in the living room.",
+          "magazine-039": "In the same trailer, check the bedroom shelf for Dicked Down in Deep Space {type} if you still need it.",
+          "collectible-card-104": "Enter the far-left trailer at Scattered Pines. Look for General Surgeon (Pink Card) on the red fridge beside the radio."
+        },
+        "2-9": {
+          "side-mission-041": "Read Kyle’s McKittrick Farm flyer on the wall outside reception and call him.",
+          "side-mission-042": "Inspect the missing persons poster in Linda’s office to save the Kelly County Tip Line number.",
+          "magazine-157": "Read Gellhorn International Raceway {type} on the left of the rack below the reception TV.",
+          "magazine-156": "Read King Gator Adventure Golf {type} in the middle of the rack below the TV.",
+          "magazine-155": "Read Rodgers Ranch & Shooting Range {type} on the right of the rack below the TV.",
+          "magazine-083": "Scan Dazzle {type} with WAiNK on the ground by the blue pool chair to unlock a hairstyle for Lucia."
+        },
+        "3-1": {
+          "collectible-card-023": "Optional free-roam trip once Delights reopens in Port Gellhorn. Pick up Officer XXX — Jason (Card) on the bathroom counter by the sinks.",
+          "collectible-card-024": "If you missed Harley (Card) in Girls’ Trip, pick it up on the red booth seat along the east wall when you revisit Delights."
+        },
+        "3-2": {
+          "magazine-014": "Upstairs at the Jack of Hearts, read High Rollerz {type} on the hallway table west of the recording booths.",
+          "playlist-004": "In the eastern booth, use WAiNK to scan the poster on the crate. It’s one of four for The Sniper of La Perle playlist."
+        },
+        "3-3": {
+          "card-right-wing-014": "On the ground floor at Bayside, enter the first room on the right. Pick up Right Wing (Red Card) on the table by the pool toys.",
+          "magazine-057": "In apartment 201, read Two Pricks in the Bush {type} on the glass table in front of the TV.",
+          "magazine-056": "Go through the bedroom of apartment 201 and read Passion B.C. {type} beside the bathtub."
+        },
+        "3-8": {
+          "mural-003": "Once the murals are active, take the elevator at Parlor Apartments and photograph the round structure west of the roof."
+        },
+        "3-14": {
+          "mural-001": "Ocean Beach · from the sidewalk northwest of Effluvia Bar, photograph the underside of the parking garage to the southeast. Check your 1010 collection for credit.",
+          "mural-002": "Crosstown · stand on the sidewalk south of the Mule City Line station. Wait for the painted train to stop before taking the photo.",
+          "mural-003": "Rockridge · take the Parlor Apartments elevator to the roof. Photograph the round structure to the west.",
+          "mural-004": "Downtown · take the elevator at Extraction Service. From the northwest corner of the roof, photograph the lower rooftop to the west.",
+          "mural-005": "Downtown · on the Compliance Theater roof, climb the southern antenna. Aim at the painting directly below.",
+          "vehicle-spawn-030": "After all five photos, check the message. Enter 1010 at Southside Storage in Salton. Register the Cheetah (Car) to keep it."
         },
         "3-15": {
-          "magazine-109": "Look for Lethal by Design {type} on the table upstairs."
+          "magazine-109": "When you go upstairs to meet Andrea and Karim in the warehouse, read Lethal by Design {type} on the table if you missed it at Jason’s house."
+        },
+        "3-18": {
+          "magazine-007": "In the Waning Sands house, read Endowed {type} on the living room bookshelf.",
+          "luxury-watch-003": "Pick up the B&G Ark Royal Ashore (Watch) on the dresser opposite the bed by the lamp before carrying Nicole out."
+        },
+        "3-20": {
+          "card-los-santos-pounders-004": "Before leaving Hamlet, pick up Dravy Mease (Card) on the railing in front of Skeeter’s."
         },
         "3-26": {
-          "safehouse-007": "Del Rio Boulevard Garage · check the laptop in the apartment for the code."
+          "safehouse-007": "Del Rio Boulevard garage · check the laptop in Bayside for the code before leaving the apartment."
+        },
+        "4-1": {
+          "waink-sculpture-009": "To the right of the Y Hotel entrance, scan the three Princess Robot Bubblegum statues together with WAiNK. Return in free roam if needed.",
+          "safehouse-005": "For suite 701, leave the elevator on the seventh floor, turn left and follow the hall to the end."
+        },
+        "4-2": {
+          "magazine-142": "Read Help Me, Help You, Help Me {type} on a table by the Y Hotel pool. Skip it if you read it at the Starlet Motel."
+        },
+        "4-3": {
+          "magazine-129": "Before talking to Santino, read Lethal by Design {type} at the foot of the Y Hotel gym stairs if you missed it earlier.",
+          "car-dealership-001": "At Status Auto Imports, scan unfamiliar models with WAiNK before picking two free cars, one for Jason and one for Lucia.",
+          "standout-vehicle-215": "Back at the Y Hotel, look for the black and gold Piccia Dragon Gate Furia at the valet stand. This is a random encounter."
+        },
+        "4-6": {
+          "magazine-010": "At Ajax Gym reception, read Body Copy {type} on the counter if you missed the copy at Jason’s house."
+        },
+        "4-8": {
+          "magazine-130": "During Blood Sweat and Gear, read Remote Strike {type} on the pool table by the lockers at the Trauma Floor entrance.",
+          "card-liberty-city-wrath-009": "On the top floor of Ajax Gym, go through the door behind the treadmills. Take Anthony Poke II (Card) from the noticeboard between the first two doors in the hall."
+        },
+        "4-9": {
+          "stunt-jump-076": "As you leave the Cruda garage, look for the stunt jump ramp near the dealer’s car on the roof.",
+          "clothing-036": "At Nola in southern Ocean Beach, select the mannequin wearing the outfit you want to keep. Dre’Quan takes the other one."
+        },
+        "4-12": {
+          "magazine-061": "Before the Stockyard meeting, read Lights, Camera, Affirmative Action {type} on the table by the couches in the office between Lot6 and Stockyard Speedshop Rentals.",
+          "card-americas-next-top-hooker-018": "As Jason leaves the Velvet Palm room, go downstairs and turn left twice. Pick up Skyla (Card) on the floor by the reception chair before returning to the alley."
+        },
+        "4-13": {
+          "luxury-watch-031": "In free roam at the airport, check the public lost and found office. Look for the black ceramic B&G Ark Royal Ashore (Watch).",
+          "card-vice-city-narcos-027": "In the central terminal, look for Otis Adams (Teal Card) on the black chair against the wall."
+        },
+        "4-15": {
+          "magazine-014": "If you missed High Rollerz {type}, look for issue 37 upstairs at Jack of Hearts in the hall west of the recording booths before entering the office.",
+          "playlist-004": "If you missed the poster for The Sniper of La Perle, use WAiNK to scan it on the crate beside the light-colored couch in the east recording booth."
+        },
+        "4-16": {
+          "collectible-card-063": "Optional. Climb the outside stairs behind the Vice-Dale Water Department to the roof. Pick up Tracy (Card) on the floor beside the folding chair in the first room."
+        },
+        "5-2": {
+          "magazine-128": "Read Remote Strike {type} on the benches near the gym’s punching bags if you missed it at Ajax Gym.",
+          "magazine-116": "If you missed Orca {type}, look for the book on a table in Giorgio’s penthouse.",
+          "safehouse-006": "If you missed the Stockyard copy, read Lights, Camera, Affirmative Action (Book) on a table on the top floor, Penthouse Level 3."
+        },
+        "5-4": {
+          "card-liberty-city-swingers-013": "Before boarding, enter the Terminal E baggage warehouse. Go through the doors marked “Storage” and pick up Ichiro Yamada (Card) on the large wooden table.",
+          "luxury-watch-022": "Before leaving storage, check the shelves of the cabinet on the left as you enter for the Crowex Ambassador (Watch)."
+        },
+        "5-5": {
+          "standout-vehicle-268": "Ultimate Edition only. After Honest Abe, select Parking B1 in the Pegassi Residences elevator. Look for the white Grotti Preziosa Cheetah with red stripes by the East Tower sign."
         }
       },
       "itemNames": {
@@ -3500,31 +3918,31 @@
         "basketball-095": "3 — Mariana County",
         "basketball-098": "10 — Mariana County",
         "card-backyard-wrestling-008": "Backyard Wrestling: Judas Sterling",
-        "card-backyard-wrestling-010": "Backyard Wrestling: Katie K",
+        "card-backyard-wrestling-010": "Backyard Wrestling · Katie K",
         "card-backyard-wrestling-023": "Backyard Wrestling: L.Heavy (Standard)",
         "card-delights-009": "Delights: Thelma (Standard)",
         "card-ed-comics-024": "Ed Comics Universe: Diagnosis (Orange)",
         "card-legends-of-ratface-032": "The Legends of Ratface: iFred (Purple)",
         "card-liberty-city-penetrators-003": "Liberty City Penetrators: Dimitri Petrov",
         "card-liberty-city-swingers-005": "Liberty City Swingers: Steven Kendricks",
-        "card-liberty-city-wrath-009": "Liberty City Wrath: Anthony Poke II",
+        "card-liberty-city-wrath-009": "Liberty City Wrath · Anthony Poke II",
         "card-liberty-city-wrath-020": "Liberty City Wrath: B'ryan Barnett (Gold)",
         "card-los-santos-corkers-005": "Los Santos Corkers: Carlos Larios (Gold)",
         "card-los-santos-corkers-028": "Los Santos Corkers: Anthony Herndon (Silver)",
-        "card-los-santos-corkers-033": "Los Santos Corkers: Victor Maravilla (Standard)",
+        "card-los-santos-corkers-033": "Los Santos Corkers · Victor Maravilla",
         "card-los-santos-panic-003": "Los Santos Panic: Lloyd Robinson",
         "card-los-santos-panic-006": "Los Santos Panic: Oluwa Mohammed",
         "card-los-santos-panic-025": "Los Santos Panic: Jakob Markic (Purple)",
-        "card-los-santos-pounders-004": "Los Santos Pounders: Dravy Mease",
+        "card-los-santos-pounders-004": "Los Santos Pounders · Dravy Mease",
         "card-los-santos-pounders-013": "Los Santos Pounders: Maximus Goldbart",
-        "card-right-wing-014": "Right Wing: America's Hero: Right Wing (Red)",
+        "card-right-wing-014": "Right Wing (Red)",
         "card-vice-city-flamingos-003": "Vice City Flamingos: Jude Flores",
         "card-vice-city-flamingos-008": "Vice City Flamingos: Sammy Woodsworth",
         "card-vice-city-flamingos-012": "Vice City Flamingos: Julian Hall",
         "card-vice-city-manatees-018": "Vice City Manatees: Tusi Taufua",
         "card-vice-city-narcos-001": "Vice City Narcos: Bryson Powers",
-        "card-vice-city-narcos-027": "Vice City Narcos: Otis Adams (Teal)",
-        "card-vice-city-narcos-029": "Vice City Narcos: Bryson Powers (Standard)",
+        "card-vice-city-narcos-027": "Vice City Narcos · Otis Adams",
+        "card-vice-city-narcos-029": "Vice City Narcos · Bryson Powers",
         "collectible-card-023": "Delights: Jason (Standard)",
         "collectible-card-024": "Delights: Harley (Standard)",
         "collectible-card-045": "Nine1Nine: Meghan (Bronze)",
@@ -3536,7 +3954,7 @@
         "easter-egg-175": "“I Knew You Would Do This” note in the back room",
         "easter-egg-195": "Conversation behind the door of treatment room 03",
         "easter-egg-202": "BMX video on the phone by the pool",
-        "hidden-package-001": "Los Santos Panic: Marquise Bernard",
+        "hidden-package-001": "Los Santos Panic · Marquise Bernard",
         "hidden-package-063": "Cocaine flamingo",
         "hidden-package-072": "Barrel and disturbed soil behind Mandy’s house",
         "hidden-package-074": "Cocaine flamingo",
@@ -3579,7 +3997,25 @@
         "waink-landmark-024": "Aqua Stadium",
         "waink-sculpture-009": "Princess Robot Bubblegum statue",
         "waink-sculpture-017": "Leonida Snow",
-        "waink-sculpture-021": "Sculpture at the Grassrivers visitor center"
+        "waink-sculpture-021": "Sculpture at the Grassrivers visitor center",
+        "card-delights-002": "Delights · Vicki",
+        "vehicle-spawn-030": "1010 Cheetah",
+        "magazine-014": "High Rollerz #37",
+        "magazine-030": "The Cowboy’s Prayer is to Die Young",
+        "magazine-010": "Body Copy",
+        "magazine-007": "Endowed",
+        "luxury-watch-003": "B&G Ark Royal Ashore",
+        "card-legends-of-ratface-003": "Legends of Ratface · Swallow",
+        "collectible-card-104": "General Surgeon",
+        "hidden-package-013": "Legends of Ratface · Wokester",
+        "card-americas-next-top-hooker-018": "Skyla",
+        "collectible-card-063": "Delights · Tracy",
+        "collectible-card-085": "Delights · Thelma",
+        "card-los-santos-panic-001": "Los Santos Panic · Santiago Lopez",
+        "book-swap-007": "Killer Prom · Book swap",
+        "hidden-package-138": "SBW hangar stash",
+        "clothing-077": "Donnie’s aviators",
+        "luxury-watch-022": "Crowex Ambassador"
       }
     },
     "es": {
@@ -3597,56 +4033,65 @@
           "instruction": "Lleve a Ganado a Coastal Auto Care. Habla con Joey afuera, súbete al auto y consulta el menú del taller para ver pintura y reparación de motor."
         },
         "1-5": {
-          "instruction": "Jason va a Moonstone Boutique para cobrarle el alquiler a Brian. Busque pedidos en la tienda y realice un seguimiento de la entrega hasta el almacén."
+          "instruction": "La Moonstone Boutique está detrás de The Wonder Whale, al suroeste de Key Lento. Antes de entrar, escanea la ballena y busca la carta en la cafetería de al lado. Después, sigue la entrega hasta el almacén.",
+          "place": "The Wonder Whale · referencia"
         },
         "1-6": {
           "instruction": "Encuentra a Cal en el lugar de pesca al lado del puente y síguelo hasta Hamlet para resolver la solicitud de Brian."
         },
         "1-7": {
-          "instruction": "Conoce a Brian y visita a Mandy. Entra con ella y comprueba las reparaciones de cada estancia de la casa."
+          "instruction": "Ve a casa de Mandy. Recoge el desatascador en el baño y úsalo en el fregadero de la cocina. Al salir, recoge la caja de puros Macizo que lanza a la calle, frente a la casa.",
+          "note": "La caja de puros aparece al salir. Recógela antes de irte."
         },
         "1-8": {
           "instruction": "Brian y Cal necesitan ayuda para localizar un corredor. La estación de radar es una referencia para la ruta."
         },
         "1-9": {
-          "instruction": "Visita la tienda Kenton y sigue la salida del barco. La misión consiste en la búsqueda de objetos sumergidos."
+          "instruction": "Busca la estantería con forma de tortuga en Dolphin Dr. En el muelle, recoge la carta sobre el barril antes de entrar en la tienda de Kenton para el paseo en barco."
         },
         "1-10": {
-          "instruction": "Encuentra a Cal en la casa de Jason. Consigue la bebida de la cocina y ayuda a arreglar los muebles."
+          "instruction": "Encuentra a Cal en la casa de Jason. Consigue la bebida de la cocina y ayuda a arreglar los muebles.",
+          "note": "Haz los recados después de ordenar la casa. Revisa los cinco encargos en el diario antes de recoger a Lucia. La llamada de Andy puede tardar."
         },
         "1-11": {
-          "instruction": "Espera la llamada de Lucia y conduce hasta la penitenciaría de Hamlet para recogerla."
+          "instruction": "Espera la llamada de Lucia y conduce hasta la penitenciaría de Hamlet para recogerla. Si paras en el Rusty Anchor y Rhonda te pide ayuda, usa el enfoque en los arbustos de enfrente y devuélvele su iguana.",
+          "note": "Antes de salir, comprueba las reparaciones y la ropa en el maletero. Usa el mismo coche para recoger a Lucia."
         },
         "1-12": {
-          "instruction": "Reúnete con Lucia en la sucursal de Fleeca en Key Lento para abrir la cuenta y conocer el banco en tu celular."
+          "instruction": "Reúnete con Lucia en la sucursal de Fleeca en Key Lento para abrir la cuenta y conocer el banco en tu celular. En BuckMe, abre Checking Account y usa Buck Yourself para transferir $100 a Family Savings. No podrás retirar dinero de esa cuenta."
         },
         "1-13": {
-          "instruction": "Busque el paquete de Donnie. Ve al lado oeste de Hamlet y sigue las señales del juego hasta el lugar de pesca."
+          "instruction": "Busque el paquete de Donnie. Ve al lado oeste de Hamlet y sigue las señales del juego hasta el lugar de pesca. Tras la entrega en Key Lento, mira la torre frente al tráiler. Escanéala desde la calle y busca una carta en la sala de control."
         },
         "1-14": {
-          "instruction": "Reúnete con Cal y Donnie en el puerto deportivo de Brian para otra entrega. La visita al balcón queda para más tarde."
+          "instruction": "En el puerto deportivo de Brian, busca el libro en la oficina antes de salir con Cal y Donnie. Tras la misión, vuelve por la mañana a casa de Jason para meditar con Lucia."
         },
         "1-15": {
-          "instruction": "Responde la llamada de Brian y reúnete con Donnie en Sherwin Boatworks. Te ocuparás de los motociclistas."
+          "instruction": "Contesta la llamada de Brian y reúnete con Donnie en Sherwin Boatworks. Si quieres leer Remote Strike, haz una parada en Southwind antes de reunirte con él."
         },
         "1-16": {
-          "instruction": "Reúnete con el grupo en Rusty Anchor en Key Lento y pide una bebida para comenzar tu excursión con Mattia."
+          "instruction": "Reúnete con el grupo en Rusty Anchor en Key Lento y pide una bebida para comenzar tu excursión con Mattia.",
+          "note": "En el yate, consigue las gafas de Lucia antes de volver con Mattia. Busca a la pareja junto a la barandilla, al inicio de la escalera que baja de la cubierta intermedia."
         },
         "1-17": {
-          "instruction": "Brian le pide a Jason que se reúna con los Kingfishers. Ve al marcador de Brian y sigue al grupo."
+          "instruction": "De camino al puerto deportivo, revisa el mensaje de Cal. Si invita a Jason al Rusty Anchor, pasa primero por el bar. Después reúnete con Brian en el puerto.",
+          "place": "Marina de Brian"
         },
         "1-18": {
           "instruction": "Ve al tráiler de Donnie en Key Lento. Revisa el maletero del coche rojo mientras aún sea accesible.",
-          "title": "Misión 18 · título oculto"
+          "title": "Misión 18 · título oculto",
+          "note": "Antes de salir del tráiler, ponte las gafas amarillas de aviador de Donnie y dale la vuelta al horario de vuelos para ver la foto del reverso.",
+          "place": "Caravana de Donnie"
         },
         "1-19": {
           "instruction": "Regresa a la casa de Jason y habla con Lucia. Sigue la reunión con Cal."
         },
         "1-20": {
-          "instruction": "Jason y Lucia aceptan un servicio de recogida. Encuentra a Lucia en la playa al sur de Key Lento. El centro de visitantes es un punto de referencia en la ruta."
+          "instruction": "Jason y Lucia aceptan un servicio de recogida. Encuentra a Lucia en la playa al sur de Key Lento. El centro de visitantes es un punto de referencia en la ruta.",
+          "note": "Guarda en otra ranura antes de empezar. Las cinco paradas de la casa conservan las marcas de Gear Up. Comprueba las lecturas en el juego antes de cerrar la lista."
         },
         "1-21": {
-          "instruction": "Vuelve a la casa de Key Lento y busca el escondite de Jason. Antes de salir, revisa el libro en la esquina del mostrador."
+          "instruction": "Al salir de casa de Jason, recoge la foto de Tomás del estante pequeño a la izquierda de la puerta principal. Una vez fuera, llama a Andy y llega a su coche sin que te vean para conseguir su chaqueta."
         },
         "1-22": {
           "instruction": "Como Lucia, pide información en la recepción del hospital. Sube a la enfermería y sigue las indicaciones hasta la habitación de Jason."
@@ -3658,10 +4103,12 @@
           "instruction": "Lucia necesita sacar la ambulancia del motel. Ponte al volante y sigue el destino indicado."
         },
         "2-3": {
-          "instruction": "Sal del motel y ve a la tienda Alpha para comprar suministros."
+          "instruction": "Sal del motel y ve a la tienda Alpha para comprar suministros.",
+          "note": "Habla con Linda en recepción antes de ir de compras para evitar el recargo. Examina el mapa de la pared para descubrir Port Gellhorn."
         },
         "2-4": {
-          "instruction": "Lucia conoce una nueva empresa en Port Gellhorn. Delicias es uno de los lugares vinculados al encuentro."
+          "instruction": "Con Lucia, busca a Vicki en la habitación 10 del Starlet Motel. Acompáñala a Delights y revisa la sala antes de salir a buscar a Dunk.",
+          "note": "Para ver el espectáculo opcional de Vicki, empieza temprano. Tras la misión, vuelve a Delights con Lucia entre las 15 y las 18 h del mismo día y espera el anuncio del DJ."
         },
         "2-5": {
           "instruction": "Lleva un vehículo al taller de Moisés y habla con él para conocer la herramienta de apertura de automóviles."
@@ -3670,31 +4117,35 @@
           "instruction": "Moisés pide un rastreador. Localice el vehículo en Port Gellhorn y realice la entrega."
         },
         "2-7": {
-          "instruction": "Espere la llamada de Dunk. Como Lucia, encuéntralo en el tráiler del trabajo en dúo."
+          "instruction": "Espere la llamada de Dunk. Como Lucia, encuéntralo en el tráiler del trabajo en dúo. Después de la misión, atiende la llamada de Dunk para recibir las pistas de Lost Vista y Scattered Pines."
         },
         "2-8": {
           "instruction": "Sigue a Jason y Lucia hasta Hank's Waffles en Port Gellhorn para desayunar."
         },
         "2-9": {
-          "instruction": "Reúnete con Jason y Lucia en el motel para hablar sobre los próximos pasos."
+          "instruction": "Reúnete con Jason y Lucia en el motel para hablar sobre los próximos pasos. Si te faltan los anuncios o los folletos, revisa la recepción antes de volver a tu habitación."
         },
         "2-10": {
-          "instruction": "Vicki le pide ayuda a Delights. Ve a la discoteca y sigue el objetivo con el personaje que inició la misión."
+          "instruction": "Vicki le pide ayuda a Delights. Ve a la discoteca y sigue el objetivo con el personaje que inició la misión.",
+          "note": "Elige ayudar a Mario y Frankie para ver la escena opcional de Jason. Vuelve por su carta cuando Delights reabra en el capítulo 3."
         },
         "2-11": {
           "instruction": "Regresa a la habitación del Starlet Motel e interactúa con la puerta del baño cuando estés listo para seguir adelante."
         },
         "3-1": {
-          "instruction": "Después de la llamada de Dre'Quan, busca la entrada lateral de Jack of Hearts para encontrarlo."
+          "instruction": "Después de la llamada de Dre'Quan, busca la entrada lateral de Jack of Hearts para encontrarlo. Tras la visita al club, entra en el apartamento 201 de Bayside para terminar la misión."
         },
         "3-2": {
-          "instruction": "Sube al estudio de Jack of Hearts. Espere a que Dre'Quan termine de grabar y siga la entrega."
+          "instruction": "Sube al estudio de Jack of Hearts. Espere a que Dre'Quan termine de grabar y siga la entrega. Cuando puedas explorar la planta del estudio, revisa el pasillo y la cabina de grabación este.",
+          "note": "Tras la misión, busca la publicación de @1010 con Grotti en Snapmatic. Abre los comentarios para activar los murales. Si aún no aparece, vuelve a mirar tras cada misión."
         },
         "3-3": {
-          "instruction": "Tras la invitación de Brian, busca la bolsa de ropa en la habitación del apartamento de Bayside y prepárate para cenar."
+          "instruction": "Tras la invitación de Brian, busca la bolsa de ropa en la habitación del apartamento de Bayside y prepárate para cenar.",
+          "note": "Aprovecha la visita al apartamento 201 para leer ambos libros antes de The Cartel Heist."
         },
         "3-4": {
-          "instruction": "Busca la bolsa en el armario del apartamento y lleva la pieza a la tienda de antigüedades de Capri para que la evalúen."
+          "instruction": "Busca la bolsa en el armario del apartamento y lleva la pieza a la tienda de antigüedades de Capri para que la evalúen.",
+          "note": "Guarda antes de hablar con Halifax. Entrega la estatua en la primera oferta para conseguir el reloj y continuar la misión."
         },
         "3-5": {
           "instruction": "Como Lucia, conoce a Mia y sigue su recorrido por la propiedad en Hamlet. Revisa las habitaciones antes de regresar a la entrada."
@@ -3706,7 +4157,8 @@
           "instruction": "Como Jason, ve al apartamento de Tyrone en La Perle y llama a la puerta para preguntar sobre el trabajo."
         },
         "3-8": {
-          "instruction": "Busque pistas sobre Charles en Rockridge. Examina el apartamento y escucha lo que el vecino tiene que decir."
+          "instruction": "Busque pistas sobre Charles en Rockridge. Examina el apartamento y escucha lo que el vecino tiene que decir.",
+          "note": "Si ya apareció la publicación de @1010, abre los comentarios antes de fotografiar el mural cercano. Espera la confirmación en el móvil."
         },
         "3-9": {
           "instruction": "Como Lucia, localiza el Schafter V12 debajo de la cubierta y lleva el vehículo a Leonida Auto World."
@@ -3724,7 +4176,8 @@
           "instruction": "Regresa al apartamento de Bayside con Jason y Lucia. Examina la puerta y sigue los objetivos para recuperar las bolsas."
         },
         "3-14": {
-          "instruction": "El enfoque depende del personaje. Con Lucia, busca a Raúl en el Courtyard Bar. Con Jason, encuentra a Karim cerca de los muelles de La Perle."
+          "instruction": "El enfoque depende del personaje. Con Lucia, busca a Raúl en el Courtyard Bar. Con Jason, encuentra a Karim cerca de los muelles de La Perle.",
+          "note": "Guarda antes de avanzar. Abre los comentarios de «NEW 1010xGROTTI COLLAB» en Snapmatic. La publicación puede desaparecer. Cuando se actualice el mapa, haz las cinco fotos en modo libre."
         },
         "3-15": {
           "instruction": "Raúl quiere encontrar a la pareja. Busca el interfono cerca de Vice Vinyl y sigue la visita al lugar."
@@ -3733,10 +4186,13 @@
           "instruction": "Ve a los Hathaway Apartments en Ocean Beach y busca el Zorruso encargado por Randy."
         },
         "3-17": {
-          "instruction": "Reúnete con el grupo fuera del banco en Tequesta para preparar el golpe."
+          "instruction": "Reúnete con el grupo fuera del banco en Tequesta para preparar el golpe.",
+          "note": "Antes de empezar, revisa Snapmatic y la colección de murales de 1010. Recomendamos terminar las fotos ahora. Las fuentes discrepan sobre cuándo desaparece la publicación."
         },
         "3-18": {
-          "instruction": "Busque a Nicole en Waning Sands. Sigue a Jason por la casa y revisa la habitación indicada."
+          "instruction": "Busque a Nicole en Waning Sands. Sigue a Jason por la casa y revisa la habitación indicada.",
+          "note": "Revisa la estantería del salón y la cómoda del dormitorio antes de sacar a Nicole en brazos.",
+          "place": "Casa de Waning Sands"
         },
         "3-19": {
           "instruction": "Con Jason, busca a Dre’Quan fuera del club para ayudarlo."
@@ -3766,7 +4222,8 @@
           "instruction": "Salga de su apartamento en Bayside y entregue su coche al conserje del Y Hotel. Busque a Valentina en recepción."
         },
         "4-2": {
-          "instruction": "Levanta el teléfono en la suite del hotel y sigue el recuerdo de Lucia. Observe los controles al lado de la radio."
+          "instruction": "Levanta el teléfono en la suite del hotel y sigue el recuerdo de Lucia. Observe los controles al lado de la radio.",
+          "note": "Tras Another Life, acepta la invitación de Lucia en el balcón para iniciar Pool Day. Al volver del bar de la piscina, escucha a Eddie hasta el final para recibir la invitación a la fiesta."
         },
         "4-3": {
           "instruction": "Habla con Santino en el lobby del hotel y visita el concesionario para elegir tu auto."
@@ -3775,7 +4232,7 @@
           "instruction": "Vaya a la oficina de abogados en el centro. Habla con recepción antes de subir a ver a Abe."
         },
         "4-5": {
-          "instruction": "Sigue el servicio de seguridad de Andrés. La ruta pasa por el aeropuerto, la Little Cuba y el edificio Megamundo."
+          "instruction": "Sigue el servicio de seguridad de Andrés. La ruta pasa por el aeropuerto, la Little Cuba y el edificio Megamundo. Después, revisa el mensaje de Andrea sobre Felipe. Bad Driver! está disponible hasta que empieces Power Play."
         },
         "4-6": {
           "instruction": "Recoge el dispositivo del almacén y entrégalo en el barco de Raúl. La academia del Ajax es otra parada en esta misión."
@@ -3784,10 +4241,11 @@
           "instruction": "Acepta la invitación de Dre'Quan en Tequesta. Sube a la terraza y usa la cámara de Lucia para fotografiar al Dimez."
         },
         "4-8": {
-          "instruction": "Como Lucia, encuentra a Raúl en la sala de planificación. En el Ajax Gym, busca a Nate en el suelo del banco de pesas."
+          "instruction": "Como Lucia, encuentra a Raúl en la sala de planificación. En el Ajax Gym, busca a Nate en el suelo del banco de pesas. Después de Making Gainz, vuelve a Ajax Gym con Lucia para el entrenamiento Blood Sweat and Gear."
         },
         "4-9": {
-          "instruction": "Busque a Dre'Quan en Washington Beach para tratar con el dueño de un club. En el garaje, sigue las rampas hasta el tejado."
+          "instruction": "Busque a Dre'Quan en Washington Beach para tratar con el dueño de un club. En el garaje, sigue las rampas hasta el tejado.",
+          "note": "En Nola, elige Refined o Relaxed antes de que Dre’Quan decida. Jason solo se queda con uno de los dos conjuntos."
         },
         "4-10": {
           "instruction": "Habla con Nate en Muscle Beach. Cuando te lo pida, saca la bolsa del baúl."
@@ -3808,7 +4266,9 @@
           "instruction": "Encuentra a Dre'Quan para buscar material de chantaje. La actuación en la mansión Starfish Island se desarrolla de noche."
         },
         "4-16": {
-          "instruction": "Encuentre a Kordell en Salton y consulte con la recepción del departamento de agua para obtener información."
+          "instruction": "Encuentre a Kordell en Salton y consulte con la recepción del departamento de agua para obtener información.",
+          "note": "Termina Bad Driver! en Millport antes de empezar. Deja ir a Felipe para desbloquear el regalo y el Impaler.",
+          "place": "Departamento de Aguas de Vice-Dale"
         },
         "4-17": {
           "instruction": "Encuentra a Andrés en la sede de Megamundo para que te ayude. Sigue las órdenes en el escenario de los rieles."
@@ -3832,7 +4292,8 @@
           "instruction": "Reúnase en la sala de planificación de Stockyard para comenzar las operaciones del aeropuerto."
         },
         "4-24": {
-          "instruction": "Pasa por la recepción del Y Hotel y recoge la carta. Luego, visite el barco de Raúl en el puerto deportivo."
+          "instruction": "Pasa por la recepción del Y Hotel y recoge la carta. Luego, visite el barco de Raúl en el puerto deportivo.",
+          "note": "Termina las tareas pendientes del capítulo y guarda la partida en otra ranura antes de recoger la carta en recepción. La siguiente misión comienza automáticamente."
         },
         "4-25": {
           "instruction": "Reúnete con Andrea en Aqua Stadium para el servicio que cierra esta parte de la campaña.",
@@ -3842,7 +4303,7 @@
           "instruction": "Cámbiate de ropa en la azotea y reúnete con el grupo cerca de los ascensores para la inspección aérea."
         },
         "5-2": {
-          "instruction": "En la azotea, reúnete con Giorgio en el spa cerca del gimnasio. Síguelo a la oficina."
+          "instruction": "En la azotea, reúnete con Giorgio en el spa cerca del gimnasio. Síguelo a la oficina. Tras la conversación en la oficina, explora el ático antes de empezar otra misión. Cada título solo cuenta la primera vez que lo lees."
         },
         "5-3": {
           "instruction": "Habla con Kat y Mattia en el ático. La respuesta en el ascensor decide si participas en el viaje en coche."
@@ -3851,7 +4312,7 @@
           "instruction": "Encuentra a Vinny cerca de la piscina de la azotea y sigue la búsqueda de la mercancía."
         },
         "5-5": {
-          "instruction": "Busque a Vinny en el último piso del ático. Acompaña al personaje activo durante la recuperación de carga."
+          "instruction": "Busque a Vinny en el último piso del ático. Acompaña al personaje activo durante la recuperación de carga. Al salir del ático tras la misión, haz la primera visita a Abe en Downtown. El modo libre vuelve después de esa conversación."
         },
         "5-6": {
           "instruction": "Ve a la oficina de Abe después de acordar la tarifa. Antes de cruzar la puerta, marque las actividades que desea completar."
@@ -3872,27 +4333,27 @@
         },
         "rum": {
           "title": "Consigue el ron Shirley",
-          "detail": "Habla con Shirley al lado de la casa de Jason."
+          "detail": "Cuando se desbloquee Pipework, pasa a pie por la casa de Shirley, al lado de la de Jason. Acepta el encargo, pide el ron en el mostrador de Three Sheets Liquor y llévale la botella."
         },
         "scooter": {
           "title": "robar la scooter",
-          "detail": "Regresa con Shirley después del primer pedido."
+          "detail": "Vuelve a casa de Shirley aproximadamente un día de juego después de entregar el ron. Cuando te llame, acepta el encargo y aparca la moto de movilidad de Peggy en el porche de Shirley."
         },
         "groceries": {
           "title": "Recoger comestibles",
-          "detail": "Después del Feng Shui, compre tres artículos marcados en Mini Mart y llévese la bolsa a casa."
+          "detail": "Compra tres artículos marcados en rosa en el Mini Mart y guarda la bolsa en la nevera de Jason."
         },
         "flowers": {
           "title": "comprar flores",
-          "detail": "Después del Feng Shui, busque el puesto en el sur de Key Lento."
+          "detail": "Sigue el icono de flores en Key Lento y pide la entrega. Basta con el ramo de $5."
         },
         "necklace": {
           "title": "Comprarle un collar a Lucia",
-          "detail": "Con Jason, visita la joyería."
+          "detail": "Encarga el collar de $475 en The Siren’s Chest."
         },
         "haircut": {
           "title": "Córtate el pelo",
-          "detail": "Pasa por la barbería con Jason."
+          "detail": "En Barnacle Beauties, paga un corte de pelo o cambia la barba de Jason."
         },
         "andy-clothes": {
           "title": "Consigue la ropa de Lucia",
@@ -3924,7 +4385,7 @@
         },
         "balcony": {
           "title": "Medita con lucia",
-          "detail": "Regrese al porche por la mañana."
+          "detail": "Después de Down to Earth, habla con Lucia por la mañana en casa de Jason. Cuando mencione la meditación, síguela al balcón de las pesas y acepta la invitación."
         },
         "side-find-the-lost-drugs": {
           "title": "Encuentra las drogas perdidas",
@@ -3936,15 +4397,15 @@
         },
         "yacht-glasses": {
           "title": "Gafas para lucía",
-          "detail": "Mientras esté en el yate, hable con la pareja en la cubierta intermedia antes de partir."
+          "detail": "Mientras buscas a Mattia, acerca a Lucia a la pareja junto a la barandilla de la cubierta intermedia. Elige Inspeccionar y acepta las gafas de la mujer antes de bajar."
         },
         "clockout": {
           "title": "Reloj de salida",
-          "detail": "Prioriza la llamada y consulta el tiempo."
+          "detail": "Si Lucia llama de día después de Day Release, acepta ir a buscarla. Llega en coche al Key Lento Community Center antes de las 16:00 del juego y llévala a casa."
         },
         "bell": {
           "title": "¡Tocar el timbre!",
-          "detail": "Lee el mensaje de Cal antes de Swamped."
+          "detail": "Cuando Cal te escriba, ve al Rusty Anchor antes de reunirte con Brian. Toma algo con Cal, ofrécete a llevarlo a casa y ayúdalo a subir las escaleras."
         },
         "side-retest-freddies-defenses": {
           "title": "Vuelva a probar las defensas de Freddie",
@@ -3960,7 +4421,7 @@
         },
         "mandy": {
           "title": "caja de cigarros",
-          "detail": "Después de Pipework, busca la caja en el césped de Mandy antes de que se vayan los Keys."
+          "detail": "Comprueba si recogiste la caja de puros Macizo al salir en Pipework. Cae en la calle frente a la casa de Mandy."
         },
         "reading": {
           "title": "Lecturas de la casa",
@@ -3984,7 +4445,7 @@
         },
         "andy-jacket": {
           "title": "la chaqueta de andy",
-          "detail": "Al salir de casa, llega al coche de Andy sin que te vean. Guarda por separado antes de Tourist Trap, cuando aún puedas explorar libremente."
+          "detail": "Llama a Andy nada más salir de casa. Sigue el marcador hasta su coche sin que te vean. Si te vas con ella de esta forma, conseguirás su chaqueta."
         },
         "side-pick-up-a-gun": {
           "title": "Recoge un arma",
@@ -4008,7 +4469,7 @@
         },
         "side-behind-on-payments": {
           "title": "Atrasados en los pagos",
-          "detail": "Con Lucia, revisa el pedido adjunto al collar antes de salir del motel."
+          "detail": "Antes de Checking Out, paga la cuenta a Linda en la recepción del motel con Lucia. Si dejaste el collar en garantía, lo recuperarás."
         },
         "ambulance": {
           "title": "Cazador de ambulancias",
@@ -4040,7 +4501,7 @@
         },
         "side-missing-persons": {
           "title": "Personas Desaparecidas",
-          "detail": "Regresa solo al cobertizo frente a la tienda de Moses."
+          "detail": "Guarda en otra ranura antes de volver a la sala de trofeos frente al taller de Moses. Para recoger las gafas de Alvan, ve con ambos, controla a Jason y búscalas al terminar. Ir en solitario abre otra secuencia."
         },
         "side-manhunt-hyde-island": {
           "title": "Caza humana (Isla Hyde)",
@@ -4068,7 +4529,7 @@
         },
         "side-hit-kingpin-bowling": {
           "title": "Golpea a Kingpin Bowling",
-          "detail": "Con Lucia, sigue el orden en la bolera."
+          "detail": "Durante el encargo opcional con Lucia, busca el reloj Crowex Octane “Orca” en la mesita redonda de la oficina del lado sur de la bolera."
         },
         "side-impounded-vehicle": {
           "title": "Vehículo confiscado",
@@ -4080,19 +4541,19 @@
         },
         "vicki": {
           "title": "Carta de Vicki",
-          "detail": "Echa un vistazo al baño de la recepción del Starlet Motel."
+          "detail": "Busca a Vicki en el suelo junto al inodoro del baño detrás de la recepción del Starlet Motel."
         },
         "bryson": {
           "title": "Carta de Bryson Powers",
-          "detail": "Busque la carta en la lavandería del motel."
+          "detail": "Comprueba que recogiste a Bryson Powers encima de la lavadora de la derecha en la lavandería del motel."
         },
         "victor": {
           "title": "Carta Víctor Maravilla",
-          "detail": "Busque la carta en el refrigerador de la cocina del motel."
+          "detail": "Comprueba que recogiste a Victor Maravilla encima de la nevera de la cocina compartida del motel."
         },
         "motel-reads": {
           "title": "Lecturas y encargos del motel",
-          "detail": "Antes de usar la puerta del baño, revisa las lecturas de la habitación y los encargos pendientes en Port Gellhorn."
+          "detail": "Antes de salir, revisa Help Me, Help You, Help Me en la mesa de recepción y Children of Wizard Wang en la mesa del comedor. Salda las cuentas pendientes con Linda."
         },
         "side-join-a-street-race": {
           "title": "Únete a la carrera callejera",
@@ -4104,7 +4565,7 @@
         },
         "statue": {
           "title": "Estatua de Halifax",
-          "detail": "Conserva la estatua en la primera parte para desbloquear la continuación de Dubious Provenance. Guarda la partida antes de elegir."
+          "detail": "Acepta la tasación de Halifax en el primer encuentro. Te deja el Crowex Octane «Bobby Ambrose» (Reloj) como garantía. Si ya rechazaste la oferta, usa la llamada opcional para retomar la misión."
         },
         "side-buddy": {
           "title": "¿Compañero?",
@@ -4136,7 +4597,7 @@
         },
         "side-dunks-robbery-tips": {
           "title": "Consejos de robo de Dunk",
-          "detail": "Mira los consejos que envió Dunk a su celular."
+          "detail": "Revisa las pistas del móvil tras la llamada de Dunk. En la caravana roja con antena parabólica de Lost Vista, recoge a Swallow (Carta morada) en la estantería del salón y lee Dicked Down in Deep Space en la del dormitorio. En Scattered Pines, busca a General Surgeon (Carta rosa) junto a la radio sobre la nevera roja."
         },
         "side-maritime-disputes": {
           "title": "Disputas marítimas",
@@ -4152,7 +4613,7 @@
         },
         "side-climbing-the-cellerichain": {
           "title": "Subiendo a la Cellerichain",
-          "detail": "Espera el SMS de Andy con la dirección en Belville y haz las tres entregas con Lucia."
+          "detail": "Tras el mensaje de Andy, haz las tres entregas con Lucia. Al recoger la tercera caja en el garaje de Belville, lee Help Me Help You: The Pyramid of Success en la mesa de al lado."
         },
         "side-pay-the-cellerica-fee": {
           "title": "Pagar la tarifa Cellerica",
@@ -4288,7 +4749,7 @@
         },
         "halifax": {
           "title": "Continuación de procedencia dudosa",
-          "detail": "Si salvaste la estatua, realiza la conexión opcional y completa los siguientes trabajos antes de la huelga."
+          "detail": "Termina las partes 2 y 3 antes del golpe. Si rechazaste la primera oferta, llama a Halifax mientras siga disponible la opción."
         },
         "growler": {
           "title": "Growler Pfister rosa de Vanessa",
@@ -4296,7 +4757,7 @@
         },
         "bayside": {
           "title": "Lecturas del apartamento de Bayside",
-          "detail": "Revisa las dos lecturas del apartamento de Bayside mientras puedas entrar."
+          "detail": "Antes del golpe, revisa los dos libros del apartamento 201 de Bayside. Two Pricks in the Bush está en la mesa de cristal frente a la tele y Passion B.C. junto a la bañera."
         },
         "shayna": {
           "title": "Recoger a Shayna",
@@ -4308,15 +4769,15 @@
         },
         "felipe": {
           "title": "¡Mal conductor!",
-          "detail": "Guarda la partida antes de decidir."
+          "detail": "Antes de Power Play, busca a Felipe en el bar de Millport. Guarda la partida antes de decidir. Déjalo ir para desbloquear la misión del regalo y el Impaler."
         },
         "eddie": {
           "title": "Asiste a la fiesta de Eddie Acosta",
-          "detail": "Visita la piscina del Y Hotel. Después del SMS, ve solo a Heathcliff Heights."
+          "detail": "Tras hablar con Eddie en el bar de la piscina en Pool Day, espera su mensaje. Ve a Heathcliff Heights sin tu pareja y búscalo junto al ascensor."
         },
         "impaler": {
           "title": "Recoge el regalo de Felipe",
-          "detail": "Consulta el mensaje de Felipe y el coche en el punto indicado."
+          "detail": "Si dejaste ir a Felipe, espera su mensaje y sigue el marcador morado. Recoge el Impaler negro en el césped junto a la capilla del cementerio Lost Heaven, en Millport."
         },
         "side-drequans-gift": {
           "title": "El regalo de Dre'Quan",
@@ -4360,7 +4821,7 @@
         },
         "mattia": {
           "title": "Ruta opcional con Mattia.",
-          "detail": "En el ascensor, acepta acompañar a Mattia."
+          "detail": "Cuando aparezca la opción en el ascensor, acepta acompañar a Mattia para jugar el trayecto en coche. Si te niegas, se omite esa parte."
         },
         "end-save": {
           "title": "Guardar para opciones incompatibles",
@@ -4558,23 +5019,170 @@
           "magazine-026": "Examina Body Copy {type} en la mesa de la terraza trasera, junto a las pesas.",
           "ammu-nation-006": "Cada lectura nueva aumenta el contador de la esquina superior derecha. Revisa los 3 libros y las 2 revistas antes de ir a la tienda de Chuck."
         },
+        "1-4": {
+          "magazine-090": "Al salir del taller, ve al este hasta la tienda de la vidente. Lee Dicked Down in Deep Space {type} en la mesa del patio trasero, junto a la escalera."
+        },
+        "1-5": {
+          "waink-sculpture-022": "A pie, abre WAiNK y escanea la escultura de la ballena frente a The Wonder Whale.",
+          "hidden-package-013": "Recoge la carta azul de Wokester de The Legends of Ratface en el banco del Sand Crab Cafe, al lado de la tienda."
+        },
+        "1-7": {
+          "hidden-package-072": "Tras recoger los puros, busca en el patio trasero de Mandy un barril de plástico y una franja de tierra removida.",
+          "random-event-075": "De vuelta, pasa a pie por la casa de Shirley, la vecina de Jason, y escucha su petición."
+        },
+        "1-9": {
+          "book-swap-007": "Lee Killer Prom (Intercambio de libros) en la estantería con forma de tortuga frente a una casa en Dolphin Dr.",
+          "hidden-package-001": "Recoge la carta de Marquise Bernard, de Los Santos Panic, sobre el barril a la izquierda de la entrada de Island Dreams."
+        },
+        "1-10": {
+          "smash-n-grab-001": "Tras ordenar la casa, encarga el collar para Lucia en el mostrador de The Siren’s Chest. Reserva $475.",
+          "haircut-004": "Cambia el pelo o la barba de Jason en Barnacle Beauties. De vuelta, sigue el marcador de flores del juego y encarga un ramo a domicilio.",
+          "convenience-store-007": "Compra tres artículos con marca rosa en el Mini Mart. Lleva la bolsa a la nevera de Jason antes de cambiar de coche.",
+          "magazine-043": "Lee RX Men {type} en el revistero de la tienda 24/7 de la gasolinera de Key Lento.",
+          "bar-013": "Cuando recibas la llamada, ve al Manatee’s Rest. Pregunta al camarero «¿Andy?», sigue a Andy y guarda la ropa en el coche para recoger a Lucia.",
+          "magazine-068": "Si te faltó Off the Hook {type} en el cobertizo, busca otro ejemplar en el mismo revistero. Omítelo si ya lo leíste."
+        },
+        "1-13": {
+          "waink-landmark-028": "Escanea con WAiNK la Badger R&D Tower que está al otro lado de la calle, frente al tráiler de Donnie.",
+          "collectible-card-085": "Sube a la sala de control en lo alto de la torre. Recoge la carta de Thelma de la serie Delights junto al televisor pequeño. Revisa también la caja telefónica amarilla del balcón. Contiene una carta aleatoria."
+        },
         "1-14": {
-          "safehouse-001": "Regreso opcional al balcón después de la misión."
+          "magazine-030": "Examina The Cowboy’s Prayer Is to Die Young {type} en la oficina de la planta superior del edificio principal del puerto deportivo.",
+          "safehouse-001": "Tras la misión, habla con Lucia por la mañana y síguela hasta el balcón de las pesas. Acepta su invitación para meditar."
+        },
+        "1-15": {
+          "magazine-032": "Parada opcional en Southwind. Examina Remote Strike {type} en la mesa entre dos sillas al noreste del Tiki Bar."
+        },
+        "1-16": {
+          "easter-egg-162": "Si aún no tienes el contacto de Kirk, lee el cartel del Skunk Ape en el tablón a la derecha de la entrada del Rusty Anchor.",
+          "collectible-card-082": "Con Jason, busca la carta rosa de Amie de la serie Nine1Nine encima del inodoro del baño de hombres del Rusty Anchor."
+        },
+        "1-17": {
+          "food-and-drink-002": "Antes de reunirte con Brian, busca a Cal en la barra trasera del Rusty Anchor para iniciar Ring the Bell!",
+          "clothing-pickups-014": "Tras Ring the Bell!, espera el siguiente mensaje de Cal. Vuelve al Rusty Anchor para comprar la camiseta blanca y la gorra del bar."
+        },
+        "1-18": {
+          "clothing-077": "Recoge las gafas de Donnie en el estante junto al lavabo y al espejo redondo del baño. Llévalas puestas hasta poder guardar el conjunto en un armario.",
+          "hidden-package-138": "Tras la misión, si quieres seguir la pista de la foto, sube las escaleras del fondo del hangar SBW. Usa las cajas junto a la bandera para llegar al techo de la oficina y busca la bolsa al lado del colchón."
+        },
+        "1-19": {
+          "card-los-santos-panic-001": "Al oeste de la casa de Jason, entra en el tráiler amarillo y blanco de Peach Palm Dr. Recoge la carta de Santiago Lopez de Los Santos Panic en la mesita de noche.",
+          "magazine-058": "Parada opcional antes de Tourist Trap. Examina Passion B.C. {type} en la esquina de la barra del Tiki Touchdown, al suroeste de la casa de Jason."
         },
         "1-20": {
-          "safehouse-001": "Inspección final de la casa antes de la misión."
+          "magazine-040": "Dormitorio · revisa Ashes of Glory {type} en la cómoda junto a la cama."
         },
-        "1-21": {
-          "magazine-058": "Al salir, busca Passion B.C. {type} en la esquina del mostrador."
+        "2-3": {
+          "waink-curiosity-037": "Lee Help Me, Help You, Help Me {type} en la mesa junto a la entrada de la recepción del Starlet Motel.",
+          "card-delights-002": "Recoge a Vicki (Carta) en el suelo junto al inodoro, en el baño detrás de recepción.",
+          "card-vice-city-narcos-029": "En la lavandería del motel, recoge a Bryson Powers (Carta) encima de la lavadora de la derecha.",
+          "book-swap-009": "Lee Children of Wizard Wang {type} en la mesa del comedor del motel.",
+          "card-los-santos-corkers-033": "Recoge a Victor Maravilla (Carta) encima de la nevera de la cocina compartida del motel.",
+          "comics-008": "En la tienda Alpha, lee The Johnsons {type} en el revistero antes de pagar la compra.",
+          "magazine-077": "Lee Foiled #329 {type} en el mismo revistero de la tienda Alpha."
         },
-        "2-11": {
-          "safehouse-003": "Revise el Starlet Motel."
+        "2-4": {
+          "collectible-card-024": "En Delights, recoge a Harley (Carta) en el asiento rojo del reservado de la pared este, bajo el póster “Thirst Trap Thursdays”."
+        },
+        "2-7": {
+          "card-legends-of-ratface-003": "Solo después de la llamada de Dunk. En Lost Vista, entra en la caravana roja con antena parabólica. Busca Swallow (Carta morada) en la estantería de cintas del salón.",
+          "magazine-039": "En la misma caravana, busca Dicked Down in Deep Space {type} en la estantería del dormitorio si todavía te falta.",
+          "collectible-card-104": "En Scattered Pines, entra en la caravana del extremo izquierdo. Busca General Surgeon (Carta rosa) en la nevera roja junto a la radio."
+        },
+        "2-9": {
+          "side-mission-041": "Lee el anuncio de Kyle sobre McKittrick Farm en la pared exterior de recepción y llámalo.",
+          "side-mission-042": "Examina el cartel de desaparecidos en la oficina de Linda para guardar el número de Kelly County Tip Line.",
+          "magazine-157": "Lee Gellhorn International Raceway {type} a la izquierda del expositor bajo la tele de recepción.",
+          "magazine-156": "Lee King Gator Adventure Golf {type} en el centro del expositor bajo la tele.",
+          "magazine-155": "Lee Rodgers Ranch & Shooting Range {type} a la derecha del expositor bajo la tele.",
+          "magazine-083": "Escanea Dazzle {type} con WAiNK en el suelo junto a la silla azul de la piscina para desbloquear un peinado de Lucia."
+        },
+        "3-1": {
+          "collectible-card-023": "Visita opcional en modo libre cuando reabra Delights en Port Gellhorn. Recoge a Officer XXX — Jason (Carta) en la encimera junto a los lavabos del baño.",
+          "collectible-card-024": "Si te faltó Harley (Carta) en Girls’ Trip, recógela en el asiento rojo del reservado de la pared este cuando vuelvas a Delights."
+        },
+        "3-2": {
+          "magazine-014": "En la planta superior del Jack of Hearts, lee High Rollerz {type} en la mesa del pasillo al oeste de las cabinas de grabación.",
+          "playlist-004": "En la cabina este, usa WAiNK para escanear el póster sobre la caja. Es uno de los cuatro de la lista The Sniper of La Perle."
+        },
+        "3-3": {
+          "card-right-wing-014": "En la planta baja de Bayside, entra en la primera sala a la derecha. Recoge a Right Wing (Carta roja) en la mesita junto a los juguetes de piscina.",
+          "magazine-057": "En el apartamento 201, lee Two Pricks in the Bush {type} en la mesa de cristal frente a la tele.",
+          "magazine-056": "Cruza el dormitorio del apartamento 201 y lee Passion B.C. {type} junto a la bañera."
+        },
+        "3-8": {
+          "mural-003": "Con los murales activos, sube en el ascensor de Parlor Apartments y fotografía la estructura circular al oeste de la azotea."
+        },
+        "3-14": {
+          "mural-001": "Ocean Beach · desde la acera al noroeste del bar Effluvia, fotografía la pintura bajo el garaje al sureste. Comprueba si la foto cuenta en la colección de 1010.",
+          "mural-002": "Crosstown · sitúate en la acera al sur de la estación Mule City Line. Espera a que se detenga el tren pintado para sacar la foto.",
+          "mural-003": "Rockridge · sube a la azotea en el ascensor de Parlor Apartments. Fotografía la estructura redonda al oeste.",
+          "mural-004": "Downtown · toma el ascensor de Extraction Service. Desde la esquina noroeste de la azotea, fotografía el tejado inferior al oeste.",
+          "mural-005": "Downtown · en la azotea del Compliance Theater, sube a la antena sur. Apunta a la pintura de abajo.",
+          "vehicle-spawn-030": "Tras las cinco fotos, revisa el mensaje. Introduce 1010 en Southside Storage, en Salton. Registra el Cheetah (Coche) si quieres conservarlo."
         },
         "3-15": {
-          "magazine-109": "Busca Lethal by Design {type} en la mesa del piso de arriba."
+          "magazine-109": "Al subir para reunirte con Andrea y Karim en el almacén, lee Lethal by Design {type} en la mesa si te faltó el ejemplar de la casa de Jason."
+        },
+        "3-18": {
+          "magazine-007": "En la casa de Waning Sands, lee Endowed {type} en la estantería del salón.",
+          "luxury-watch-003": "Recoge el B&G Ark Royal Ashore (Reloj) en la cómoda frente a la cama, junto a la lámpara, antes de sacar a Nicole en brazos."
+        },
+        "3-20": {
+          "card-los-santos-pounders-004": "Antes de salir de Hamlet, recoge a Dravy Mease (Carta) en la barandilla frente a Skeeter’s."
         },
         "3-26": {
-          "safehouse-007": "Garaje Del Rio Boulevard · verifique el código en la computadora portátil del apartamento."
+          "safehouse-007": "Garaje de Del Rio Boulevard · consulta el código en el portátil de Bayside antes de salir del apartamento."
+        },
+        "4-1": {
+          "waink-sculpture-009": "A la derecha de la entrada del Y Hotel, escanea las tres estatuas de Princess Robot Bubblegum juntas con WAiNK. Si hace falta, vuelve en modo libre.",
+          "safehouse-005": "Para llegar a la suite 701, sal del ascensor en la séptima planta, gira a la izquierda y sigue hasta el final del pasillo."
+        },
+        "4-2": {
+          "magazine-142": "Lee Help Me, Help You, Help Me {type} en una mesa junto a la piscina del Y Hotel. Si ya lo leíste en el Starlet Motel, puedes saltártelo."
+        },
+        "4-3": {
+          "magazine-129": "Antes de hablar con Santino, lee Lethal by Design {type} al pie de la escalera del gimnasio del Y Hotel si aún te falta.",
+          "car-dealership-001": "En Status Auto Imports, escanea los modelos que te falten con WAiNK antes de elegir dos coches gratis, uno para Jason y otro para Lucia.",
+          "standout-vehicle-215": "De vuelta al Y Hotel, busca el Piccia Dragon Gate Furia negro y dorado junto al aparcacoches. Es un encuentro aleatorio."
+        },
+        "4-6": {
+          "magazine-010": "En la recepción de Ajax Gym, lee Body Copy {type} en el mostrador si se te pasó el ejemplar de casa de Jason."
+        },
+        "4-8": {
+          "magazine-130": "En Blood Sweat and Gear, lee Remote Strike {type} en la mesa de billar junto a las taquillas, a la entrada del Trauma Floor.",
+          "card-liberty-city-wrath-009": "En la última planta de Ajax Gym, pasa por la puerta detrás de las cintas. Recoge a Anthony Poke II (Carta) del tablón entre las dos primeras puertas del pasillo."
+        },
+        "4-9": {
+          "stunt-jump-076": "Al salir del aparcamiento Cruda, busca la rampa del salto acrobático cerca del coche del vendedor, en la azotea.",
+          "clothing-036": "En la Nola del sur de Ocean Beach, elige el maniquí con el conjunto que quieras conservar. Dre’Quan se lleva el otro."
+        },
+        "4-12": {
+          "magazine-061": "Antes de la reunión en Stockyard, lee Lights, Camera, Affirmative Action {type} en la mesa junto a los sofás de la oficina entre Lot6 y Stockyard Speedshop Rentals.",
+          "card-americas-next-top-hooker-018": "Al salir de la habitación del Velvet Palm con Jason, baja y gira dos veces a la izquierda. Recoge a Skyla (Carta) en el suelo junto a la silla de recepción antes de volver al callejón."
+        },
+        "4-13": {
+          "luxury-watch-031": "En modo libre, revisa la oficina de objetos perdidos de la zona pública del aeropuerto. Busca el B&G Ark Royal Ashore (Reloj) de cerámica negra.",
+          "card-vice-city-narcos-027": "En la terminal central, busca a Otis Adams (Carta turquesa) en la silla negra junto a la pared."
+        },
+        "4-15": {
+          "magazine-014": "Si te falta High Rollerz {type}, busca el número 37 arriba en Jack of Hearts, en el pasillo al oeste de las cabinas de grabación, antes de entrar en la oficina.",
+          "playlist-004": "Si te falta el cartel de The Sniper of La Perle, escanéalo con WAiNK sobre la caja junto al sofá claro de la cabina de grabación este."
+        },
+        "4-16": {
+          "collectible-card-063": "Opcional. Sube por la escalera exterior trasera del Vice-Dale Water Department hasta la azotea. Recoge a Tracy (Carta) en el suelo junto a la silla plegable de la primera sala."
+        },
+        "5-2": {
+          "magazine-128": "Lee Remote Strike {type} en los bancos junto a los sacos de boxeo del gimnasio si se te pasó en Ajax Gym.",
+          "magazine-116": "Si te falta Orca {type}, busca el libro sobre una mesa del ático de Giorgio.",
+          "safehouse-006": "Si se te pasó el ejemplar de Stockyard, lee Lights, Camera, Affirmative Action (Libro) en una mesa de la última planta del ático, Penthouse Level 3."
+        },
+        "5-4": {
+          "card-liberty-city-swingers-013": "Antes de embarcar, entra en el almacén de equipajes de la Terminal E. Cruza las puertas que dicen “Storage” y recoge a Ichiro Yamada (Carta) en la mesa grande de madera.",
+          "luxury-watch-022": "Antes de salir del almacén, busca el Crowex Ambassador (Reloj) en los estantes del armario a la izquierda de la entrada."
+        },
+        "5-5": {
+          "standout-vehicle-268": "Solo en la Ultimate Edition. Tras Honest Abe, elige Parking B1 en el ascensor de Pegassi Residences. Busca el Grotti Preziosa Cheetah blanco con franjas rojas junto al letrero East Tower."
         }
       },
       "itemNames": {
@@ -4585,31 +5193,31 @@
         "basketball-095": "3 — Mariana County",
         "basketball-098": "10 — Mariana County",
         "card-backyard-wrestling-008": "Backyard Wrestling: Judas Sterling",
-        "card-backyard-wrestling-010": "Backyard Wrestling: Katie K",
+        "card-backyard-wrestling-010": "Backyard Wrestling · Katie K",
         "card-backyard-wrestling-023": "Backyard Wrestling: L.Heavy (estándar)",
         "card-delights-009": "Delights: Thelma (estándar)",
         "card-ed-comics-024": "Ed Comics Universe: Diagnosis (naranja)",
         "card-legends-of-ratface-032": "The Legends of Ratface: iFred (morada)",
         "card-liberty-city-penetrators-003": "Liberty City Penetrators: Dimitri Petrov",
         "card-liberty-city-swingers-005": "Liberty City Swingers: Steven Kendricks",
-        "card-liberty-city-wrath-009": "Liberty City Wrath: Anthony Poke II",
+        "card-liberty-city-wrath-009": "Liberty City Wrath · Anthony Poke II",
         "card-liberty-city-wrath-020": "Liberty City Wrath: B'ryan Barnett (oro)",
         "card-los-santos-corkers-005": "Los Santos Corkers: Carlos Larios (oro)",
         "card-los-santos-corkers-028": "Los Santos Corkers: Anthony Herndon (plata)",
-        "card-los-santos-corkers-033": "Los Santos Corkers: Victor Maravilla (estándar)",
+        "card-los-santos-corkers-033": "Los Santos Corkers · Victor Maravilla",
         "card-los-santos-panic-003": "Los Santos Panic: Lloyd Robinson",
         "card-los-santos-panic-006": "Los Santos Panic: Oluwa Mohammed",
         "card-los-santos-panic-025": "Los Santos Panic: Jakob Markic (morada)",
-        "card-los-santos-pounders-004": "Los Santos Pounders: Dravy Mease",
+        "card-los-santos-pounders-004": "Los Santos Pounders · Dravy Mease",
         "card-los-santos-pounders-013": "Los Santos Pounders: Maximus Goldbart",
-        "card-right-wing-014": "Right Wing: America's Hero: Right Wing (roja)",
+        "card-right-wing-014": "Right Wing (roja)",
         "card-vice-city-flamingos-003": "Vice City Flamingos: Jude Flores",
         "card-vice-city-flamingos-008": "Vice City Flamingos: Sammy Woodsworth",
         "card-vice-city-flamingos-012": "Vice City Flamingos: Julian Hall",
         "card-vice-city-manatees-018": "Vice City Manatees: Tusi Taufua",
         "card-vice-city-narcos-001": "Vice City Narcos: Bryson Powers",
-        "card-vice-city-narcos-027": "Vice City Narcos: Otis Adams (verde azulado)",
-        "card-vice-city-narcos-029": "Vice City Narcos: Bryson Powers (estándar)",
+        "card-vice-city-narcos-027": "Vice City Narcos · Otis Adams",
+        "card-vice-city-narcos-029": "Vice City Narcos · Bryson Powers",
         "collectible-card-023": "Delights: Jason (estándar)",
         "collectible-card-024": "Delights: Harley (estándar)",
         "collectible-card-045": "Nine1Nine: Meghan (bronce)",
@@ -4621,7 +5229,7 @@
         "easter-egg-175": "Nota «I Knew You Would Do This» en la trastienda",
         "easter-egg-195": "Conversación tras la puerta de la consulta 03",
         "easter-egg-202": "Vídeo de BMX en el móvil junto a la piscina",
-        "hidden-package-001": "Los Santos Panic: Marquise Bernard",
+        "hidden-package-001": "Los Santos Panic · Marquise Bernard",
         "hidden-package-063": "Flamenco de cocaína",
         "hidden-package-072": "Bidón y tierra removida detrás de la casa de Mandy",
         "hidden-package-074": "Flamenco de cocaína",
@@ -4664,7 +5272,25 @@
         "waink-landmark-024": "Aqua Stadium",
         "waink-sculpture-009": "Estatua de Princess Robot Bubblegum",
         "waink-sculpture-017": "Leonida Snow",
-        "waink-sculpture-021": "Escultura en el centro de visitantes de Grassrivers"
+        "waink-sculpture-021": "Escultura en el centro de visitantes de Grassrivers",
+        "card-delights-002": "Delights · Vicki",
+        "vehicle-spawn-030": "Cheetah de 1010",
+        "magazine-014": "High Rollerz #37",
+        "magazine-030": "The Cowboy’s Prayer is to Die Young",
+        "magazine-010": "Body Copy",
+        "magazine-007": "Endowed",
+        "luxury-watch-003": "B&G Ark Royal Ashore",
+        "card-legends-of-ratface-003": "Legends of Ratface · Swallow",
+        "collectible-card-104": "General Surgeon",
+        "hidden-package-013": "Legends of Ratface · Wokester",
+        "card-americas-next-top-hooker-018": "Skyla",
+        "collectible-card-063": "Delights · Tracy",
+        "collectible-card-085": "Delights · Thelma",
+        "card-los-santos-panic-001": "Los Santos Panic · Santiago Lopez",
+        "book-swap-007": "Killer Prom · Intercambio de libros",
+        "hidden-package-138": "Escondite del hangar SBW",
+        "clothing-077": "Gafas de aviador de Donnie",
+        "luxury-watch-022": "Crowex Ambassador"
       }
     }
   },
@@ -4687,7 +5313,7 @@
     "magazine-004": ["magazine"],
     "magazine-005": ["magazine"],
     "magazine-006": ["magazine"],
-    "magazine-007": ["reading"],
+    "magazine-007": ["magazine"],
     "magazine-008": ["magazine"],
     "magazine-009": ["reading"],
     "magazine-010": ["magazine"],
@@ -4752,7 +5378,7 @@
     "magazine-069": ["book", "The Cowboy's Prayer"],
     "magazine-070": ["magazine"],
     "magazine-071": ["style"],
-    "magazine-072": ["reading"],
+    "magazine-072": ["book"],
     "magazine-073": ["tattoo", "Beached Cargo"],
     "magazine-074": ["style", "Lucia Buzz Cut"],
     "magazine-075": ["book"],
@@ -4763,7 +5389,7 @@
     "magazine-080": ["style", "Light Blonde Wavy Spikes"],
     "magazine-081": ["book"],
     "magazine-082": ["style", "Gothic Garnet"],
-    "magazine-083": ["reading"],
+    "magazine-083": ["style"],
     "magazine-084": ["magazine"],
     "magazine-085": ["style", "Floral Bun with Wavy Framing"],
     "magazine-086": ["tattooDesign"],
@@ -4857,10 +5483,12 @@
     "style-magazine-017": ["style", "Green & Red Shards Buzz Cut"],
     "style-magazine-018": ["tattoo", "Fairyland Forest Gnome"],
     "style-magazine-019": ["style", "Blonde-Brown Side Part Curtains"],
-    "style-magazine-020": ["style", "80s Pop Shimmer"]
+    "style-magazine-020": ["style", "80s Pop Shimmer"],
+    "waink-curiosity-037": ["book", "Help Me, Help You, Help Me"]
   },
   "stops": {
     "1-2": {
+      "landmark-002": "Marina de Brian · referência para a volta de hidroavião.",
       "easter-egg-001": "Easter egg opcional · Leia “HE MUST BE FOUND” na parede externa da cabana."
     },
     "1-3": {
@@ -4872,11 +5500,170 @@
       "magazine-026": "Examine Body Copy {type} na mesa da varanda dos fundos, ao lado dos pesos.",
       "ammu-nation-006": "Cada leitura nova aumenta o contador no canto superior direito. Confira os 3 livros e as 2 revistas antes de ir à loja de Chuck."
     },
-    "1-21": {
-      "magazine-058": "Ao sair, procure Passion B.C. {type} no canto do balcão."
+    "1-4": {
+      "magazine-090": "Depois da oficina, siga para leste até a loja da vidente. Leia Dicked Down in Deep Space {type} na mesa do quintal, perto da escada."
+    },
+    "1-5": {
+      "waink-sculpture-022": "A pé, abra o WAiNK e escaneie a escultura da baleia em frente à loja The Wonder Whale.",
+      "hidden-package-013": "Pegue Wokester azul (Carta de The Legends of Ratface) no banco do Sand Crab Cafe, ao lado da loja."
+    },
+    "1-7": {
+      "hidden-package-072": "Depois dos charutos, confira o quintal dos fundos de Mandy. Procure o barril de plástico e a faixa de terra remexida.",
+      "random-event-075": "Na volta, passe a pé pela casa de Shirley, vizinha de Jason, e escute o pedido dela."
+    },
+    "1-9": {
+      "book-swap-007": "Leia Killer Prom (Troca de livros) na estante em forma de tartaruga em frente a uma casa na Dolphin Dr.",
+      "hidden-package-001": "Pegue a carta de Marquise Bernard, dos Los Santos Panic, no barril à esquerda da entrada da Island Dreams."
+    },
+    "1-10": {
+      "smash-n-grab-001": "Depois de arrumar a casa, encomende o colar para Lucia no balcão da The Siren’s Chest. Reserve $475.",
+      "haircut-004": "Na Barnacle Beauties, mude o cabelo ou a barba de Jason. No caminho de volta, use o marcador de flores do jogo e peça a entrega de um buquê.",
+      "convenience-store-007": "Compre três itens com marca rosa no Mini Mart. Leve a sacola à geladeira da casa de Jason antes de trocar de carro.",
+      "magazine-043": "Na loja 24/7 do posto de Key Lento, examine RX Men {type} no revisteiro.",
+      "bar-013": "Assim que receber a ligação, vá ao Manatee’s Rest. Escolha “Andy?” com o atendente, siga Andy e guarde as roupas no carro para buscar Lucia.",
+      "magazine-068": "Se perdeu Off the Hook {type} no depósito, procure outra cópia no mesmo revisteiro. Se já leu, pode pular."
+    },
+    "1-13": {
+      "waink-landmark-028": "Do outro lado da rua do trailer de Donnie, escaneie a Badger R&D Tower com o WAiNK.",
+      "collectible-card-085": "Suba à sala de controle no alto da torre. Pegue a carta de Thelma, da série Delights, ao lado da TV pequena. Confira também a caixa telefônica amarela na varanda. A carta ali é aleatória."
+    },
+    "1-14": {
+      "magazine-030": "Examine The Cowboy’s Prayer Is to Die Young {type} no escritório do andar de cima do prédio principal da marina.",
+      "safehouse-001": "Após a missão, fale com Lucia de manhã e siga-a até a varanda dos pesos. Aceite o convite para meditar."
+    },
+    "1-15": {
+      "magazine-032": "Parada opcional em Southwind. Examine Remote Strike {type} na mesa entre duas cadeiras, a nordeste do Tiki Bar."
+    },
+    "1-16": {
+      "easter-egg-162": "Se ainda não tem o contato de Kirk, leia o cartaz do Skunk Ape no mural à direita da entrada do Rusty Anchor.",
+      "collectible-card-082": "Com Jason, procure a carta rosa de Amie, da série Nine1Nine, em cima do vaso sanitário no banheiro masculino do Rusty Anchor."
+    },
+    "1-17": {
+      "food-and-drink-002": "Antes de encontrar Brian, procure Cal junto ao bar dos fundos do Rusty Anchor para iniciar Ring the Bell!",
+      "clothing-pickups-014": "Após Ring the Bell!, aguarde outra mensagem de Cal. Volte ao Rusty Anchor para comprar a camiseta branca e o boné do bar."
+    },
+    "1-18": {
+      "clothing-077": "Pegue os óculos de Donnie na prateleira junto à pia e ao espelho redondo do banheiro. Use-os até poder salvar o visual no guarda-roupa.",
+      "hidden-package-138": "Depois da missão, se quiser seguir a foto, suba as escadas no fundo do hangar SBW. Use as caixas junto à bandeira para chegar ao teto do escritório e procure a bolsa ao lado do colchão."
+    },
+    "1-19": {
+      "card-los-santos-panic-001": "A oeste da casa de Jason, entre no trailer amarelo e branco da Peach Palm Dr. Pegue a carta de Santiago Lopez, dos Los Santos Panic, na mesa de cabeceira.",
+      "magazine-058": "Parada opcional antes de Tourist Trap. Examine Passion B.C. {type} no canto do balcão do Tiki Touchdown, a sudoeste da casa de Jason."
+    },
+    "1-20": {
+      "magazine-040": "Quarto · confira Ashes of Glory {type} na cômoda junto à cama."
+    },
+    "2-3": {
+      "waink-curiosity-037": "Leia Help Me, Help You, Help Me {type} na mesa junto à entrada da recepção do Starlet Motel.",
+      "card-delights-002": "Pegue Vicki (Carta) no chão ao lado do vaso sanitário, no banheiro atrás da recepção.",
+      "card-vice-city-narcos-029": "Na lavanderia do motel, pegue Bryson Powers (Carta) em cima da máquina de lavar da direita.",
+      "book-swap-009": "Leia Children of Wizard Wang {type} na mesa do refeitório do motel.",
+      "card-los-santos-corkers-033": "Pegue Victor Maravilla (Carta) em cima da geladeira da cozinha compartilhada do motel.",
+      "comics-008": "Na loja Alpha, leia The Johnsons {type} no expositor de revistas antes de pagar as compras.",
+      "magazine-077": "No mesmo expositor da Alpha, leia Foiled #329 {type}."
+    },
+    "2-4": {
+      "collectible-card-024": "No Delights, pegue Harley (Carta) no banco vermelho da cabine junto à parede leste, sob o pôster “Thirst Trap Thursdays”."
+    },
+    "2-7": {
+      "card-legends-of-ratface-003": "Só após o telefonema de Dunk. Em Lost Vista, entre no trailer vermelho com antena parabólica. Procure Swallow (Carta roxa) na estante de fitas da sala.",
+      "magazine-039": "No quarto do mesmo trailer, leia Dicked Down in Deep Space {type} na estante, caso ainda falte na coleção.",
+      "collectible-card-104": "Em Scattered Pines, entre no trailer da ponta esquerda. Procure General Surgeon (Carta rosa) sobre a geladeira vermelha, ao lado do rádio."
+    },
+    "2-9": {
+      "side-mission-041": "Leia o anúncio de Kyle (McKittrick Farm) na parede externa da recepção e ligue para ele.",
+      "side-mission-042": "Examine o cartaz de desaparecidos no escritório de Linda para salvar o contato da Kelly County Tip Line.",
+      "magazine-157": "Leia Gellhorn International Raceway {type} à esquerda no expositor sob a TV da recepção.",
+      "magazine-156": "Leia King Gator Adventure Golf {type} no centro do expositor sob a TV.",
+      "magazine-155": "Leia Rodgers Ranch & Shooting Range {type} à direita no expositor sob a TV.",
+      "magazine-083": "Com o WAiNK, escaneie Dazzle {type} no chão junto à cadeira azul da piscina para liberar um penteado de Lucia."
+    },
+    "3-1": {
+      "collectible-card-023": "Retorno opcional em modo livre, quando o Delights reabrir em Port Gellhorn. Pegue Officer XXX — Jason (Carta) na bancada junto às pias do banheiro.",
+      "collectible-card-024": "Se faltou Harley (Carta) em Girls’ Trip, aproveite a volta ao Delights para pegá-la no banco vermelho da cabine da parede leste."
+    },
+    "3-2": {
+      "magazine-014": "No andar de cima do Jack of Hearts, leia High Rollerz {type} na mesa do corredor a oeste das cabines de gravação.",
+      "playlist-004": "Na cabine leste, use o WAiNK para escanear o pôster sobre a caixa. É um dos quatro da playlist The Sniper of La Perle."
+    },
+    "3-3": {
+      "card-right-wing-014": "No térreo de Bayside, entre na primeira sala à direita. Pegue Right Wing (Carta vermelha) na mesinha junto aos brinquedos de piscina.",
+      "magazine-057": "No apartamento 201, leia Two Pricks in the Bush {type} na mesa de vidro em frente à TV.",
+      "magazine-056": "Atravesse o quarto do apartamento 201 e leia Passion B.C. {type} ao lado da banheira."
+    },
+    "3-8": {
+      "mural-003": "Com os murais ativos, pegue o elevador do Parlor Apartments e fotografe a estrutura circular a oeste do terraço."
+    },
+    "3-14": {
+      "mural-001": "Ocean Beach · da calçada a noroeste do bar Effluvia, fotografe a pintura sob a garagem a sudeste. Confira se a foto contou na coleção de murais de 1010.",
+      "mural-002": "Crosstown · fique na calçada ao sul da estação Mule City Line. Espere o trem pintado parar antes de tirar a foto.",
+      "mural-003": "Rockridge · suba pelo elevador do Parlor Apartments. No terraço, fotografe a estrutura redonda a oeste.",
+      "mural-004": "Downtown · pegue o elevador do Extraction Service. Do canto noroeste do terraço, fotografe o telhado mais baixo a oeste.",
+      "mural-005": "Downtown · no terraço do Compliance Theater, suba na antena do lado sul. Aponte a câmera para a pintura logo abaixo.",
+      "vehicle-spawn-030": "Depois das cinco fotos, confira a mensagem. Em Salton, use 1010 na garagem Southside Storage. Registre o Cheetah (Carro) se quiser ficar com ele."
     },
     "3-15": {
-      "magazine-109": "Procure Lethal by Design {type} na mesa do andar de cima."
+      "magazine-109": "Ao subir para encontrar Andrea e Karim no galpão, leia Lethal by Design {type} na mesa se faltou o exemplar da casa de Jason."
+    },
+    "3-18": {
+      "magazine-007": "Na casa de Waning Sands, procure Endowed {type} na estante da sala e leia a revista.",
+      "luxury-watch-003": "Pegue o B&G Ark Royal Ashore (Relógio) na cômoda em frente à cama, junto ao abajur, antes de carregar Nicole."
+    },
+    "3-20": {
+      "card-los-santos-pounders-004": "Antes de sair de Hamlet, pegue Dravy Mease (Carta) no corrimão em frente ao Skeeter’s."
+    },
+    "3-26": {
+      "safehouse-007": "Garagem de Del Rio Boulevard · confira o código no portátil em Bayside antes de sair do apartamento."
+    },
+    "4-1": {
+      "waink-sculpture-009": "À direita da entrada do Y Hotel, escaneie as três estátuas de Princess Robot Bubblegum juntas no WAiNK. Se precisar, volte em exploração livre.",
+      "safehouse-005": "Para chegar à suíte 701, saia do elevador no 7º andar, vire à esquerda e siga até o fim do corredor."
+    },
+    "4-2": {
+      "magazine-142": "Na área da piscina do Y Hotel, leia Help Me, Help You, Help Me {type} sobre uma das mesas. Se já leu no Starlet Motel, pode pular."
+    },
+    "4-3": {
+      "magazine-129": "Antes de falar com Santino, confira Lethal by Design {type} ao pé da escada da academia do Y Hotel, se ainda não leu.",
+      "car-dealership-001": "Na Status Auto Imports, escaneie os modelos novos com o WAiNK antes de escolher os dois carros grátis, um para Jason e outro para Lucia.",
+      "standout-vehicle-215": "Na volta ao Y Hotel, procure o Piccia Dragon Gate Furia preto e dourado junto ao manobrista. O encontro é aleatório."
+    },
+    "4-6": {
+      "magazine-010": "Na recepção da Ajax Gym, leia Body Copy {type} no balcão se perdeu a edição da casa de Jason."
+    },
+    "4-8": {
+      "magazine-130": "Em Blood Sweat and Gear, leia Remote Strike {type} na mesa de sinuca junto aos armários, na entrada do Trauma Floor.",
+      "card-liberty-city-wrath-009": "No último andar da Ajax Gym, passe pela porta atrás das esteiras. Pegue Anthony Poke II (Carta) no mural entre as duas primeiras portas do corredor."
+    },
+    "4-9": {
+      "stunt-jump-076": "Ao sair da garagem Cruda, procure a rampa do salto acrobático perto do carro do vendedor, na cobertura.",
+      "clothing-036": "Na Nola, ao sul de Ocean Beach, selecione no manequim o traje que quer guardar. Dre’Quan leva o outro."
+    },
+    "4-12": {
+      "magazine-061": "Antes da reunião em Stockyard, leia Lights, Camera, Affirmative Action {type} na mesa junto aos sofás do escritório entre o Lot6 e a Stockyard Speedshop Rentals.",
+      "card-americas-next-top-hooker-018": "Ao sair do quarto do Velvet Palm, desça com Jason e vire duas vezes à esquerda. Pegue Skyla (Carta) no chão junto à cadeira da recepção antes de voltar ao beco."
+    },
+    "4-13": {
+      "luxury-watch-031": "Em exploração livre no aeroporto, confira os achados e perdidos na área pública. Procure o B&G Ark Royal Ashore (Relógio) de cerâmica preta.",
+      "card-vice-city-narcos-027": "No terminal central, procure Otis Adams (Carta verde-azulada) na cadeira preta encostada na parede."
+    },
+    "4-15": {
+      "magazine-014": "Se ainda faltar High Rollerz {type}, procure a edição 37 no andar de cima do Jack of Hearts, no corredor a oeste das cabines de gravação, antes de entrar no escritório.",
+      "playlist-004": "Se ainda faltar o cartaz de The Sniper of La Perle, use o WAiNK na caixa junto ao sofá claro da cabine de gravação leste."
+    },
+    "4-16": {
+      "collectible-card-063": "Opcional. Nos fundos do Vice-Dale Water Department, suba a escada externa até o terraço. Pegue Tracy (Carta) no chão ao lado da cadeira dobrável da primeira sala."
+    },
+    "5-2": {
+      "magazine-128": "Leia Remote Strike {type} nos bancos perto dos sacos de pancadas da academia, se ainda não leu na Ajax Gym.",
+      "magazine-116": "Se ainda faltar Orca {type}, procure o livro sobre uma mesa na cobertura de Giorgio.",
+      "safehouse-006": "Se perdeu a cópia de Stockyard, leia Lights, Camera, Affirmative Action (Livro) sobre uma mesa no último andar da cobertura, Penthouse Level 3."
+    },
+    "5-4": {
+      "card-liberty-city-swingers-013": "Antes de embarcar, entre no galpão de bagagens do Terminal E. Passe pelas portas marcadas “Storage” e pegue Ichiro Yamada (Carta) na mesa grande de madeira.",
+      "luxury-watch-022": "Antes de sair do depósito, procure o Crowex Ambassador (Relógio) nas prateleiras do armário à esquerda da entrada."
+    },
+    "5-5": {
+      "standout-vehicle-268": "Só na Ultimate Edition. Após Honest Abe, escolha Parking B1 no elevador das Pegassi Residences. Procure o Grotti Preziosa Cheetah branco com faixas vermelhas junto à placa East Tower."
     }
   },
   "itemNames": {
@@ -4887,31 +5674,31 @@
     "basketball-095": "3 — Mariana County",
     "basketball-098": "10 — Mariana County",
     "card-backyard-wrestling-008": "Backyard Wrestling: Judas Sterling",
-    "card-backyard-wrestling-010": "Backyard Wrestling: Katie K",
+    "card-backyard-wrestling-010": "Backyard Wrestling · Katie K",
     "card-backyard-wrestling-023": "Backyard Wrestling: L.Heavy (padrão)",
     "card-delights-009": "Delights: Thelma (padrão)",
     "card-ed-comics-024": "Ed Comics Universe: Diagnosis (laranja)",
     "card-legends-of-ratface-032": "The Legends of Ratface: iFred (roxa)",
     "card-liberty-city-penetrators-003": "Liberty City Penetrators: Dimitri Petrov",
     "card-liberty-city-swingers-005": "Liberty City Swingers: Steven Kendricks",
-    "card-liberty-city-wrath-009": "Liberty City Wrath: Anthony Poke II",
+    "card-liberty-city-wrath-009": "Liberty City Wrath · Anthony Poke II",
     "card-liberty-city-wrath-020": "Liberty City Wrath: B'ryan Barnett (ouro)",
     "card-los-santos-corkers-005": "Los Santos Corkers: Carlos Larios (ouro)",
     "card-los-santos-corkers-028": "Los Santos Corkers: Anthony Herndon (prata)",
-    "card-los-santos-corkers-033": "Los Santos Corkers: Victor Maravilla (padrão)",
+    "card-los-santos-corkers-033": "Los Santos Corkers · Victor Maravilla",
     "card-los-santos-panic-003": "Los Santos Panic: Lloyd Robinson",
     "card-los-santos-panic-006": "Los Santos Panic: Oluwa Mohammed",
     "card-los-santos-panic-025": "Los Santos Panic: Jakob Markic (roxa)",
-    "card-los-santos-pounders-004": "Los Santos Pounders: Dravy Mease",
+    "card-los-santos-pounders-004": "Los Santos Pounders · Dravy Mease",
     "card-los-santos-pounders-013": "Los Santos Pounders: Maximus Goldbart",
-    "card-right-wing-014": "Right Wing: America's Hero: Right Wing (vermelha)",
+    "card-right-wing-014": "Right Wing (vermelha)",
     "card-vice-city-flamingos-003": "Vice City Flamingos: Jude Flores",
     "card-vice-city-flamingos-008": "Vice City Flamingos: Sammy Woodsworth",
     "card-vice-city-flamingos-012": "Vice City Flamingos: Julian Hall",
     "card-vice-city-manatees-018": "Vice City Manatees: Tusi Taufua",
     "card-vice-city-narcos-001": "Vice City Narcos: Bryson Powers",
-    "card-vice-city-narcos-027": "Vice City Narcos: Otis Adams (verde-azulada)",
-    "card-vice-city-narcos-029": "Vice City Narcos: Bryson Powers (padrão)",
+    "card-vice-city-narcos-027": "Vice City Narcos · Otis Adams",
+    "card-vice-city-narcos-029": "Vice City Narcos · Bryson Powers",
     "collectible-card-023": "Delights: Jason (padrão)",
     "collectible-card-024": "Delights: Harley (padrão)",
     "collectible-card-045": "Nine1Nine: Meghan (bronze)",
@@ -4923,7 +5710,7 @@
     "easter-egg-175": "Bilhete “I Knew You Would Do This” na sala dos fundos",
     "easter-egg-195": "Conversa atrás da porta do consultório 03",
     "easter-egg-202": "Vídeo de BMX no celular perto da piscina",
-    "hidden-package-001": "Los Santos Panic: Marquise Bernard",
+    "hidden-package-001": "Los Santos Panic · Marquise Bernard",
     "hidden-package-063": "Flamingo de cocaína",
     "hidden-package-072": "Tonel e terra remexida atrás da casa de Mandy",
     "hidden-package-074": "Flamingo de cocaína",
@@ -4966,6 +5753,30 @@
     "waink-landmark-024": "Aqua Stadium",
     "waink-sculpture-009": "Estátua de Princess Robot Bubblegum",
     "waink-sculpture-017": "Leonida Snow",
-    "waink-sculpture-021": "Escultura no centro de visitantes de Grassrivers"
-  }
+    "waink-sculpture-021": "Escultura no centro de visitantes de Grassrivers",
+    "card-delights-002": "Delights · Vicki",
+    "vehicle-spawn-030": "Cheetah de 1010",
+    "magazine-014": "High Rollerz #37",
+    "magazine-030": "The Cowboy’s Prayer is to Die Young",
+    "magazine-010": "Body Copy",
+    "magazine-007": "Endowed",
+    "luxury-watch-003": "B&G Ark Royal Ashore",
+    "card-legends-of-ratface-003": "Legends of Ratface · Swallow",
+    "collectible-card-104": "General Surgeon",
+    "hidden-package-013": "Legends of Ratface · Wokester",
+    "card-americas-next-top-hooker-018": "Skyla",
+    "collectible-card-063": "Delights · Tracy",
+    "collectible-card-085": "Delights · Thelma",
+    "card-los-santos-panic-001": "Los Santos Panic · Santiago Lopez",
+    "book-swap-007": "Killer Prom · Troca de livros",
+    "hidden-package-138": "Esconderijo no hangar SBW",
+    "clothing-077": "Óculos de aviador de Donnie",
+    "luxury-watch-022": "Crowex Ambassador"
+  },
+  "visitAliases": {
+    "card-vice-city-narcos-001": "card-vice-city-narcos-029",
+    "collectible-card-092": "card-los-santos-corkers-033",
+    "card-right-wing-035": "card-right-wing-014"
+  },
+  "layerOverrides": { "waink-curiosity-037": "magazine" }
 }

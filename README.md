@@ -42,6 +42,8 @@ These unofficial checklists draw on our local playthrough notes. The following e
 
 The Gear Up checklist uses the [GamesRadar+ walkthrough](https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/4/), [Jason’s house reading guide](https://gta6-japan.com/en/guides/jason-house-five-books-chapter-one/) and [Vice Keys fishing guide](https://getvicekeys.com/guides/gta-6-off-the-hook-magazine-fishing-spots).
 
+See the [GTA VI route review](ROUTE-REVIEW.md) for coverage, per-chapter references and the command to check a new atlas. The expandable sections contain gameplay spoilers.
+
 ## Using the campaign view
 
 On phones, drag the handle or tap it to adjust the panel. The map button in the top right expands or restores the atlas. On larger screens the guide sits beside the map. Use the target button to return to the objective.
@@ -55,6 +57,8 @@ On phones, drag the handle or tap it to adjust the panel. The map button in the 
 ## Campaign maps
 
 A step can define a complete `route` as an ordered array of `{ id, point }` objects. Use the atlas visit ID for each stop and supply its coordinates as `[x, y]` for offline use. Add a label under `stops[stepId][id]` in each language. A complete route takes precedence over the hosted list and nearby suggestions. The map uses live coordinates when available. Keeping visit IDs stable preserves checked stops when a route changes.
+
+Use `route: []` to suppress nearby stops during a restricted sequence. A route entry may use `from` to reuse an earlier step’s instructions for the same ID, `separate: true` for a different activity at a previously visited location, or `ultimate: true` for an edition-specific stop. A task’s optional `visits` array displays a count of related visits. Players still confirm the task themselves. A step’s localized `note` appears above the first stop. In Leonida, numbers show stop order and amber exclamation marks identify checklist tasks. The chapter step number resets when a new chapter begins. The header tracks overall progress.
 
 The public chart plots the current reference, a straight line from the previous stop and numbered side stops when coordinates are available. Use the destination selector for overlapping markers. Drag to pan, pinch to zoom, or use the zoom buttons and arrow keys. Coordinates use separate atlas units for each game. A reference is not a verified mission trigger. The opening Dawnwalker markers fall on the atlas margin.
 

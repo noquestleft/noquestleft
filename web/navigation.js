@@ -28,7 +28,6 @@ function navigation(game, key, redraw, deck) {
     hit = [],
     selected = [],
     stops = [],
-    near = [],
     icons = {},
     lookup = new Map(),
     groups = new Map(),
@@ -320,46 +319,35 @@ function navigation(game, key, redraw, deck) {
     loadLayer();
   }
   function loadStops() {
-    // A complete guide route also works without the atlas or with an older layer.
-    const route =
-      current.route ??
-      (data?.guide?.[current.id]?.stops || []).map(([id, title]) => ({
-        id,
-        title,
-      }));
-    const used = new Set(route.map(({ id }) => id));
-    const dist = (r) =>
-      Math.hypot(current.point[0] - r[3], current.point[1] - r[4]);
-    const sorted = (rows) => rows.slice().sort((a, b) => dist(a) - dist(b));
-    shrine =
-      dw && !current.margin ? sorted(groups.get("shrines") || [])[0] : null;
-    near =
-      dw ||
-      current.route ||
-      route.length >= 4 ||
-      current.precision === "area" ||
-      current.id === "1-1"
-        ? []
-        : sorted(
-            data?.near
-              .flatMap((k) => groups.get(k) || [])
-              .filter((r) => !used.has(r[0]) && dist(r) <= 135) || [],
-          ).slice(0, 3);
-    stops = [...route, ...near.map(([id]) => ({ id }))].flatMap(
-      ({ id, title, point }) => {
-        const row = lookup.get(id);
-        const instruction = game.stopLabels?.[current.id]?.[id] ?? title;
-        if (!row && (!point || !instruction)) return [];
-        return [
-          {
-            id: "stop-" + current.id + "-" + id,
-            visit: id,
-            title: describe(row ?? [id], instruction),
-            point: row ? row.slice(3, 5) : point,
-          },
-        ];
-      },
+    if (dw && !current.margin) {
+      const dist = (r) =>
+        Math.hypot(current.point[0] - r[3], current.point[1] - r[4]);
+      shrine = groups
+        .get("shrines")
+        ?.slice()
+        .sort((a, b) => dist(a) - dist(b))[0];
+    } else shrine = null;
+    const route = Companion.guideStops(
+      game,
+      current,
+      data?.guide?.[current.id]?.stops,
+      !dw && !current.route
+        ? data?.near?.flatMap((k) => groups.get(k) || [])
+        : [],
     );
+    stops = route.flatMap(({ id, visit, instruction, point, nearby }) => {
+      const row = lookup.get(id);
+      if (!row && (!point || !instruction)) return [];
+      return [
+        {
+          id: "stop-" + current.id + "-" + id,
+          visit,
+          nearby,
+          title: describe(row ?? [id], instruction),
+          point: row ? row.slice(3, 5) : point,
+        },
+      ];
+    });
     el("stops").replaceChildren();
     for (const [i, p] of stops.entries()) {
       const div = document.createElement("div"),
@@ -502,7 +490,7 @@ function navigation(game, key, redraw, deck) {
       ) ||
       placed.some((p) => Math.hypot(x - p.x, y - p.y) < 34);
     for (const i of order) {
-      if (i !== chosen && scale < 0.05) continue;
+      if (i !== chosen && scale < 0.05 && !points[i].visit) continue;
       const [a, b] = targets[i];
       let x = a,
         y = b;
@@ -543,19 +531,25 @@ function navigation(game, key, redraw, deck) {
         ctx.stroke();
       } else {
         dot(x, y, 16, "#15272e");
-        dot(
-          x,
-          y,
-          14,
-          i === 0 ? "#ff91bd" : visited.has(p.visit) ? "#65847a" : "#a2f0cc",
-        );
+        const color = !i
+          ? "#ff91bd"
+          : !p.visit
+            ? "#ffce86"
+            : visited.has(p.visit)
+              ? "#65847a"
+              : "#a2f0cc";
+        dot(x, y, 14, color);
         if (!i) {
           if (data) glyph("mission", x, y, 10);
           else label("◆", x, y + 4);
         } else {
           ctx.fillStyle = "#102428";
           ctx.font = "bold 14px system-ui";
-          ctx.fillText(visited.has(p.visit) ? "✓" : String(i), x, y + 5);
+          ctx.fillText(
+            !p.visit ? "!" : visited.has(p.visit) ? "✓" : String(i),
+            x,
+            y + 5,
+          );
         }
       }
       hit.push({ x, y: dw ? y - 18 : y, i });
@@ -581,6 +575,8 @@ function navigation(game, key, redraw, deck) {
       data = pack;
       const clues = new Set(game.clues);
       for (const r of data.rows) {
+        if (game.visitAliases?.[r[0]]) continue;
+        if (game.layerOverrides?.[r[0]]) r[1] = game.layerOverrides[r[0]];
         if (r[1] === "easteregg" && clues.has(r[0])) r[1] = "clue";
         lookup.set(r[0], r);
         if (!groups.has(r[1])) groups.set(r[1], []);
@@ -1036,7 +1032,7 @@ function navigation(game, key, redraw, deck) {
   let ready = false;
   return (index, active, checked, copy, visits, visit) => {
     checkedStory = checked;
-    visited = new Set(visits);
+    visited = Companion.guideVisits(game, visits);
     onVisit = visit;
     el("expand").setAttribute("aria-label", copy.expandMap);
     t = copy;
@@ -1070,13 +1066,19 @@ function navigation(game, key, redraw, deck) {
         (r) =>
           r.point &&
           !checked.includes(r.id) &&
+          (r.requires || []).every((id) => checked.includes(id)) &&
           !stops.some((p) => String(p.point) === String(r.point)),
       ),
     ];
     el("targets").replaceChildren(
       ...points.map(
         (p, i) =>
-          new Option((i ? i : "◆") + " · " + (i ? p.title : step.place), i),
+          new Option(
+            (!i ? "◆" : p.visit || dw ? i : "!") +
+              " · " +
+              (i ? p.title : step.place),
+            i,
+          ),
       ),
     );
     el("targets").disabled = points.length === 1;
