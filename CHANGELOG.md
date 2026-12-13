@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added 11 GTA VI stops and a separate optional detour list with blue map pins, translated directions and its own counter. Standard includes 49 detours and Ultimate includes 51. Existing saves and chapter requirements carry over.
+- Documented 113 point-by-point decisions and updated the route audit to flag new candidates and detect moved pins.
+
 - Reviewed the 91 GTA VI guide steps. Added localized stops, earlier warnings and return visits for time-sensitive items across all five chapters. Corrected a chapter 3 choice that could cost players a watch.
 - Added visit counts to home checklists, merged duplicate pins for three cards and separated numbered route stops from checklist tasks. Chapter numbering now matches the chapter log.
 - Added the [route review and source notes](ROUTE-REVIEW.md) and a reusable map audit command.

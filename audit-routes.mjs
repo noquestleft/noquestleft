@@ -7,6 +7,9 @@ if (!file) throw Error("Pass the path to a Leonida layers.json file.");
 const guide = JSON.parse(
   readFileSync(new URL("./web/leonida.json", import.meta.url)),
 );
+const { decisions } = JSON.parse(
+  readFileSync(new URL("./route-decisions.json", import.meta.url)),
+);
 const atlas = JSON.parse(readFileSync(file));
 const rows = new Map(atlas.rows.map((row) => [row[0], row]));
 assert.equal(rows.size, atlas.rows.length, "Duplicate atlas IDs");
@@ -28,12 +31,14 @@ const edition = process.argv.includes("--ultimate")
 const game = { ...guide, ...engine.localizedGuide(guide, "en"), id: edition };
 const across = new Set();
 const steps = game.steps.map((step) => {
-  const scheduled = engine.guideStops(
+  const route = engine.guideStops(
     game,
     step,
     atlas.guide?.[step.id]?.stops,
     nearby,
   );
+  const detours = engine.guideDetours(game, step);
+  const scheduled = [...route, ...detours];
   const ids = scheduled.map((r) => r.id);
   assert.equal(ids.length, new Set(ids).size, step.id);
   for (const stop of scheduled) {
@@ -46,8 +51,8 @@ const steps = game.steps.map((step) => {
       across.add(stop.id);
     }
   }
-  // Search each confirmed stop as well as the mission origin. Proximity alone
-  // says nothing about building access, floor or story timing.
+  // Search from the mission origin, confirmed stops and optional detours.
+  // Proximity alone says nothing about access, floor or story timing.
   const anchors = [
     ...(step.precision === "place" ? [step.point] : []),
     ...scheduled.filter((r) => r.point).map((r) => r.point),
@@ -64,23 +69,43 @@ const steps = game.steps.map((step) => {
     step: step.id,
     chapter: step.chapter,
     precision: step.precision,
-    stops: scheduled.filter((r) => !r.nearby).map((r) => r.id),
-    nearby: scheduled.filter((r) => r.nearby).map((r) => r.id),
+    stops: route.filter((r) => !r.nearby).map((r) => r.id),
+    detours: detours.map((r) => r.id),
+    nearby: route.filter((r) => r.nearby).map((r) => r.id),
     note: !!step.note,
     review: review.sort((a, b) => a.distance - b.distance),
   };
 });
+for (const [id, decision] of Object.entries(decisions)) {
+  const row = rows.get(id);
+  assert.ok(row, id + " decision missing from atlas");
+  assert.deepEqual(row.slice(3, 5), decision.point, id + " decision moved");
+  if (decision.step === null || (decision.ultimate && edition === "leonida"))
+    continue;
+  const step = steps.find((s) => s.step === decision.step);
+  assert.ok(
+    step && (step.stops.includes(id) || step.detours.includes(id)),
+    decision.step + " / " + id + " decision missing from route or detours",
+  );
+}
+const remaining = new Set(
+  steps
+    .flatMap((s) => s.review.map((r) => r.id))
+    .filter((id) => !across.has(id)),
+);
+const unreviewedIds = [...remaining].filter(
+  (id) => !Object.hasOwn(decisions, id),
+);
 const summary = {
   edition,
   steps: steps.length,
   withRoutes: steps.filter((s) => s.stops.length).length,
   stops: steps.flatMap((s) => s.stops).length,
+  withDetours: steps.filter((s) => s.detours.length).length,
+  detours: steps.flatMap((s) => s.detours).length,
   distinctPins: across.size,
   withNotes: steps.filter((s) => s.note).length,
-  remainingCandidates: new Set(
-    steps
-      .flatMap((s) => s.review.map((r) => r.id))
-      .filter((id) => !across.has(id)),
-  ).size,
+  remainingCandidates: remaining.size,
+  unreviewed: unreviewedIds.length,
 };
-console.log(JSON.stringify({ summary, steps }, null, 2));
+console.log(JSON.stringify({ summary, unreviewedIds, steps }, null, 2));

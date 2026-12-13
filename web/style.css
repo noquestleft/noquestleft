@@ -468,20 +468,20 @@ aside a {
   color: var(--mint);
 }
 #pinList,
-#stops {
+:is(#stops, #detours) {
   font-size: 14px;
   max-height: 220px;
   overflow: auto;
 }
 #pinList label,
-#stops div {
+:is(#stops, #detours) div {
   display: flex;
   align-items: center;
   gap: 10px;
   padding: 5px;
   border-bottom: 1px solid var(--line);
 }
-#stops button {
+:is(#stops, #detours) button {
   text-align: left;
   font-weight: 500;
   padding: 5px 0;
@@ -1336,15 +1336,15 @@ body.guiding {
 #actions #review:not([hidden]) ~ #advance {
   display: none;
 }
-#sheetBody #stops,
+#sheetBody :is(#stops, #detours),
 #sheetBody #pinList {
   max-height: none;
   overflow: visible;
 }
-#sheetBody #stops div {
+#sheetBody :is(#stops, #detours) div {
   padding: 5px 0;
 }
-#sheetBody #stops button {
+#sheetBody :is(#stops, #detours) button {
   line-height: 1.45;
 }
 #sheetBody #tasks:not(:empty),
@@ -1613,16 +1613,20 @@ body.guiding {
     padding: 5px;
   }
 }
-#routeDetails {
+:is(#routeDetails, #detourDetails) {
   margin: 12px 0;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
-#routeDetails summary {
+:is(#routeDetails, #detourDetails) summary {
   cursor: pointer;
   padding: 13px 0;
   color: var(--mint);
   font: 600 14px system-ui;
+}
+#detourDetails summary,
+#sheetBody #detours button {
+  color: #afceff;
 }
 #sheetBody #focusDetail h2 {
   font-size: 20px;

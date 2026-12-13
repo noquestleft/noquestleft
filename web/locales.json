@@ -272,6 +272,7 @@
       "noLayers": "Map layers are unavailable. The guide still works.",
       "foundOnly": "Hide visited",
       "atlasHint": "Browsing the full atlas may reveal locations ahead.",
+      "detours": "Optional detours",
       "routeStops": "Route stops"
     },
     "itemTypes": {
@@ -570,6 +571,7 @@
       "noLayers": "Camadas indisponíveis. Você pode continuar pelo roteiro.",
       "foundOnly": "Ocultar visitados",
       "atlasHint": "Explorar o mapa completo pode revelar locais futuros.",
+      "detours": "Desvios opcionais",
       "routeStops": "Paradas da rota"
     },
     "itemTypes": {
@@ -868,6 +870,7 @@
       "noLayers": "Capas no disponibles. Puedes seguir usando la guía.",
       "foundOnly": "Ocultar visitados",
       "atlasHint": "Explorar el mapa completo puede revelar lugares futuros.",
+      "detours": "Desvíos opcionales",
       "routeStops": "Paradas de la ruta"
     },
     "itemTypes": {

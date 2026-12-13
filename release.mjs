@@ -6,6 +6,7 @@ const files = [
   "README.md",
   "ROUTE-REVIEW.md",
   "audit-routes.mjs",
+  "route-decisions.json",
   "llms.txt",
   "LICENSE",
   "core.js",

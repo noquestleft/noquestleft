@@ -106,6 +106,13 @@ function guideDeck(game) {
   routeDetails.id = "routeDetails";
   el("stops").before(routeDetails);
   routeDetails.append(routeSummary, el("stops"));
+  const detourDetails = node("details"),
+    detourSummary = node("summary"),
+    detours = node("div");
+  detourDetails.id = "detourDetails";
+  detours.id = "detours";
+  detourDetails.append(detourSummary, detours);
+  routeDetails.after(detourDetails);
   const compactLanguage = matchMedia("(max-width:900px)");
   const languages = Array.from(el("language").options, (o) => o.text);
   function languageLabels() {
@@ -199,7 +206,7 @@ function guideDeck(game) {
     )
       map.selectMode("near");
     mode = name;
-    routeDetails.open = name === "missions";
+    routeDetails.open = detourDetails.open = name === "missions";
     size(depth ?? (name === "map" ? 1 : 2));
     render();
     body.scrollTop = 0;
@@ -391,7 +398,15 @@ function guideDeck(game) {
     el("review").hidden = !pending.length;
     el("review").textContent = m.review + " · " + pending.length;
     el("advance").hidden = done;
-    const route = map.points.filter((p) => p.visit);
+    const route = map.points.filter((p) => p.visit && !p.detour);
+    const extras = map.points.filter((p) => p.detour);
+    detourDetails.hidden = !extras.length;
+    detourSummary.textContent =
+      m.detours +
+      " · " +
+      extras.filter((p) => map.visited.has(p.visit)).length +
+      " / " +
+      extras.length;
     const upcoming = route.find((p) => !map.visited.has(p.visit));
     next.hidden = !upcoming || !reading;
     routeDetails.hidden = !route.length;
@@ -401,7 +416,7 @@ function guideDeck(game) {
       route.filter((p) => map.visited.has(p.visit)).length +
       " / " +
       route.length;
-    if (mode === "missions") routeDetails.open = true;
+    if (mode === "missions") routeDetails.open = detourDetails.open = true;
     el("grip").hidden = done;
     el("findPlace").disabled = !map.ready;
     if (upcoming) {
@@ -429,9 +444,12 @@ function guideDeck(game) {
         ? m.places
         : !focus
           ? current.place
-          : p.visit || game === "vale"
-            ? m.stop + " " + focus + " · " + current.title
-            : "! · " + (p.deadline === current.id ? t[p.timing] : t.suggested);
+          : p.detour
+            ? m.detours + " · +" + p.detour + " · " + current.title
+            : p.visit || game === "vale"
+              ? m.stop + " " + focus + " · " + current.title
+              : "! · " +
+                (p.deadline === current.id ? t[p.timing] : t.suggested);
       if (p) {
         el("focusDetail").append(node("h2", p.title));
         if (!p.visit && p.detail) el("focusDetail").append(node("p", p.detail));
@@ -443,7 +461,10 @@ function guideDeck(game) {
             map.toggle(p.visit);
             if (!checked && map.visited.has(p.visit)) {
               const i = map.points.findIndex(
-                (r) => r.visit && !map.visited.has(r.visit),
+                (r) =>
+                  r.visit &&
+                  Boolean(r.detour) === Boolean(p.detour) &&
+                  !map.visited.has(r.visit),
               );
               if (i > 0) {
                 map.locate(i);
@@ -527,7 +548,7 @@ function guideDeck(game) {
         el("dock").hidden = false;
         size(1);
         body.scrollTop = 0;
-        routeDetails.open = false;
+        routeDetails.open = detourDetails.open = false;
         previous = state.cursor;
       }
     },

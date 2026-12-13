@@ -137,9 +137,8 @@
     );
   }
 
-  function guideStops(game, step, atlas = [], candidates = []) {
-    const route = step.route ?? atlas.map(([id, title]) => ({ id, title }));
-    const result = route
+  function routeEntries(game, step, route) {
+    return route
       .filter((r) => !r.ultimate || game.id.endsWith("-ultimate"))
       .map(({ id, point, from, title, separate }) => ({
         id,
@@ -147,6 +146,21 @@
         visit: separate ? "stop-" + step.id + "-" + id : id,
         instruction: game.stopLabels?.[from ?? step.id]?.[id] ?? title,
       }));
+  }
+
+  // Optional trips share visits with the atlas but never change the main route.
+  function guideDetours(game, step) {
+    return routeEntries(game, step, step.detours ?? []);
+  }
+
+  function guideStops(game, step, atlas = [], candidates = []) {
+    const excluded = new Set(step.detours?.map((row) => row.id));
+    const route =
+      step.route ??
+      atlas
+        .filter(([id]) => !excluded.has(id))
+        .map(([id, title]) => ({ id, title }));
+    const result = routeEntries(game, step, route);
     if (
       step.route ||
       game.id === "vale" ||
@@ -161,7 +175,10 @@
     const near = candidates
       .filter(
         (r) =>
-          !used.has(r[0]) && !game.visitAliases?.[r[0]] && distance(r) <= 135,
+          !excluded.has(r[0]) &&
+          !used.has(r[0]) &&
+          !game.visitAliases?.[r[0]] &&
+          distance(r) <= 135,
       )
       .sort((a, b) => distance(a) - distance(b))
       .slice(0, 3);
@@ -233,6 +250,7 @@
     validateSave,
     guideVisits,
     guideStops,
+    guideDetours,
     itemLabel,
     localizedGuide,
     review,

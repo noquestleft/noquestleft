@@ -1,4 +1,5 @@
 import { test } from "node:test";
+import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { serve } from "./server.mjs";
 import { Writable } from "node:stream";
@@ -409,7 +410,7 @@ test("Translate all guide steps, tasks, stops and mysteries without changing pro
         }
       }
       if (name === "leonida" && lang !== "pt-BR") {
-        assert.equal(Object.keys(stopLabels["1-3"]).length, 7);
+        assert.equal(Object.keys(stopLabels["1-3"]).length, 10);
         assert.deepEqual(Object.keys(stopLabels), Object.keys(g.stops));
         for (const [key, labels] of Object.entries(stopLabels))
           assert.deepEqual(Object.keys(labels), Object.keys(g.stops[key]));
@@ -846,4 +847,155 @@ test("An older atlas cannot override a route or reintroduce stops during a locke
     engine.guideStops({ id: "vale" }, { id: "sample" }, [], candidates),
     [],
   );
+});
+
+test("Every reviewed atlas entry has a decision, a source and the correct localized destination", async () => {
+  const { decisions } = JSON.parse(
+    readFileSync(new URL("./route-decisions.json", import.meta.url)),
+  );
+  const source = JSON.parse((await get("/leonida.json")).body);
+  const locales = JSON.parse((await get("/locales.json")).body);
+  const rows = Object.entries(decisions);
+  const original = rows.filter(([, r]) => r.n <= 92);
+  assert.deepEqual(
+    original.map(([, r]) => r.n).sort((a, b) => a - b),
+    Array.from({ length: 92 }, (_, i) => i + 1),
+  );
+  assert.equal(new Set(rows.map(([, r]) => r.n)).size, rows.length);
+  assert.equal(original.filter(([, r]) => r.kind === "stop").length, 10);
+  assert.equal(
+    original.filter(([, r]) => r.step && r.kind !== "stop").length,
+    42,
+  );
+  for (const [id, r] of rows) {
+    assert.ok(
+      r.reason &&
+        r.sources.length &&
+        r.sources.every((url) => new URL(url).protocol === "https:"),
+      id,
+    );
+    assert.ok(
+      [
+        "stop",
+        "optional",
+        "later",
+        "secret",
+        "map",
+        "random",
+        "unconfirmed",
+        "duplicate",
+      ].includes(r.kind),
+      id,
+    );
+    if (["random", "unconfirmed", "duplicate", "map"].includes(r.kind))
+      assert.equal(r.step, null, id);
+  }
+  for (const lang of ["pt-BR", "en", "es"])
+    for (const edition of ["leonida", "leonida-ultimate"]) {
+      const t = locales[lang];
+      const game = {
+        ...source,
+        ...engine.localizedGuide(source, lang),
+        id: edition,
+      };
+      const routed = new Set();
+      assert.ok(t.mobile.detours);
+      for (const step of game.steps) {
+        const main = engine.guideStops(game, step);
+        const extras = engine.guideDetours(game, step);
+        const all = [...main, ...extras];
+        assert.equal(new Set(all.map((r) => r.id)).size, all.length, step.id);
+        for (const row of all) {
+          const r = decisions[row.id];
+          if (!r) continue;
+          assert.equal(r.step, step.id, row.id);
+          assert.equal(main.includes(row), r.kind === "stop", row.id);
+          assert.deepEqual(row.point, r.point, row.id);
+          assert.ok(row.instruction, row.id);
+          const label = engine.itemLabel(game, t, [row.id], row.instruction);
+          assert.doesNotMatch(label, /\{type\}|undefined/);
+          if (game.items[row.id])
+            assert.ok(
+              label.includes("(" + t.itemTypes[game.items[row.id][0]] + ")"),
+              row.id,
+            );
+          routed.add(row.id);
+        }
+      }
+      for (const [id, r] of rows) {
+        assert.ok(game.itemNames[id], lang + " / " + id);
+        assert.equal(
+          routed.has(id),
+          Boolean(r.step) && (!r.ultimate || edition === "leonida-ultimate"),
+          id,
+        );
+      }
+    }
+});
+
+test("Detours keep their own progress, respect editions and stay out of restricted missions", async () => {
+  const g = JSON.parse((await get("/leonida.json")).body);
+  const extras = (id, game = g) =>
+    engine
+      .guideDetours(
+        game,
+        game.steps.find((s) => s.id === id),
+      )
+      .map((r) => r.visit);
+  const gear = extras("1-3");
+  assert.deepEqual(gear, [
+    "basketball-092",
+    "easter-egg-030",
+    "easter-egg-132",
+  ]);
+  const save = {
+    campaign: g.id,
+    version: 1,
+    cursor: 2,
+    checked: ["cash-trailer"],
+    visits: ["magazine-045", "magazine-041", gear[0]],
+  };
+  const restored = engine.validateSave(
+    structuredClone(save),
+    g.id,
+    g.steps,
+    true,
+  );
+  assert.deepEqual(restored, save);
+  const visited = engine.guideVisits(g, restored.visits);
+  assert.equal(
+    engine.guideStops(g, g.steps[2]).filter((r) => visited.has(r.visit)).length,
+    2,
+  );
+  assert.equal(gear.filter((id) => visited.has(id)).length, 1);
+  assert.deepEqual(engine.review(g.steps, 2, restored.checked).pending, []);
+  assert.ok(
+    engine
+      .review(g.steps, 10, restored.checked)
+      .pending.some((t) => t.id === "repairs"),
+  );
+  assert.ok(extras("3-10").includes("hidden-package-124"));
+  assert.ok(extras("4-24").includes("waink-landmark-024"));
+  for (const id of ["1-21", "4-25", "5-7"]) assert.deepEqual(extras(id), []);
+  const ultimate = { ...g, id: "leonida-ultimate" };
+  for (const id of ["wyman-car-003", "wyman-car-005"]) {
+    assert.ok(!extras("2-9").includes(id));
+    assert.ok(extras("2-9", ultimate).includes(id));
+  }
+  const step = {
+    id: "sample",
+    point: [1, 1],
+    detours: [{ id: "optional", point: [1, 2], ultimate: true }],
+  };
+  for (const game of [g, ultimate]) {
+    assert.deepEqual(
+      engine.guideStops(
+        game,
+        step,
+        [["optional", "old"]],
+        [["optional", "card", "old", 1, 2]],
+      ),
+      [],
+    );
+  }
 });

@@ -90,7 +90,7 @@ function navigation(game, key, redraw, deck) {
     el("modes").hidden = false;
     el("mysteryBox").hidden = !active;
     el("targets").hidden = active;
-    el("stops").hidden = active;
+    el("stops").hidden = el("detours").hidden = active;
     for (const k of ["easteregg", "clue", "mystery"]) {
       const b = el(k + "Mode");
       b.textContent = t[k + "Tab"];
@@ -335,20 +335,28 @@ function navigation(game, key, redraw, deck) {
         ? data?.near?.flatMap((k) => groups.get(k) || [])
         : [],
     );
-    stops = route.flatMap(({ id, visit, instruction, point, nearby }) => {
-      const row = lookup.get(id);
-      if (!row && (!point || !instruction)) return [];
-      return [
-        {
-          id: "stop-" + current.id + "-" + id,
-          visit,
-          nearby,
-          title: describe(row ?? [id], instruction),
-          point: row ? row.slice(3, 5) : point,
-        },
-      ];
-    });
+    const detours = Companion.guideDetours(game, current).map((r, i) => ({
+      ...r,
+      detour: i + 1,
+    }));
+    stops = [...route, ...detours].flatMap(
+      ({ id, visit, instruction, point, nearby, detour }) => {
+        const row = lookup.get(id);
+        if (!row && (!point || !instruction)) return [];
+        return [
+          {
+            id: "stop-" + current.id + "-" + id,
+            visit,
+            nearby,
+            detour,
+            title: describe(row ?? [id], instruction),
+            point: row ? row.slice(3, 5) : point,
+          },
+        ];
+      },
+    );
     el("stops").replaceChildren();
+    el("detours").replaceChildren();
     for (const [i, p] of stops.entries()) {
       const div = document.createElement("div"),
         box = document.createElement("input"),
@@ -357,13 +365,14 @@ function navigation(game, key, redraw, deck) {
       box.checked = visited.has(p.visit);
       box.setAttribute("aria-label", p.title);
       box.onchange = () => toggle(p.visit);
-      button.textContent = i + 1 + " · " + p.title;
+      button.textContent =
+        (p.detour ? "+" + p.detour : i + 1) + " · " + p.title;
       button.onclick = () => {
         locate(i + 1);
         deck.pin(i + 1);
       };
       div.append(box, button);
-      el("stops").append(div);
+      el(p.detour ? "detours" : "stops").append(div);
     }
   }
   function glyph(kind, x, y, r) {
@@ -537,7 +546,9 @@ function navigation(game, key, redraw, deck) {
             ? "#ffce86"
             : visited.has(p.visit)
               ? "#65847a"
-              : "#a2f0cc";
+              : p.detour
+                ? "#afceff"
+                : "#a2f0cc";
         dot(x, y, 14, color);
         if (!i) {
           if (data) glyph("mission", x, y, 10);
@@ -546,7 +557,13 @@ function navigation(game, key, redraw, deck) {
           ctx.fillStyle = "#102428";
           ctx.font = "bold 14px system-ui";
           ctx.fillText(
-            !p.visit ? "!" : visited.has(p.visit) ? "✓" : String(i),
+            !p.visit
+              ? "!"
+              : visited.has(p.visit)
+                ? "✓"
+                : p.detour
+                  ? "+" + p.detour
+                  : String(i),
             x,
             y + 5,
           );
@@ -935,17 +952,20 @@ function navigation(game, key, redraw, deck) {
       }
     const prev =
       game.steps[game.steps.findIndex((s) => s.id === current.id) - 1];
+    const primary = stops.filter((p) => !p.detour);
     const path = current.route
-      ? stops
-      : stops.length
-        ? [current, ...stops]
-        : chosen
-          ? [current, points[chosen]]
-          : shrine
-            ? [{ point: shrine.slice(3) }, current]
-            : prev && !dw
-              ? [prev, current]
-              : [];
+      ? primary
+      : primary.length
+        ? [current, ...primary]
+        : points[chosen]?.detour
+          ? []
+          : chosen
+            ? [current, points[chosen]]
+            : shrine
+              ? [{ point: shrine.slice(3) }, current]
+              : prev && !dw
+                ? [prev, current]
+                : [];
     const secretLayer = ["mystery", "easteregg", "clue"].includes(
       el("layer").value,
     );
@@ -1043,6 +1063,7 @@ function navigation(game, key, redraw, deck) {
       points = [];
       el("navigator").classList.remove("expanded");
       el("stops").replaceChildren();
+      el("detours").replaceChildren();
       return;
     }
     const reset = current?.id !== step.id || (!ready && data);
@@ -1074,7 +1095,7 @@ function navigation(game, key, redraw, deck) {
       ...points.map(
         (p, i) =>
           new Option(
-            (!i ? "◆" : p.visit || dw ? i : "!") +
+            (!i ? "◆" : p.detour ? "+" + p.detour : p.visit || dw ? i : "!") +
               " · " +
               (i ? p.title : step.place),
             i,
@@ -1121,8 +1142,9 @@ function navigation(game, key, redraw, deck) {
         );
     if (reset || points[next]?.id !== last) {
       locate(next);
-      if (stops.length && next === 0 && reset) {
-        const route = [step, ...stops].map((p) => world(p.point));
+      const primary = stops.filter((p) => !p.detour);
+      if (primary.length && next === 0 && reset) {
+        const route = [step, ...primary].map((p) => world(p.point));
         const xs = route.map((p) => p[0]),
           ys = route.map((p) => p[1]);
         const maxX = Math.max(...xs),

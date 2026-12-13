@@ -6,17 +6,32 @@ This file contains **gameplay spoilers** in the expandable references. The in-ap
 
 The December 12, 2026 review ran across all 91 existing guide steps in both editions. It checked stop coordinates and identifiers against the [hosted Leonida atlas](https://noquestleft.com/cartography/v1/leonida/layers.json). A matching pin verifies the atlas location. It cannot establish that an interior is open, which floor to visit or the exact moment an activity locks. Timing and room directions come from the sources below. No console playthrough was used for this review.
 
-| Chapter | Guide steps | Steps with written routes (Standard) | Stop appearances | Steps with prominent notes |
-| ------- | ----------: | -----------------------------------: | ---------------: | -------------------------: |
-| 1       |          22 |                                   15 |               40 |                          6 |
-| 2       |          11 |                                    5 |               22 |                          3 |
-| 3       |          26 |                                   16 |               43 |                          7 |
-| 4       |          25 |                                   11 |               20 |                          4 |
-| 5       |           7 |                                    2 |                5 |                          0 |
+| Chapter | Guide steps | Steps with written routes (Standard) | Stop appearances | Optional detours | Steps with prominent notes |
+| ------- | ----------: | -----------------------------------: | ---------------: | ---------------: | -------------------------: |
+| 1       |          22 |                                   15 |               43 |               15 |                          6 |
+| 2       |          11 |                                    5 |               23 |                5 |                          3 |
+| 3       |          26 |                                   16 |               49 |               16 |                          7 |
+| 4       |          25 |                                   11 |               21 |               12 |                          4 |
+| 5       |           7 |                                    2 |                5 |                1 |                          0 |
 
-Standard has 130 stop appearances across 49 steps, using 89 distinct pins. Ultimate adds one vehicle stop in chapter 5. A repeated check at a chapter boundary uses the earlier visit. A second copy of a book has its own location. The in-game reading counter only credits a new title once.
+Standard has 141 stop appearances across 49 steps and 49 optional detours, using 149 distinct pins. Ultimate adds one vehicle stop in chapter 5 and two optional vehicle inspections in chapter 2. A repeated check at a chapter boundary uses the earlier visit. A second copy of a book has its own location. The in-game reading counter only credits a new title once.
 
-A blank route suppresses automatic detours during a restricted sequence. Other steps may show nearby places or only the mission objective. Suggested locations can include optional detours. Existing checklist deadlines remain in force. Optional visits do not automatically confirm a task.
+Blue pins labelled +1, +2 and so on belong to **Optional detours**. Expand that section on the map or open the Missions tab. Tapping a label focuses its pin. A check records an atlas visit, independent of the main route counter and the required checklist. Detours never widen the initial map view, redirect the next main stop or change a chapter deadline. Follow the stated conditions before visiting a restricted area.
+
+A blank route suppresses automatic suggestions during a restricted sequence. A step can still offer explicitly timed detours before the sequence begins. Existing checklist deadlines remain in force.
+
+## Decisions on nearby points
+
+The first scan of revision `b23a25d` identified 92 distinct additional pins within 60 atlas units of a precise origin or written stop. Of these, 10 became route stops and 42 became optional detours (40 in Standard). The remaining 40 comprise 23 variable rewards or encounters, six map references, five separate secrets, three probable duplicates, two unconfirmed reports and one later interaction with no practical return stop. The guide deliberately keeps uncertain locations out of mandatory checks.
+
+Adding new locations exposed 21 more pins in successive scans (14, six and one). Those contributed one more stop and nine more detours. The other 11 are map references, random rewards or unresolved records. Across both passes, 62 of 113 reviewed points are scheduled in Ultimate and 60 in Standard. The evidence is editorial and can change with a new atlas or game patch.
+
+<details>
+<summary>Decision log and source links (gameplay spoilers)</summary>
+
+[Open the decisions by atlas ID](route-decisions.json). Entries 1–92 correspond to the first scan. Entries 93–113 were found while checking new stops. Each entry records the coordinates, disposition, rationale and source links. The step field identifies where a pin is suggested. A null step leaves it off the written route. The kinds `later` and `secret` can be scheduled if there is a suitable point in the story. A possible duplicate does not merge two save keys.
+
+</details>
 
 ## Reproduce the review
 
@@ -27,7 +42,7 @@ node audit-routes.mjs /path/to/layers.json > /tmp/leonida-standard.json
 node audit-routes.mjs /path/to/layers.json --ultimate > /tmp/leonida-ultimate.json
 ```
 
-The script checks for missing IDs, inconsistent coordinates, invalid aliases and duplicate route stops. It lists candidates up to 60 atlas units from each precise origin and every written stop. This radius is an editorial choice. It does not measure walking distance. The candidate scan found 92 distinct additional pins outside the written stops. They include random drops, other floors, nearby properties, separate secrets and places accessible only later. Treat these as suggestions for further review. A candidate does not establish a missed collectible.
+The script checks the atlas IDs and coordinates of every decision, verifies scheduled locations, and checks aliases and duplicate stops. It lists candidates up to 60 atlas units from each precise origin, written stop or detour. This radius is an editorial choice. It does not measure walking distance. `remainingCandidates` counts pins within range that are off the current edition’s route and detours, including reviewed exclusions. `unreviewedIds` lists only entries that still need decisions. Both editions have zero unreviewed pins in this scan. This says nothing about other layers, distant items, or whether every pickup works in game.
 
 Atlas SHA-256 `f360e23c929bfb4eb9a46fc427b0c73c4fc135a255500b291e1a131ddf3b6d71`.
 

@@ -1,0 +1,1231 @@
+{
+  "baseline": "b23a25d",
+  "decisions": {
+    "basketball-083": {
+      "n": 1,
+      "kind": "map",
+      "step": null,
+      "point": [-3014, -2854],
+      "reason": "The A-Wing hoop is inside the prison yard. Neither Chapter 1 visit takes the player there to score.",
+      "sources": [
+        "https://gtaafterdark.com/guides/basketball-083/",
+        "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/"
+      ]
+    },
+    "basketball-082": {
+      "n": 2,
+      "kind": "map",
+      "step": null,
+      "point": [-3002, -2826],
+      "reason": "The B-Wing hoop is a second, distinct prison-yard basket for free roam. It is not on the pickup route.",
+      "sources": [
+        "https://gtaafterdark.com/guides/basketball-082/",
+        "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/"
+      ]
+    },
+    "waink-curiosity-039": {
+      "n": 3,
+      "kind": "later",
+      "step": "3-10",
+      "point": [-2357, -5520],
+      "reason": "The nest appears after Chapter 1. Use the optional Key Lento return once the red zone clears. Check for a WAiNK prompt rather than promising scan credit.",
+      "sources": [
+        "https://rarethief.com/gta-vi-can-you-go-back-to-jasons-house/",
+        "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough",
+        "https://gtaafterdark.com/locations/place/waink-curiosity-039/"
+      ]
+    },
+    "hidden-package-124": {
+      "n": 4,
+      "kind": "later",
+      "step": "3-10",
+      "point": [-2349, -5532],
+      "reason": "The Rainy Day Fund is separate from deposited cash. It is available from Chapter 2. The red zone typically clears around Top Billing, making this an optional dedicated return.",
+      "sources": [
+        "https://rarethief.com/gta-vi-can-you-go-back-to-jasons-house/",
+        "https://gtalab.site/articles/gta-6-return-jason-key-lento-house-after-chapter-1/"
+      ]
+    },
+    "basketball-092": {
+      "n": 5,
+      "kind": "optional",
+      "step": "1-3",
+      "point": [-2342, -5530],
+      "reason": "The hoop counts only after making a basket. It is available on the first home visit beside the parking space.",
+      "sources": [
+        "https://gtaafterdark.com/guides/basketball-092/",
+        "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough"
+      ]
+    },
+    "easter-egg-030": {
+      "n": 6,
+      "kind": "secret",
+      "step": "1-3",
+      "point": [-2349, -5550],
+      "reason": "The sailboat GPS displays Los Santos. The connection to Michael is a fan theory. The boat is visible during the initial house visit.",
+      "sources": [
+        "https://gtafieldguide.com/discoveries/michaels-boat-los-santos-gps/",
+        "https://eggflag.com/gta-6/references/michaels-boat-outside-jasons-house-shows-los-santos-on-its-gps",
+        "https://gtascoop.com/guides/gta-6-gta-5-easter-eggs/"
+      ]
+    },
+    "easter-egg-132": {
+      "n": 7,
+      "kind": "secret",
+      "step": "1-3",
+      "point": [-2350, -5568],
+      "reason": "The trailer near the Marquis has an environmental clue in the living room. No collection reward is documented.",
+      "sources": [
+        "https://ultimategta6guide.com/e/easter-egg-132",
+        "https://gtahubmap.com/en/locations/crime-scene-trailer/",
+        "https://gtaafterdark.com/guides/easter-egg-132/"
+      ]
+    },
+    "easter-egg-156": {
+      "n": 8,
+      "kind": "later",
+      "step": null,
+      "point": [-2297, -5538],
+      "reason": "The pin describes a return to Shirley’s yard to see Arugula later. It is separate from the first neighbor request and has no documented collection reward.",
+      "sources": [
+        "https://ultimategta6guide.com/e/easter-egg-156.html",
+        "https://gta6data.com/gta-6-arugula-location-shirleys-dog-and-the-key-lento-yard/"
+      ]
+    },
+    "easter-egg-175": {
+      "n": 9,
+      "kind": "secret",
+      "step": "1-4",
+      "point": [-2948, -6524],
+      "reason": "The fortune teller’s black box is inside the shop. The existing book is outdoors. Access to the back room can be locked.",
+      "sources": [
+        "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough",
+        "https://gtaafterdark.com/guides/easter-egg-175/"
+      ]
+    },
+    "book-swap-008": {
+      "n": 10,
+      "kind": "duplicate",
+      "step": null,
+      "point": [-2931, -6515],
+      "reason": "An Alien Love Saga is the subtitle of Dicked Down in Deep Space. The yard copy already appears at magazine-090 in 1-4 and gives no second book or swap credit.",
+      "sources": [
+        "https://paradrew.com/en/gta-6/collectibles/dicked-down-deep-space/",
+        "https://gtaafterdark.com/?spot=book-swap-008",
+        "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough"
+      ]
+    },
+    "hidden-package-036": {
+      "n": 11,
+      "kind": "stop",
+      "step": "1-4",
+      "point": [-2899, -6538],
+      "reason": "A fixed flamingo is in the decorated front yard beside the psychic shop. Its black-and-white beak distinguishes it from the other ornaments.",
+      "sources": [
+        "https://gtaafterdark.com/guides/hidden-package-036/",
+        "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough"
+      ]
+    },
+    "hidden-package-330": {
+      "n": 12,
+      "kind": "random",
+      "step": null,
+      "point": [-2958, -6398],
+      "reason": "The manatee mailbox can yield different contents. Dimitri Petrov was a reported card pull.",
+      "sources": [
+        "https://gtatown.com/locations/manatee-mailbox-hidden-package-330",
+        "https://progressbar.gg/gta6/hidden-packages/",
+        "https://mappulse.gg/gta-6/hidden-stashes/weed-stash-key-lento-1"
+      ]
+    },
+    "card-liberty-city-swingers-005": {
+      "n": 13,
+      "kind": "random",
+      "step": null,
+      "point": [-2191, -5485],
+      "reason": "This is a yellow case beside the red grill on the terrace near Bert’s house. Steven Kendricks was one reported reward.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-liberty-city-swingers-005/",
+        "https://gtatown.com/locations/liberty-city-swingers-card-steven-kendricks"
+      ]
+    },
+    "hidden-package-315": {
+      "n": 14,
+      "kind": "random",
+      "step": null,
+      "point": [-2241, -5480],
+      "reason": "The house mailbox only offers random loot when highlighted. No specific card is guaranteed.",
+      "sources": ["https://progressbar.gg/gta6/hidden-packages/"]
+    },
+    "hidden-package-095": {
+      "n": 15,
+      "kind": "random",
+      "step": null,
+      "point": [-1924, -5478],
+      "reason": "The mailbox by The Keys Marina on Dolphin Drive has variable loot. The reported stash is not guaranteed.",
+      "sources": [
+        "https://mappulse.gg/gta-6/hidden-stashes/weed-stash-key-lento-1",
+        "https://gtaafterdark.com/guides/hidden-package-095/"
+      ]
+    },
+    "basketball-091": {
+      "n": 16,
+      "kind": "optional",
+      "step": "1-9",
+      "point": [-1926, -5456],
+      "reason": "The hoop at the fish-decorated house on Dolphin Drive is two houses from the existing turtle book swap. Scoring registers the hoop.",
+      "sources": [
+        "https://gtaafterdark.com/guides/basketball-091/",
+        "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough"
+      ]
+    },
+    "card-backyard-wrestling-010": {
+      "n": 17,
+      "kind": "random",
+      "step": null,
+      "point": [-2011, -5668],
+      "reason": "The yellow case beside the red grill behind the purple house has variable contents. Katie K is only one reported pull.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-backyard-wrestling-010/",
+        "https://gtaafterdark.com/locations/place/card-backyard-wrestling-010/"
+      ]
+    },
+    "luxury-watch-007": {
+      "n": 18,
+      "kind": "random",
+      "step": null,
+      "point": [-1939, -5441],
+      "reason": "B&G Ark Royal Quantum is tied to the VR gamer encounter. Check the bedroom shelf safe only if that resident is present. The encounter can spawn elsewhere.",
+      "sources": [
+        "https://gtaafterdark.com/guides/luxury-watch-007/",
+        "https://allofleonida.com/play/collectibles/luxury-watches/",
+        "https://space4games.com/en/games-en/gta-6-luxury-watches-locations/"
+      ]
+    },
+    "luxury-watch-038": {
+      "n": 19,
+      "kind": "optional",
+      "step": "1-9",
+      "point": [-2072, -5682],
+      "reason": "The Novak Laurent Alcázar is a fixed watch by the window upstairs. Players report mixed access to the upper door in Chapter 1, so skip it if locked.",
+      "sources": [
+        "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough",
+        "https://space4games.com/en/games-en/gta-6-luxury-watches-locations/",
+        "https://www.cavaliersgaming.com/games/gta-6/collectible-cards/",
+        "https://paamu.com/en/games/grand-theft-auto-vi/guides/chapter-1-collectibles/"
+      ]
+    },
+    "easter-egg-047": {
+      "n": 20,
+      "kind": "secret",
+      "step": "1-9",
+      "point": [-2029, -5660],
+      "reason": "An alternate Kirk flyer is near the Island Dreams pier. Reading it can add the contact for the existing 1-14 task. There is no need to hunt down a second flyer.",
+      "sources": [
+        "https://gtahubmap.com/en/locations/skunk-ape-flyer/",
+        "https://vicelegend.com/en/map/easter-eggs?region=leonida-keys",
+        "https://cutscenenotes.com/skunk-ape"
+      ]
+    },
+    "hidden-package-045": {
+      "n": 21,
+      "kind": "random",
+      "step": null,
+      "point": [-3209, -6700],
+      "reason": "The Barnacle Beauties rooftop pin points to a yellow case by the fan. Cash was one reported result.",
+      "sources": ["https://gtaafterdark.com/guides/hidden-package-045/"]
+    },
+    "hidden-package-053": {
+      "n": 22,
+      "kind": "optional",
+      "step": "1-10",
+      "point": [-2006, -5353],
+      "reason": "The stash shares the 24/7 canopy with Right Wing (Bronze), but requires a separate pickup.",
+      "sources": [
+        "https://gtaafterdark.com/guides/hidden-package-053/",
+        "https://paradrew.com/en/gta-6/collectibles/right-wing-bronze/"
+      ]
+    },
+    "card-right-wing-008": {
+      "n": 23,
+      "kind": "stop",
+      "step": "1-10",
+      "point": [-2016, -5354],
+      "reason": "Right Wing (Bronze) is a fixed ED Comics Universe card on the wooden boards under the giant cup, accessible via the neighboring Marbles roof.",
+      "sources": [
+        "https://sunsetguides.com/gta-6/guides/find-right-wing-bronze-card/",
+        "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough",
+        "https://gta6map.io/location/collectible-card"
+      ]
+    },
+    "easter-egg-025": {
+      "n": 24,
+      "kind": "map",
+      "step": null,
+      "point": [-1937, -5351],
+      "reason": "The house is a visual reference from Hey Arnold! The story shows it automatically. The pin identifies no separate pickup.",
+      "sources": [
+        "https://www.gtabites.com/easter-eggs",
+        "https://thegameswiki.com/gta6/wiki/easter-eggs"
+      ]
+    },
+    "basketball-100": {
+      "n": 25,
+      "kind": "optional",
+      "step": "1-10",
+      "point": [-3222, -6739],
+      "reason": "A separate hoop stands behind The Red Lotus near Barnacle Beauties. The ball is on the brick paving by the green container.",
+      "sources": [
+        "https://gtaafterdark.com/guides/basketball-100/",
+        "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough"
+      ]
+    },
+    "card-los-santos-pounders-003": {
+      "n": 26,
+      "kind": "random",
+      "step": null,
+      "point": [-2646, -6032],
+      "reason": "Tyson Brooks is one reported draw from the outside phone box already covered by the tower stop.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-los-santos-pounders-003/",
+        "https://gtabest.com/gta-6/map/yellow-loot-boxes"
+      ]
+    },
+    "card-backyard-wrestling-004": {
+      "n": 27,
+      "kind": "random",
+      "step": null,
+      "point": [-2646, -6029],
+      "reason": "The wall box at the tower is variable. Danny McLean has a fixed pickup by the workout gear in Watson Bay.",
+      "sources": [
+        "https://gta6eggs.com/collectibles/collectible-cards",
+        "https://www.gtabase.com/gta-6/map/?feature=yellow-loot-box"
+      ]
+    },
+    "card-liberty-city-penetrators-004": {
+      "n": 28,
+      "kind": "random",
+      "step": null,
+      "point": [-2650, -6035],
+      "reason": "Asher Rodriguez is another reported draw from the Badger phone box.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-los-santos-pounders-003/",
+        "https://maps.tildrix.dev/en/gta-6/yellow-loot-boxes"
+      ]
+    },
+    "easter-egg-054": {
+      "n": 29,
+      "kind": "secret",
+      "step": null,
+      "point": [-2647, -6031],
+      "reason": "The tower switch and TV start the signal mystery already tracked separately.",
+      "sources": [
+        "https://mapaleonida.com/en/guia/portales-vice-city-tommy-vercetti-gta-6"
+      ]
+    },
+    "card-vice-city-manatees-017": {
+      "n": 30,
+      "kind": "random",
+      "step": null,
+      "point": [-2652, -6036],
+      "reason": "Jacob Snowman is a reported outcome of the tower box. The fixed card by the TV is Thelma.",
+      "sources": [
+        "https://gta6eggs.com/collectibles/collectible-cards",
+        "https://gtaafterdark.com/guides/card-los-santos-pounders-003/"
+      ]
+    },
+    "card-backyard-wrestling-011": {
+      "n": 31,
+      "kind": "unconfirmed",
+      "step": null,
+      "point": [-2630, -6023],
+      "reason": "The Badger roof report does not establish a fixed card. The verified Blood Smith pickup is in a Manifest Canyon treehouse.",
+      "sources": [
+        "https://www.leonidawanted.net/en/map/zone/key-lento",
+        "https://gta6eggs.com/collectibles/collectible-cards"
+      ]
+    },
+    "easter-egg-050": {
+      "n": 32,
+      "kind": "secret",
+      "step": null,
+      "point": [-2627, -6029],
+      "reason": "Optional tower encounter in Key Lento. No separate collectible to check off.",
+      "sources": ["https://map.informant.gg/places/invincible-stalker"]
+    },
+    "card-americas-next-top-hooker-003": {
+      "n": 33,
+      "kind": "random",
+      "step": null,
+      "point": [-2630, -6016],
+      "reason": "Skyla is a possible draw from the rooftop case northeast of Badger, shared with the Zamudio report.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-americas-next-top-hooker-003/",
+        "https://www.gtabase.com/gta-6/map/?feature=yellow-loot-box"
+      ]
+    },
+    "card-liberty-city-swingers-001": {
+      "n": 34,
+      "kind": "duplicate",
+      "step": null,
+      "point": [-2630, -6016],
+      "reason": "Same coordinates and yellow rooftop case as Skyla. Ricardo Zamudio is another reported outcome.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-americas-next-top-hooker-003/",
+        "https://maps.tildrix.dev/en/gta-6/yellow-loot-boxes"
+      ]
+    },
+    "card-liberty-city-wrath-004": {
+      "n": 35,
+      "kind": "random",
+      "step": null,
+      "point": [-2621, -6038],
+      "reason": "Armando Ibarra Jr. is a phone-box report here. His fixed pickup is in a Gloriana Key lifeguard station.",
+      "sources": [
+        "https://www.wikigtavi.com/map/collectible-cards",
+        "https://www.gtabase.com/gta-6/map/?feature=yellow-loot-box",
+        "https://gta6eggs.com/collectibles/collectible-cards"
+      ]
+    },
+    "card-americas-next-top-hooker-004": {
+      "n": 36,
+      "kind": "random",
+      "step": null,
+      "point": [-2621, -6026],
+      "reason": "The Badger yellow box has variable contents. The Kalvyn report cannot be counted as a separate fixed pickup.",
+      "sources": [
+        "https://www.wikigtavi.com/map/collectible-cards",
+        "https://www.gtabase.com/gta-6/map/?feature=yellow-loot-box"
+      ]
+    },
+    "easter-egg-081": {
+      "n": 37,
+      "kind": "secret",
+      "step": null,
+      "point": [-2621, -6020],
+      "reason": "This is the same opening switch sequence as the tower TV clue, already linked to the signal mystery.",
+      "sources": [
+        "https://mapaleonida.com/en/guia/portales-vice-city-tommy-vercetti-gta-6"
+      ]
+    },
+    "hidden-package-141": {
+      "n": 38,
+      "kind": "random",
+      "step": null,
+      "point": [-2680, -6005],
+      "reason": "The dolphin mailbox on the waterfront road northwest of Badger drops variable loot.",
+      "sources": ["https://gtaafterdark.com/guides/hidden-package-141/"]
+    },
+    "basketball-098": {
+      "n": 39,
+      "kind": "optional",
+      "step": "1-15",
+      "point": [-6298, -6413],
+      "reason": "The driveway hoop and ball are at the end of Cangrejo Street, close to the silver card.",
+      "sources": [
+        "https://map.informant.gg/places/hoop-10-mariana-county",
+        "https://gamemaps.gg/game/grand-theft-auto-6/guides/basketball-hoop"
+      ]
+    },
+    "card-delights-007": {
+      "n": 40,
+      "kind": "random",
+      "step": null,
+      "point": [-6253, -6490],
+      "reason": "The yellow toolbox behind the No Access sign in Southwind can give Kandi or other loot.",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=yellow-loot-box",
+        "https://gtabest.com/gta-6/map/yellow-loot-boxes"
+      ]
+    },
+    "card-backyard-wrestling-003": {
+      "n": 41,
+      "kind": "random",
+      "step": null,
+      "point": [-6253, -6483],
+      "reason": "The upstairs Harpoon Saloon report is listed as variable box loot. Shovel has a fixed pickup in Wild Hog Point.",
+      "sources": [
+        "https://maps.tildrix.dev/en/gta-6/yellow-loot-boxes",
+        "https://gta6eggs.com/collectibles/collectible-cards"
+      ]
+    },
+    "wyman-car-005": {
+      "n": 42,
+      "kind": "later",
+      "step": "2-9",
+      "point": [-6275, -6412],
+      "ultimate": true,
+      "reason": "Ultimate Edition only. The Southwind wreck counts when Wyman requests the Riata after the Transgressor project.",
+      "sources": [
+        "https://gtaafterdark.com/guides/standout-vehicle-263/",
+        "https://www.gta6maxxing.com/content/gta-6-wyman-70-riata-wreck-locations",
+        "https://openleonida.com/wiki/missions/wymans-classic-car-collection/"
+      ]
+    },
+    "card-los-santos-pounders-013": {
+      "n": 43,
+      "kind": "stop",
+      "step": "1-15",
+      "point": [-6299, -6380],
+      "reason": "The silver Maximus Goldbart card is a fixed pickup outdoors under the raised house at the waterfront end of Cangrejo Street.",
+      "sources": [
+        "https://leonidawikis.com/en/collectibles/collectible-cards/los-santos-pounders-maximus-goldbart-silver",
+        "https://game-checklists.com/gta6/card-sets-checklist/"
+      ]
+    },
+    "hidden-package-201": {
+      "n": 44,
+      "kind": "optional",
+      "step": "1-15",
+      "point": [-6347, -6451],
+      "reason": "The green-lit wall at Fanny’s Liquor Barn marks a separate hidden package near the Southwind stops.",
+      "sources": [
+        "https://gtaafterdark.com/guides/hidden-package-201/",
+        "https://mappulse.gg/gta-6/hidden-stashes/brick-of-cocaine-southwind"
+      ]
+    },
+    "card-liberty-city-penetrators-003": {
+      "n": 45,
+      "kind": "random",
+      "step": null,
+      "point": [-2218, -5226],
+      "reason": "The case outside the house northeast of the Rusty Anchor can give different cards. The Dimitri Petrov report does not establish a second case.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-vice-city-flamingos-012/",
+        "https://gtabest.com/gta-6/map/yellow-loot-boxes"
+      ]
+    },
+    "card-vice-city-flamingos-012": {
+      "n": 46,
+      "kind": "random",
+      "step": null,
+      "point": [-2214, -5225],
+      "reason": "Julian Hall is a reported draw from the yellow case on the green pedestal by the shuttered window.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-vice-city-flamingos-012/",
+        "https://gtabest.com/gta-6/map/yellow-loot-boxes"
+      ]
+    },
+    "card-vice-city-flamingos-032": {
+      "n": 47,
+      "kind": "unconfirmed",
+      "step": null,
+      "point": [-2196, -5240],
+      "reason": "The Key Lento garage report is not a reliable fixed pickup for Julian Hall. The Balsero station is the documented fixed location.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-vice-city-flamingos-017/",
+        "https://gta6eggs.com/collectibles/collectible-cards"
+      ]
+    },
+    "card-delights-001": {
+      "n": 48,
+      "kind": "random",
+      "step": null,
+      "point": [-2186, -5242],
+      "reason": "The downstairs garage yellow box can yield Kandi or other loot.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-delights-001/",
+        "https://gtabest.com/gta-6/map/yellow-loot-boxes"
+      ]
+    },
+    "card-americas-next-top-hooker-010": {
+      "n": 49,
+      "kind": "random",
+      "step": null,
+      "point": [-2407, -5596],
+      "reason": "Chastity is a reported draw from the yellow toolbox on crates by the jet ski.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-americas-next-top-hooker-010/",
+        "https://gtabest.com/gta-6/map/yellow-loot-boxes"
+      ]
+    },
+    "basketball-094": {
+      "n": 50,
+      "kind": "optional",
+      "step": "1-19",
+      "point": [-2384, -5635],
+      "reason": "The green house at the Peach Palm Drive bend has a separate hoop from Jason’s home.",
+      "sources": [
+        "https://gtaafterdark.com/guides/basketball-094/",
+        "https://map.informant.gg/places/hoop-5-mariana-county"
+      ]
+    },
+    "easter-egg-142": {
+      "n": 51,
+      "kind": "secret",
+      "step": null,
+      "point": [-2348, -5607],
+      "reason": "The Streetbeefs cage panel is a visual reference in Key Lento, with no separate pickup.",
+      "sources": [
+        "https://gta6eastereggs.com/easter-eggs/a-streetbeefs-fighter-of-the-year-cage-panel-in-key-lento"
+      ]
+    },
+    "easter-egg-122": {
+      "n": 52,
+      "kind": "secret",
+      "step": null,
+      "point": [-2659, -4735],
+      "reason": "The visitor center viewing area has an optional coin-operated telescope. It is a sightseeing interaction.",
+      "sources": ["https://gtaafterdark.com/guides/easter-egg-122/"]
+    },
+    "card-ed-comics-024": {
+      "n": 53,
+      "kind": "optional",
+      "step": "1-19",
+      "point": [-2644, -4725],
+      "reason": "Roof nest pickup reachable via the deck barrels. Visit in free roam to avoid interrupting the chapter transition.",
+      "sources": [
+        "https://sunsetguides.com/gta-6/guides/find-diagnosis-orange-card/",
+        "https://gta6location.org/locations/grassrivers-visitor-center/"
+      ]
+    },
+    "waink-sculpture-021": {
+      "n": 54,
+      "kind": "optional",
+      "step": "1-19",
+      "point": [-2701, -4723],
+      "reason": "The animal sculpture is on the median across from the visitor center, accessible in free roam.",
+      "sources": [
+        "https://warppipes.com/en/gta-6/waink-sculptures/ws-grassrivers-visitor-center-statue",
+        "https://leonidawikis.com/en/collectibles/waink-scans"
+      ]
+    },
+    "easter-egg-091": {
+      "n": 55,
+      "kind": "secret",
+      "step": "2-9",
+      "point": [-5339, 3515],
+      "reason": "The rooftop gnome is a visual reference visible from the motel in free roam.",
+      "sources": ["https://gtaafterdark.com/guides/easter-egg-091/"]
+    },
+    "stunt-jump-043": {
+      "n": 56,
+      "kind": "optional",
+      "step": "2-9",
+      "point": [-5306, 3498],
+      "reason": "The gravel mound by the motel sign is a stunt ramp. A clean landing counts for the basic jump.",
+      "sources": [
+        "https://gtaafterdark.com/guides/stunt-jump-043/",
+        "https://allthings.how/gta-6-stunt-jump-locations/"
+      ]
+    },
+    "hidden-package-190": {
+      "n": 57,
+      "kind": "optional",
+      "step": "2-7",
+      "point": [-6762, 3778],
+      "reason": "A separate pink house near the Lost Vista trailer holds a small stash.",
+      "sources": [
+        "https://gtaafterdark.com/guides/hidden-package-190/",
+        "https://jeffed.studio/guides/gta-6/hidden-package/"
+      ]
+    },
+    "hidden-package-226": {
+      "n": 58,
+      "kind": "random",
+      "step": null,
+      "point": [-6452, 3678],
+      "reason": "Dunk’s mailbox produced Crystal in one report. Contents vary, and the fixed Crystal card is in Downtown.",
+      "sources": [
+        "https://gtaafterdark.com/guides/hidden-package-226/",
+        "https://gta6missables.com/guide/any-loot-yellow-stash-boxes-mailboxes-and-phone-boxes-for-cards/"
+      ]
+    },
+    "cocaine-flamingo-015": {
+      "n": 59,
+      "kind": "stop",
+      "step": "2-7",
+      "point": [-6759, 3833],
+      "reason": "A flamingo is marked beside a trailer roughly 35 m north of the purple Swallow card in Lost Vista.",
+      "sources": [
+        "https://ultimategta6guide.com/e/cocaine-flamingo-015",
+        "https://gtatown.com/locations/cocaine-flamingo-gtab-015",
+        "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+      ]
+    },
+    "easter-egg-167": {
+      "n": 60,
+      "kind": "secret",
+      "step": "2-7",
+      "point": [-6786, 3816],
+      "reason": "The miniature course is on a trailer roof near the Lost Vista reading stop.",
+      "sources": [
+        "https://ultimategta6guide.com/e/easter-egg-167.html",
+        "https://map.informant.gg/places/trailer-roof-mini-golf"
+      ]
+    },
+    "wyman-car-003": {
+      "n": 61,
+      "kind": "later",
+      "step": "2-9",
+      "point": [-6430, 2706],
+      "ultimate": true,
+      "reason": "Ultimate Edition only. Thrillbillies opens after Coffee Break. Collect the Dominator and wait for Wyman’s text before scanning this wreck.",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough",
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-transgressor-locations-wyman/"
+      ]
+    },
+    "collectible-card-045": {
+      "n": 62,
+      "kind": "stop",
+      "step": "3-2",
+      "point": [-659, 1171],
+      "reason": "The bronze card is in the upstairs storeroom at Vice City Pawn, reached by yellow exterior stairs.",
+      "sources": [
+        "https://sunsetguides.com/gta-6/guides/find-meghan-bronze-card/",
+        "https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/"
+      ]
+    },
+    "ahol-street-art-033": {
+      "n": 63,
+      "kind": "optional",
+      "step": "3-2",
+      "point": [-726, 1217],
+      "reason": "Crosstown’s Ahol chair is number 436, leaning against a wall northwest of Jack of Hearts.",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/",
+        "https://gtaafterdark.com/guides/ahol-street-art-033/"
+      ]
+    },
+    "comics-003": {
+      "n": 64,
+      "kind": "stop",
+      "step": "3-2",
+      "point": [-714, 1145],
+      "reason": "Special Friends Force has a fixed copy at the Crosstown Xero Food Mart beside The Johnsons.",
+      "sources": [
+        "https://jeffed.studio/guides/gta-6/comic/",
+        "https://gtaafterdark.com/guides/gas-station-006/"
+      ]
+    },
+    "card-legends-of-ratface-029": {
+      "n": 65,
+      "kind": "stop",
+      "step": "3-14",
+      "point": [-1416, -1245],
+      "reason": "This blue Swallow is distinct from the purple card at Lost Vista. Its covered patio is close to Southside Storage.",
+      "sources": [
+        "https://rotaleonida.com/en/location/swallow-blue",
+        "https://sunsetguides.com/gta-6/guides/find-swallow-blue-card/"
+      ]
+    },
+    "collectible-card-060": {
+      "n": 66,
+      "kind": "stop",
+      "step": "3-14",
+      "point": [-477, -163],
+      "reason": "The fixed Crystal card is on a Downtown service balcony a block from the mural. A stairwell leads to it.",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations",
+        "https://sunsetguides.com/gta-6/guides/find-crystal-card/",
+        "https://exploregta6.com/locations/cards-delights/crystal-standard"
+      ]
+    },
+    "ahol-street-art-002": {
+      "n": 67,
+      "kind": "optional",
+      "step": "3-14",
+      "point": [-490, -171],
+      "reason": "Ahol Chair 135 sits beside a dumpster at street level, close to the Crystal balcony.",
+      "sources": [
+        "https://gtaafterdark.com/guides/ahol-street-art-002/",
+        "https://www.powerpyx.com/gta-6-all-ahol-chair-scan-locations/"
+      ]
+    },
+    "hidden-package-275": {
+      "n": 68,
+      "kind": "optional",
+      "step": "3-9",
+      "point": [-1449, -1306],
+      "reason": "Check the condo vent during Tyrone’s Salton job. Waiting for the nearby mural route risks arriving after the lab is cleared.",
+      "sources": [
+        "https://www.gtaboom.com/gta-6-tyrone-kitty-litter-labs-guide-dcaa",
+        "https://gtahubmap.com/en/locations/cash-wall-vent-kitty-litter-lab/",
+        "https://leonidex.app/collectibles/hidden-packages/"
+      ]
+    },
+    "hidden-package-273": {
+      "n": 69,
+      "kind": "later",
+      "step": "5-5",
+      "point": [-332, 1680],
+      "reason": "The upstairs vent is documented on the return to Stockyard after Chapter 4. Free roam resumes after the first meeting with Abe.",
+      "sources": [
+        "https://gta6.house/library/locations/stockyard",
+        "https://gtafieldguide.com/missions/chapter-5/honest-abe/",
+        "https://map.informant.gg/places/cash-10-000-rauls-garage"
+      ]
+    },
+    "easter-egg-234": {
+      "n": 70,
+      "kind": "secret",
+      "step": "3-18",
+      "point": [-19, 3511],
+      "reason": "The usable treadmill is a free-roam curiosity in a Waning Sands garage. The story route uses the back door.",
+      "sources": [
+        "https://ultimategta6guide.com/e/easter-egg-234",
+        "https://www.powerpyx.com/gta-6-security-expert-walkthrough/"
+      ]
+    },
+    "easter-egg-233": {
+      "n": 71,
+      "kind": "secret",
+      "step": "3-18",
+      "point": [-19, 3522],
+      "reason": "The filming equipment is a separate garage detail near the watch marker. Mission access is unconfirmed.",
+      "sources": [
+        "https://ultimategta6guide.com/e/easter-egg-233",
+        "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
+        "https://map.informant.gg/places/video-recording-setup-garage"
+      ]
+    },
+    "hidden-package-380": {
+      "n": 72,
+      "kind": "optional",
+      "step": "3-18",
+      "point": [-13, 3528],
+      "reason": "The garage stash is in the back-left corner through a side door. Other Waning Sands garages have similar pickups.",
+      "sources": [
+        "https://discoverleonida.app/guides/route-hidden-packages-waning-sands/",
+        "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
+        "https://map.informant.gg/places/video-recording-setup-garage"
+      ]
+    },
+    "card-los-santos-panic-008": {
+      "n": 73,
+      "kind": "stop",
+      "step": "3-26",
+      "point": [-989, 1348],
+      "reason": "Terrance Ericks (Bronze) is inside the locked storage garage behind Tropical Thrift on Del Rio Boulevard. The car garage is a different stop.",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/",
+        "https://thegameswiki.com/gta6/wiki/terrance-ericks-bronze-card"
+      ]
+    },
+    "ahol-street-art-042": {
+      "n": 74,
+      "kind": "optional",
+      "step": "3-26",
+      "point": [-1019, 1342],
+      "reason": "Ahol Fridge 136 is outside Tropical Thrift beside the rear gate, near the Terrance Ericks garage.",
+      "sources": [
+        "https://gtaafterdark.com/guides/ahol-street-art-042/",
+        "https://www.magicgameworld.com/gta-6-ahol-painted-fridges-brian-bradley-tropical-thrift-logans/"
+      ]
+    },
+    "basketball-039": {
+      "n": 75,
+      "kind": "optional",
+      "step": "4-1",
+      "point": [1952, 1616],
+      "reason": "Separate east basket. This court requires roof access, away from the hotel entrance.",
+      "sources": ["https://gtaafterdark.com/guides/basketball-039/"]
+    },
+    "easter-egg-195": {
+      "n": 76,
+      "kind": "secret",
+      "step": "4-1",
+      "point": [1927, 1587],
+      "reason": "An ambient conversation at the hotel, with no known collectible or deadline.",
+      "sources": ["https://map.informant.gg/places/treatment-room-03"]
+    },
+    "basketball-038": {
+      "n": 77,
+      "kind": "optional",
+      "step": "4-1",
+      "point": [1930, 1619],
+      "reason": "The west basket on the lower roof counts separately from the east basket.",
+      "sources": ["https://gtaafterdark.com/guides/basketball-038/"]
+    },
+    "easter-egg-037": {
+      "n": 78,
+      "kind": "secret",
+      "step": "4-6",
+      "point": [1409, 1741],
+      "reason": "The flyer is one entry point to a secret, not a completion flag for the entire chain.",
+      "sources": [
+        "https://map.informant.gg/places/noflushers-qr-code-flyer",
+        "https://leonidadiariesgta6.com/en/easter-eggs/no-flushers-qr-codes-dos-banheiros"
+      ]
+    },
+    "ahol-street-art-071": {
+      "n": 79,
+      "kind": "optional",
+      "step": "4-9",
+      "point": [1483, 488],
+      "reason": "A street art scan by the garage, best approached from the street rather than the stunt ramp.",
+      "sources": [
+        "https://gta6ops.com/collectibles/ahol-street-art/",
+        "https://gtaafterdark.com/guides/ahol-street-art-071/"
+      ]
+    },
+    "style-magazine-012": {
+      "n": 80,
+      "kind": "optional",
+      "step": "4-9",
+      "point": [1756, -203],
+      "reason": "The magazine is on a different roof near Nola. Use the service entrance after the errand.",
+      "sources": [
+        "https://gta6proguide.com/wiki/styling-magazine-spiky-bun-framing"
+      ]
+    },
+    "card-ed-comics-016": {
+      "n": 81,
+      "kind": "optional",
+      "step": "4-12",
+      "point": [-1114, -992],
+      "reason": "This courtyard is outside the motel. Wait for free roam to avoid interrupting the motel objective.",
+      "sources": ["https://gtaafterdark.com/guides/card-ed-comics-016/"]
+    },
+    "magazine-060": {
+      "n": 82,
+      "kind": "stop",
+      "step": "4-12",
+      "point": [-467, 1816],
+      "reason": "An upstairs magazine near the Stockyard meeting. Access during the mission is uncertain, so try before it begins.",
+      "sources": [
+        "https://modleonida.com/map/p/magazine-060/",
+        "https://map.informant.gg/places/pout-tiger-eyes-makeup"
+      ]
+    },
+    "hidden-package-144": {
+      "n": 83,
+      "kind": "map",
+      "step": null,
+      "point": [-1164, -959],
+      "reason": "Ordinary supplies beside the Kelly pickup. No evidence of a separate collection entry.",
+      "sources": [
+        "https://map.informant.gg/places/jack-of-hearts-card-kelly-purple"
+      ]
+    },
+    "collectible-card-069": {
+      "n": 84,
+      "kind": "optional",
+      "step": "4-12",
+      "point": [-1168, -957],
+      "reason": "The card is above ground on containers near the motel, outside the active objective.",
+      "sources": [
+        "https://map.informant.gg/places/jack-of-hearts-card-kelly-purple",
+        "https://gta6map.city/locations/jack-of-hearts/kelly-purple/"
+      ]
+    },
+    "card-los-santos-corkers-028": {
+      "n": 85,
+      "kind": "optional",
+      "step": "4-13",
+      "point": [-2341, -799],
+      "reason": "The staff room can trigger a wanted level. Keep this out of the terminal route.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-los-santos-corkers-028/",
+        "https://mappulse.gg/gta-6/collectible-cards/los-santos-corkers-card-anthony-herndon-silver"
+      ]
+    },
+    "card-backyard-wrestling-008": {
+      "n": 86,
+      "kind": "optional",
+      "step": "4-24",
+      "point": [580, -1838],
+      "reason": "Do the stadium loop in free roam before collecting the hotel letter. The next step runs automatically.",
+      "sources": [
+        "https://gta6briefing.com/map/gloriana-key",
+        "https://gta6location.org/locations/aqua-stadium/"
+      ]
+    },
+    "waink-landmark-024": {
+      "n": 87,
+      "kind": "optional",
+      "step": "4-24",
+      "point": [602, -1846],
+      "reason": "The landmark can be scanned from the road. No stadium access needed.",
+      "sources": [
+        "https://allthings.how/gta-6-waink-landmarks/",
+        "https://gta6briefing.com/map/gloriana-key"
+      ]
+    },
+    "hidden-package-313": {
+      "n": 88,
+      "kind": "map",
+      "step": null,
+      "point": [590, -1824],
+      "reason": "Ordinary catwalk supplies close to Judas Sterling. No separate collectible confirmed.",
+      "sources": ["https://gta6briefing.com/map/gloriana-key"]
+    },
+    "hidden-package-040": {
+      "n": 89,
+      "kind": "map",
+      "step": null,
+      "point": [566, -1850],
+      "reason": "Supplies behind a stadium shutter. Keep the directions focused on the distinct card.",
+      "sources": [
+        "https://mappulse.gg/gta-6/hidden-stashes/aqua-stadium-weed-stash-gloriana-key"
+      ]
+    },
+    "card-legends-of-ratface-034": {
+      "n": 90,
+      "kind": "optional",
+      "step": "4-24",
+      "point": [558, -1838],
+      "reason": "Use the western marker for the blue card under the waterfront seating. Only one stadium copy is documented.",
+      "sources": [
+        "https://gta6briefing.com/map/gloriana-key",
+        "https://gta6briefing.com/collectibles/the-legends-of-ratface-cards",
+        "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-collectible-cards-map"
+      ]
+    },
+    "card-legends-of-ratface-007": {
+      "n": 91,
+      "kind": "duplicate",
+      "step": null,
+      "point": [629, -1826],
+      "reason": "Likely another marker for the same stadium card. Sources disagree on the side of the building. Keep both atlas IDs independent until confirmed.",
+      "sources": [
+        "https://gta6briefing.com/map/gloriana-key",
+        "https://gta6briefing.com/collectibles/the-legends-of-ratface-cards",
+        "https://gta6proguide.com/wiki/legends-of-ratface-card-the-diddler"
+      ]
+    },
+    "card-delights-009": {
+      "n": 92,
+      "kind": "random",
+      "step": null,
+      "point": [-2954, -6624],
+      "reason": "A yellow case report does not guarantee Thelma. The reliable TV pickup is already on the Badger route.",
+      "sources": [
+        "https://gta6gps.com/map/game/loot-boxes",
+        "https://gta6ops.com/collectibles/delights-dancers-cards/"
+      ]
+    },
+    "hidden-package-202": {
+      "n": 93,
+      "kind": "random",
+      "step": null,
+      "point": [-2874, -6555],
+      "reason": "The dolphin mailbox marks the decorated house near the psychic shop. Contents vary and it can be empty.",
+      "sources": ["https://gtaafterdark.com/guides/hidden-package-202/"]
+    },
+    "card-delights-018": {
+      "n": 94,
+      "kind": "random",
+      "step": null,
+      "point": [-2005, -5618],
+      "reason": "Daisy is a reported find in the dolphin mailbox by Jeb’s Snack Bar. Mailbox contents vary. A fixed Daisy card is documented at La Perle’s Xero station.",
+      "sources": [
+        "https://leonidaguide.gg/en/map/poi/explore-keys-134/",
+        "https://www.gtabase.com/gta-6/map/?feature=hidden-packages",
+        "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations"
+      ]
+    },
+    "hidden-package-027": {
+      "n": 95,
+      "kind": "map",
+      "step": null,
+      "point": [-6374, -6406],
+      "reason": "This is ordinary loot behind the Xero garage in Southwind. The reported quantity varies and the exact spot is uncertain.",
+      "sources": ["https://gtaafterdark.com/guides/hidden-package-027/"]
+    },
+    "hidden-package-030": {
+      "n": 96,
+      "kind": "map",
+      "step": null,
+      "point": [-2346, -5638],
+      "reason": "The open fridge outside the red-and-white trailer contains ordinary loot. Reports disagree on quantity. The card at the steps is a separate pickup.",
+      "sources": [
+        "https://gtaafterdark.com/guides/hidden-package-030/",
+        "https://www.gtabase.com/gta-6/map/?feature=hidden-packages"
+      ]
+    },
+    "card-right-wing-003": {
+      "n": 97,
+      "kind": "optional",
+      "step": "1-19",
+      "point": [-2330, -5635],
+      "reason": "The white The Educated Woman card is a fixed outdoor pickup on the Scuttlebutt Drive trailer steps, just east of the existing basketball detour.",
+      "sources": [
+        "https://gtaafterdark.com/guides/card-right-wing-003/",
+        "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough",
+        "https://gta6briefing.com/collectibles/right-wing-americas-hero-cards"
+      ]
+    },
+    "magazine-122": {
+      "n": 98,
+      "kind": "optional",
+      "step": "2-7",
+      "point": [-6800, 3736],
+      "reason": "This kitchen-table copy is a fallback for the book at the Starlet Motel reception. Each title counts once.",
+      "sources": [
+        "https://jeffed.studio/guides/gta-6/magazine-and-book/",
+        "https://leonidaguide.gg/en/map/poi/explore-gellhorn-156/"
+      ]
+    },
+    "comics-004": {
+      "n": 99,
+      "kind": "stop",
+      "step": "3-2",
+      "point": [-723, 1145],
+      "reason": "A second chance to read The Johnsons, on the same rack as Special Friends Force inside the Crosstown Xero Food Mart.",
+      "sources": [
+        "https://gtaafterdark.com/guides/comics-004/",
+        "https://gtatown.com/locations/comic-store-crosstown-ocomics004"
+      ]
+    },
+    "hidden-package-174": {
+      "n": 100,
+      "kind": "map",
+      "step": null,
+      "point": [-763, 1247],
+      "reason": "This marks the North Crosstown lab entrance one level below apartment 204. It belongs to Take Out Kitty Litter and has no confirmed separate pickup.",
+      "sources": [
+        "https://gtaafterdark.com/guides/hidden-package-174/",
+        "https://gta6.house/library/locations/north-crosstown-condo"
+      ]
+    },
+    "card-liberty-city-penetrators-016": {
+      "n": 101,
+      "kind": "optional",
+      "step": "3-2",
+      "point": [-761, 1252],
+      "reason": "The silver card is in the top-floor closet of apartment 204, one floor above the lab west of Jack of Hearts.",
+      "sources": [
+        "https://leonidawikis.com/en/collectibles/collectible-cards/liberty-city-penetrators",
+        "https://linkleung310.github.io/gtavi-atlas/en/guides/collectibles/cards-liberty-city-penetrators.html",
+        "https://gta6briefing.com/collectibles/liberty-city-penetrators-cards"
+      ]
+    },
+    "card-vice-city-manatees-011": {
+      "n": 102,
+      "kind": "optional",
+      "step": "3-10",
+      "point": [-622, 1134],
+      "reason": "Use the later Jack of Hearts visit after Tyrone’s labs. Apartment 108 has the silver card on the fridge, and one guide reports it may initially be a lab.",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/",
+        "https://gtaafterdark.com/guides/card-vice-city-manatees-011/",
+        "https://map.informant.gg/places/vice-city-manatees-card-anthony-ross-silver"
+      ]
+    },
+    "ahol-street-art-024": {
+      "n": 103,
+      "kind": "map",
+      "step": null,
+      "point": [-1463, -1318],
+      "reason": "Bucket 304 is in a shrub by the yellow apartments on SW 7th Avenue. The nearby Salton job is already a separate detour.",
+      "sources": [
+        "https://gta6.dexo.gg/place/gb-ahol-street-art-024",
+        "https://thegameswiki.com/gta6/wiki/ahol-street-art",
+        "https://www.powerpyx.com/gta-6-all-ahol-bucket-scan-locations/"
+      ]
+    },
+    "basketball-074": {
+      "n": 104,
+      "kind": "map",
+      "step": null,
+      "point": [-1424, -1344],
+      "reason": "The hoop is inside the Slator Towing work bay, separate from the nearby Salton apartment visit.",
+      "sources": [
+        "https://gtaafterdark.com/guides/basketball-074/",
+        "https://gta6proguide.com/wiki/hoop-25-vice-dale-county"
+      ]
+    },
+    "playlist-002": {
+      "n": 105,
+      "kind": "optional",
+      "step": "3-26",
+      "point": [-1050, 1392],
+      "reason": "The Twa Ponya Tattoo poster near the Del Rio Boulevard stops is one of four WAiNK scans for this playlist. Numbering differs by guide.",
+      "sources": [
+        "https://www.dexerto.com/wikis/gta-6/radio-stations/the-sniper-of-la-perle/",
+        "https://www.gta-companion.com/collectibles/unique-playlists"
+      ]
+    },
+    "ahol-street-art-057": {
+      "n": 106,
+      "kind": "map",
+      "step": null,
+      "point": [-436, 1845],
+      "reason": "The painted Stiffs Glue jug is Container 338 by the Coral Avenue B bus shelter. It is a separate street art scan outside the Stockyard offices.",
+      "sources": [
+        "https://gtaafterdark.com/guides/ahol-street-art-057/",
+        "https://modleonida.com/map/p/ahol-street-art-057/"
+      ]
+    },
+    "hidden-package-241": {
+      "n": 107,
+      "kind": "optional",
+      "step": "3-9",
+      "point": [-649, 1111],
+      "reason": "An indoor vent at the Crosstown lab. Tie the check to the job instead of sending players back to a cleared apartment.",
+      "sources": [
+        "https://gtaafterdark.com/guides/hidden-package-241/",
+        "https://gtahubmap.com/en/locations/wall-vent-cash/"
+      ]
+    },
+    "ahol-street-art-041": {
+      "n": 108,
+      "kind": "optional",
+      "step": "3-10",
+      "point": [-582, 1141],
+      "reason": "Outdoor scan close to New Avalon. It is separate from the fridge inside the apartment.",
+      "sources": [
+        "https://gtaafterdark.com/guides/ahol-street-art-041/",
+        "https://map.informant.gg/places/ahol-street-art-fridge-442"
+      ]
+    },
+    "comics-005": {
+      "n": 109,
+      "kind": "optional",
+      "step": "3-10",
+      "point": [-583, 1102],
+      "reason": "An alternative to the motel copy. Use apartment 8 as the reference because guides count floors differently.",
+      "sources": [
+        "https://gtaafterdark.com/guides/comics-005/",
+        "https://leonidanav.com/gta-6/collectibles/magazines-books-and-comics/"
+      ]
+    },
+    "magazine-135": {
+      "n": 110,
+      "kind": "unconfirmed",
+      "step": null,
+      "point": [-585, 1101],
+      "reason": "Two records differ by one letter and a few map units. A second reading credit is unverified. Keep both IDs separate.",
+      "sources": [
+        "https://gta6proguide.com/wiki/children-of-wizard-zang",
+        "https://gtaafterdark.com/guides/comics-005/"
+      ]
+    },
+    "hidden-package-333": {
+      "n": 111,
+      "kind": "map",
+      "step": null,
+      "point": [-579, 1100],
+      "reason": "Ordinary supplies by the TV. No distinct collection reward is documented.",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=hidden-packages",
+        "https://leonidanav.com/gta-6/collectibles/hidden-packages/"
+      ]
+    },
+    "hidden-package-191": {
+      "n": 112,
+      "kind": "map",
+      "step": null,
+      "point": [-594, 1086],
+      "reason": "A locked case on a different floor. No reliable evidence for a unique reward.",
+      "sources": [
+        "https://gtaafterdark.com/guides/hidden-package-191/",
+        "https://map.informant.gg/places/black-lockbox-3rd-floor-bedroom"
+      ]
+    },
+    "ahol-street-art-019": {
+      "n": 113,
+      "kind": "optional",
+      "step": "3-10",
+      "point": [-569, 1169],
+      "reason": "Street art by the mailboxes, near the billboard fridge. No indoor access required.",
+      "sources": [
+        "https://jeffed.studio/guides/gta-6/ahol-street-art/",
+        "https://progressbar.gg/gta6/street-art/"
+      ]
+    }
+  }
+}

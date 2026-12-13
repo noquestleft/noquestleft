@@ -42,6 +42,8 @@ These unofficial checklists draw on our local playthrough notes. The following e
 
 The Gear Up checklist uses the [GamesRadar+ walkthrough](https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/4/), [Jason’s house reading guide](https://gta6-japan.com/en/guides/jason-house-five-books-chapter-one/) and [Vice Keys fishing guide](https://getvicekeys.com/guides/gta-6-off-the-hook-magazine-fishing-spots).
 
+In GTA VI, expand **Optional detours** to see nearby collectibles, secrets and suggested return visits. A blue + pin takes you to a detour. Checking one saves that visit without advancing the main route or completing a chapter task.
+
 See the [GTA VI route review](ROUTE-REVIEW.md) for coverage, per-chapter references and the command to check a new atlas. The expandable sections contain gameplay spoilers.
 
 ## Using the campaign view

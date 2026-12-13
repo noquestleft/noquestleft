@@ -42,7 +42,7 @@
       "chapter": "1",
       "title": "Gear Up",
       "place": "Chuck’s Tackle & Shot",
-      "instruction": "Brian pediu que você se equipe na loja de Chuck. Antes de ir, faça os reparos e examine 3 livros e 2 revistas na casa de Jason. Ao guardar as tintas, procure Off the Hook no depósito do saco de pancadas.",
+      "instruction": "Brian pediu que você se equipe na loja de Chuck. Antes de ir, faça os reparos e examine 3 livros e 2 revistas na casa de Jason. Ao guardar as tintas, procure Off the Hook no depósito do saco de pancadas. Antes de sair, veja os desvios opcionais no quintal.",
       "gate": false,
       "tasks": [
         {
@@ -64,6 +64,11 @@
         { "id": "magazine-027", "point": [-2346, -5526] },
         { "id": "magazine-026", "point": [-2349, -5520] },
         { "id": "ammu-nation-006", "point": [-2131, -5539] }
+      ],
+      "detours": [
+        { "id": "basketball-092", "point": [-2342, -5530] },
+        { "id": "easter-egg-030", "point": [-2349, -5550] },
+        { "id": "easter-egg-132", "point": [-2350, -5568] }
       ]
     },
     {
@@ -76,7 +81,11 @@
       "tasks": [],
       "point": [-3085, -6611],
       "precision": "place",
-      "route": [{ "id": "magazine-090", "point": [-2944, -6530] }]
+      "route": [
+        { "id": "magazine-090", "point": [-2944, -6530] },
+        { "id": "hidden-package-036", "point": [-2899, -6538] }
+      ],
+      "detours": [{ "id": "easter-egg-175", "point": [-2948, -6524] }]
     },
     {
       "id": "1-5",
@@ -162,6 +171,11 @@
       "route": [
         { "id": "book-swap-007", "point": [-1936, -5485] },
         { "id": "hidden-package-001", "point": [-2032, -5709] }
+      ],
+      "detours": [
+        { "id": "basketball-091", "point": [-1926, -5456] },
+        { "id": "luxury-watch-038", "point": [-2072, -5682] },
+        { "id": "easter-egg-047", "point": [-2029, -5660] }
       ]
     },
     {
@@ -237,9 +251,14 @@
         { "id": "convenience-store-007", "point": [-2800, -6294] },
         { "id": "magazine-043", "point": [-1984, -5338] },
         { "id": "magazine-068", "point": [-1983, -5332] },
+        { "id": "card-right-wing-008", "point": [-2016, -5354] },
         { "id": "bar-013", "point": [-1898, -5504] }
       ],
-      "note": "Faça as compras após arrumar a casa. Antes de buscar Lucia, confira os cinco pedidos no diário. A ligação de Andy pode demorar."
+      "note": "Faça as compras após arrumar a casa. Antes de buscar Lucia, confira os cinco pedidos no diário. A ligação de Andy pode demorar.",
+      "detours": [
+        { "id": "basketball-100", "point": [-3222, -6739] },
+        { "id": "hidden-package-053", "point": [-2006, -5353] }
+      ]
     },
     {
       "id": "1-11",
@@ -357,7 +376,14 @@
       ],
       "point": [-6300, -6420],
       "precision": "place",
-      "route": [{ "id": "magazine-032", "point": [-6256, -6509] }]
+      "route": [
+        { "id": "card-los-santos-pounders-013", "point": [-6299, -6380] },
+        { "id": "magazine-032", "point": [-6256, -6509] }
+      ],
+      "detours": [
+        { "id": "hidden-package-201", "point": [-6347, -6451] },
+        { "id": "basketball-098", "point": [-6298, -6413] }
+      ]
     },
     {
       "id": "1-16",
@@ -476,6 +502,12 @@
       "route": [
         { "id": "card-los-santos-panic-001", "point": [-2397, -5594] },
         { "id": "magazine-058", "point": [-2472, -5657] }
+      ],
+      "detours": [
+        { "id": "basketball-094", "point": [-2384, -5635] },
+        { "id": "card-right-wing-003", "point": [-2330, -5635] },
+        { "id": "waink-sculpture-021", "point": [-2701, -4723] },
+        { "id": "card-ed-comics-024", "point": [-2644, -4725] }
       ]
     },
     {
@@ -738,7 +770,13 @@
       "route": [
         { "id": "card-legends-of-ratface-003", "point": [-6758, 3798] },
         { "id": "magazine-039", "point": [-6758, 3811] },
+        { "id": "cocaine-flamingo-015", "point": [-6759, 3833] },
         { "id": "collectible-card-104", "point": [-6416, 2739] }
+      ],
+      "detours": [
+        { "id": "magazine-122", "point": [-6800, 3736] },
+        { "id": "hidden-package-190", "point": [-6762, 3778] },
+        { "id": "easter-egg-167", "point": [-6786, 3816] }
       ]
     },
     {
@@ -848,6 +886,12 @@
         { "id": "magazine-156", "point": [-5332, 3513] },
         { "id": "magazine-155", "point": [-5349, 3512] },
         { "id": "magazine-083", "point": [-5312, 3462] }
+      ],
+      "detours": [
+        { "id": "easter-egg-091", "point": [-5339, 3515] },
+        { "id": "stunt-jump-043", "point": [-5306, 3498] },
+        { "id": "wyman-car-003", "point": [-6430, 2706], "ultimate": true },
+        { "id": "wyman-car-005", "point": [-6275, -6412], "ultimate": true }
       ]
     },
     {
@@ -1010,9 +1054,16 @@
       "precision": "place",
       "route": [
         { "id": "magazine-014", "point": [-691, 1210] },
-        { "id": "playlist-004", "point": [-678, 1200] }
+        { "id": "playlist-004", "point": [-678, 1200] },
+        { "id": "collectible-card-045", "point": [-659, 1171] },
+        { "id": "comics-003", "point": [-714, 1145] },
+        { "id": "comics-004", "point": [-723, 1145] }
       ],
-      "note": "Depois da missão, procure a publicação de @1010 com a Grotti no Snapmatic. Abra os comentários para ativar os murais. Se ainda não aparecer, confira de novo a cada missão."
+      "note": "Depois da missão, procure a publicação de @1010 com a Grotti no Snapmatic. Abra os comentários para ativar os murais. Se ainda não aparecer, confira de novo a cada missão.",
+      "detours": [
+        { "id": "ahol-street-art-033", "point": [-726, 1217] },
+        { "id": "card-liberty-city-penetrators-016", "point": [-761, 1252] }
+      ]
     },
     {
       "id": "3-3",
@@ -1172,14 +1223,18 @@
         {
           "id": "side-take-out-kitty-litter",
           "title": "Take Out Kitty Litter",
-          "detail": "Confira os laboratórios indicados por Tyrone.",
+          "detail": "Confira os laboratórios indicados por Tyrone. Em Crosstown e Salton, procure dinheiro nas saídas de ar antes de sair.",
           "deadline": "3-26",
           "timing": "review",
           "point": [-1081, 793]
         }
       ],
       "point": [-2618, 739],
-      "precision": "reference"
+      "precision": "reference",
+      "detours": [
+        { "id": "hidden-package-241", "point": [-649, 1111] },
+        { "id": "hidden-package-275", "point": [-1449, -1306] }
+      ]
     },
     {
       "id": "3-10",
@@ -1228,6 +1283,14 @@
       "route": [
         { "id": "magazine-014", "point": [-691, 1210], "from": "3-2" },
         { "id": "playlist-004", "point": [-678, 1200], "from": "3-2" }
+      ],
+      "detours": [
+        { "id": "card-vice-city-manatees-011", "point": [-622, 1134] },
+        { "id": "ahol-street-art-041", "point": [-582, 1141] },
+        { "id": "ahol-street-art-019", "point": [-569, 1169] },
+        { "id": "comics-005", "point": [-583, 1102] },
+        { "id": "hidden-package-124", "point": [-2349, -5532] },
+        { "id": "waink-curiosity-039", "point": [-2357, -5520] }
       ]
     },
     {
@@ -1395,9 +1458,12 @@
         { "id": "mural-002", "point": [-656, 970] },
         { "id": "mural-003", "point": [-1325, 739] },
         { "id": "mural-004", "point": [-477, -125] },
+        { "id": "collectible-card-060", "point": [-477, -163] },
         { "id": "mural-005", "point": [-490, -477] },
-        { "id": "vehicle-spawn-030", "point": [-1410, -1278] }
-      ]
+        { "id": "vehicle-spawn-030", "point": [-1410, -1278] },
+        { "id": "card-legends-of-ratface-029", "point": [-1416, -1245] }
+      ],
+      "detours": [{ "id": "ahol-street-art-002", "point": [-490, -171] }]
     },
     {
       "id": "3-15",
@@ -1535,6 +1601,11 @@
       "route": [
         { "id": "magazine-007", "point": [0, 3507] },
         { "id": "luxury-watch-003", "point": [-11, 3512] }
+      ],
+      "detours": [
+        { "id": "easter-egg-234", "point": [-19, 3511] },
+        { "id": "easter-egg-233", "point": [-19, 3522] },
+        { "id": "hidden-package-380", "point": [-13, 3528] }
       ]
     },
     {
@@ -1776,7 +1847,12 @@
         { "id": "card-right-wing-014", "point": [-490, 1225], "from": "3-3" },
         { "id": "magazine-057", "point": [-479, 1224], "from": "3-3" },
         { "id": "magazine-056", "point": [-478, 1218], "from": "3-3" },
-        { "id": "safehouse-007", "point": [-979, 1377] }
+        { "id": "safehouse-007", "point": [-979, 1377] },
+        { "id": "card-los-santos-panic-008", "point": [-989, 1348] }
+      ],
+      "detours": [
+        { "id": "ahol-street-art-042", "point": [-1019, 1342] },
+        { "id": "playlist-002", "point": [-1050, 1392] }
       ]
     },
     {
@@ -1792,6 +1868,11 @@
       "route": [
         { "id": "waink-sculpture-009", "point": [1990, 1562] },
         { "id": "safehouse-005", "point": [2000, 1584] }
+      ],
+      "detours": [
+        { "id": "easter-egg-195", "point": [1927, 1587] },
+        { "id": "basketball-038", "point": [1930, 1619] },
+        { "id": "basketball-039", "point": [1952, 1616] }
       ]
     },
     {
@@ -1863,7 +1944,8 @@
       ],
       "point": [1421, 1766],
       "precision": "place",
-      "route": [{ "id": "magazine-010", "point": [1430, 1747] }]
+      "route": [{ "id": "magazine-010", "point": [1430, 1747] }],
+      "detours": [{ "id": "easter-egg-037", "point": [1409, 1741] }]
     },
     {
       "id": "4-7",
@@ -1945,6 +2027,10 @@
       "route": [
         { "id": "stunt-jump-076", "point": [1488, 486] },
         { "id": "clothing-036", "point": [1763, -147] }
+      ],
+      "detours": [
+        { "id": "ahol-street-art-071", "point": [1483, 488] },
+        { "id": "style-magazine-012", "point": [1756, -203] }
       ]
     },
     {
@@ -2001,7 +2087,12 @@
       "precision": "area",
       "route": [
         { "id": "magazine-061", "point": [-464, 1791] },
+        { "id": "magazine-060", "point": [-467, 1816] },
         { "id": "card-americas-next-top-hooker-018", "point": [-1131, -986] }
+      ],
+      "detours": [
+        { "id": "card-ed-comics-016", "point": [-1114, -992] },
+        { "id": "collectible-card-069", "point": [-1168, -957] }
       ]
     },
     {
@@ -2017,6 +2108,9 @@
       "route": [
         { "id": "luxury-watch-031", "point": [-2334, -773] },
         { "id": "card-vice-city-narcos-027", "point": [-2313, -753] }
+      ],
+      "detours": [
+        { "id": "card-los-santos-corkers-028", "point": [-2341, -799] }
       ]
     },
     {
@@ -2220,7 +2314,12 @@
       "point": [1958, 1590],
       "precision": "place",
       "note": "Antes de pegar a carta na recepção, termine as pendências do capítulo e salve em outro espaço. A missão seguinte começa automaticamente.",
-      "route": []
+      "route": [],
+      "detours": [
+        { "id": "waink-landmark-024", "point": [602, -1846] },
+        { "id": "card-legends-of-ratface-034", "point": [558, -1838] },
+        { "id": "card-backyard-wrestling-008", "point": [580, -1838] }
+      ]
     },
     {
       "id": "4-25",
@@ -2310,7 +2409,8 @@
       "precision": "place",
       "route": [
         { "id": "standout-vehicle-268", "point": [-55, -946], "ultimate": true }
-      ]
+      ],
+      "detours": [{ "id": "hidden-package-273", "point": [-332, 1680] }]
     },
     {
       "id": "5-6",
@@ -2752,7 +2852,7 @@
           "instruction": "Help Jason make a delivery in the Keys. Find the packages in the water, then use the binoculars at camp to spot Donnie. Check the optional objective for Brian’s cash before boarding the seaplane."
         },
         "1-3": {
-          "instruction": "Brian wants you to gear up at Chuck’s shop. Before you go, make the repairs and examine 3 books and 2 magazines at Jason’s house. When you put the paint away, look for Off the Hook in the shed with the punching bag."
+          "instruction": "Brian wants you to gear up at Chuck’s shop. Before you go, make the repairs and examine 3 books and 2 magazines at Jason’s house. When you put the paint away, look for Off the Hook in the shed with the punching bag. Check the optional detours around the yard before you leave."
         },
         "1-4": {
           "instruction": "Take Ganado to Coastal Auto Care. Talk to Joey outside, get in the car and check the workshop menu for painting and engine repairs."
@@ -3314,7 +3414,7 @@
         },
         "side-take-out-kitty-litter": {
           "title": "Take Out Kitty Litter",
-          "detail": "Check out the laboratories recommended by Tyrone."
+          "detail": "Check the labs marked by Tyrone. In Crosstown and Salton, check the wall vents for cash before leaving."
         },
         "side-spin-on-this": {
           "title": "Spin On This",
@@ -3742,10 +3842,15 @@
           "magazine-040": "Examine Ashes of Glory {type} on the dresser by the bed. Then paint the bedroom wall.",
           "magazine-027": "Examine Off the Hook {type} on the workbench in the shed under the house, where you pick up the punching bag. Flip to “Go Where the Bird Flies” to mark the fishing spots.",
           "magazine-026": "Examine Body Copy {type} on the table by the weights on the back deck.",
-          "ammu-nation-006": "Each new title you read adds to the counter at the top right. Check all 3 books and 2 magazines before heading to Chuck’s shop."
+          "ammu-nation-006": "Each new title you read adds to the counter at the top right. Check all 3 books and 2 magazines before heading to Chuck’s shop.",
+          "basketball-092": "At the foot of the stairs at Jason’s house, grab the ball by the post near the green wall. Make one basket to register the hoop.",
+          "easter-egg-030": "Optional Easter egg · Before leaving the house, climb aboard the Marquis sailboat in the yard and check the GPS map at the helm.",
+          "easter-egg-132": "Optional Easter egg · Near the sailboat, look inside the trailer’s living room for evidence markers."
         },
         "1-4": {
-          "magazine-090": "After the garage, head east to the psychic shop. Read Dicked Down in Deep Space {type} on the table by the ladder out back."
+          "magazine-090": "After the garage, head east to the psychic shop. Read Dicked Down in Deep Space {type} on the table by the ladder out back.",
+          "easter-egg-175": "Optional Easter egg · After reading the book in the fortune teller’s yard, check the note in the black box in the back room if you can enter the shop.",
+          "hidden-package-036": "Next to the psychic shop, find the house with a dolphin mailbox. Facing the house, break the cocaine flamingo on the right with the black-and-white beak."
         },
         "1-5": {
           "waink-sculpture-022": "On foot, open WAiNK and scan the whale sculpture outside The Wonder Whale.",
@@ -3757,7 +3862,10 @@
         },
         "1-9": {
           "book-swap-007": "Read Killer Prom (Book Swap) on the tortoise-shaped shelf outside a house on Dolphin Dr.",
-          "hidden-package-001": "Pick up the Marquise Bernard card from the Los Santos Panic set on the barrel left of the Island Dreams entrance."
+          "hidden-package-001": "Pick up the Marquise Bernard card from the Los Santos Panic set on the barrel left of the Island Dreams entrance.",
+          "basketball-091": "On Dolphin Dr, two houses from the turtle bookshelf, look for the fish over the door. Get the ball from the garage and score once in the driveway.",
+          "luxury-watch-038": "At the party house on Dolphin Dr, take the outside stairs. If the door opens, pick up the Novak Laurent Alcázar watch on the table by the window in the first bedroom on the left.",
+          "easter-egg-047": "Before reaching the Island Dreams pier, look for the Skunk Ape flyer. If Kirk isn’t in your contacts yet, read the flyer to save his number."
         },
         "1-10": {
           "smash-n-grab-001": "After tidying up, order Lucia’s necklace at the counter in The Siren’s Chest. Set aside $475.",
@@ -3765,7 +3873,10 @@
           "convenience-store-007": "Buy three pink-marked items at the Mini Mart. Take the bag to Jason’s fridge before switching cars.",
           "magazine-043": "Read RX Men {type} on the rack at the Key Lento 24/7 gas station store.",
           "bar-013": "When you get the call, head to Manatee’s Rest. Ask the bartender “Andy?”, follow Andy and keep the clothes in the car for Lucia.",
-          "magazine-068": "If you missed Off the Hook {type} in the shed, look for another copy on the same rack. Skip it if already read."
+          "magazine-068": "If you missed Off the Hook {type} in the shed, look for another copy on the same rack. Skip it if already read.",
+          "basketball-100": "Near Barnacle Beauties, go behind The Red Lotus. Pick up the ball between the green container and the forklift, then score once by the fence.",
+          "hidden-package-053": "On the 24/7 gas station canopy, look near the giant cup for a hidden package separate from the card.",
+          "card-right-wing-008": "At the 24/7 station, take the ladder behind Marbles and jump to the pump canopy. Pick up the Right Wing (Bronze) card on the boards at the base of the giant cup."
         },
         "1-13": {
           "waink-landmark-028": "Scan the Badger R&D Tower across the street from Donnie’s trailer with WAiNK.",
@@ -3776,7 +3887,10 @@
           "safehouse-001": "After the mission, talk to Lucia in the morning and follow her to the balcony with the weights. Accept her invitation to meditate."
         },
         "1-15": {
-          "magazine-032": "Optional stop in Southwind. Examine Remote Strike {type} on the table between two chairs northeast of the Tiki Bar."
+          "magazine-032": "Optional stop in Southwind. Examine Remote Strike {type} on the table between two chairs northeast of the Tiki Bar.",
+          "hidden-package-201": "Before meeting Donnie, stop at Fanny’s Liquor Barn in Southwind. Look for the hidden package by the wall lit up in green.",
+          "card-los-santos-pounders-013": "Before meeting Donnie, follow Cangrejo St to the water in Southwind. Under the raised house, pick up the silver Maximus Goldbart card from the Los Santos Pounders set on the TV stand by the shed.",
+          "basketball-098": "Before meeting Donnie, visit the blue house at the end of Cangrejo St in Southwind. Pick up the ball between the table and porch and score in the driveway."
         },
         "1-16": {
           "easter-egg-162": "If Kirk isn’t in your contacts yet, read the Skunk Ape flyer on the noticeboard to the right of the Rusty Anchor entrance.",
@@ -3792,7 +3906,11 @@
         },
         "1-19": {
           "card-los-santos-panic-001": "West of Jason’s house, enter the yellow and white trailer on Peach Palm Dr. Pick up the Los Santos Panic card featuring Santiago Lopez on the nightstand.",
-          "magazine-058": "Optional stop before Tourist Trap. Examine Passion B.C. {type} on the corner of the bar at Tiki Touchdown, southwest of Jason’s house."
+          "magazine-058": "Optional stop before Tourist Trap. Examine Passion B.C. {type} on the corner of the bar at Tiki Touchdown, southwest of Jason’s house.",
+          "basketball-094": "In free roam, follow Peach Palm Dr to the green house at the turn toward Scuttlebutt Dr. Grab the ball to the right of the garage and score at the hoop above the door.",
+          "waink-sculpture-021": "In free roam, stop opposite Grassrivers Visitor Center. Use WAiNK to scan the animal statue on the median of Old Fort Rd.",
+          "card-ed-comics-024": "In free roam, take the outside stairs at Grassrivers Visitor Center. Climb the barrels by the railing to reach the roof. Look in the nest above the skylight for the orange Diagnosis card from Ed Comics Universe.",
+          "card-right-wing-003": "In free roam, follow Scuttlebutt Dr to the red-and-white trailer. Pick up The Educated Woman (White) from the Right Wing set on the steps beside the laundry basket."
         },
         "1-20": {
           "magazine-040": "Bedroom · check for Ashes of Glory {type} on the dresser by the bed."
@@ -3812,7 +3930,11 @@
         "2-7": {
           "card-legends-of-ratface-003": "Only after Dunk calls. Enter the red trailer with the satellite dish at Lost Vista. Find Swallow (Purple Card) on the cassette shelf in the living room.",
           "magazine-039": "In the same trailer, check the bedroom shelf for Dicked Down in Deep Space {type} if you still need it.",
-          "collectible-card-104": "Enter the far-left trailer at Scattered Pines. Look for General Surgeon (Pink Card) on the red fridge beside the radio."
+          "collectible-card-104": "Enter the far-left trailer at Scattered Pines. Look for General Surgeon (Pink Card) on the red fridge beside the radio.",
+          "hidden-package-190": "While in Lost Vista, check inside the pink house south of the trailer with the Swallow card for anabolics.",
+          "cocaine-flamingo-015": "In Lost Vista, go about 35 m north of the trailer with the Swallow card. Break the flamingo next to another trailer and check the collection count.",
+          "easter-egg-167": "In Lost Vista, look for the miniature golf course on the trailer roof west of the flamingo.",
+          "magazine-122": "If you missed the copy at the Starlet Motel, check the kitchen table at the marker southwest of the red trailer in Lost Vista. Read Help Me, Help You, Help Me {type}."
         },
         "2-9": {
           "side-mission-041": "Read Kyle’s McKittrick Farm flyer on the wall outside reception and call him.",
@@ -3820,7 +3942,11 @@
           "magazine-157": "Read Gellhorn International Raceway {type} on the left of the rack below the reception TV.",
           "magazine-156": "Read King Gator Adventure Golf {type} in the middle of the rack below the TV.",
           "magazine-155": "Read Rodgers Ranch & Shooting Range {type} on the right of the rack below the TV.",
-          "magazine-083": "Scan Dazzle {type} with WAiNK on the ground by the blue pool chair to unlock a hairstyle for Lucia."
+          "magazine-083": "Scan Dazzle {type} with WAiNK on the ground by the blue pool chair to unlock a hairstyle for Lucia.",
+          "easter-egg-091": "After coffee, look for three rubber ducks on a rooftop AC unit at the Starlet Motel. View the gnome from their side.",
+          "stunt-jump-043": "In free roam, take the gravel ramp at the roadworks by the Starlet Motel sign. Land cleanly and check the jump on the map.",
+          "wyman-car-003": "Ultimate Edition only. After Thrillbillies, collect the Dominator and wait for Wyman’s text. South of Dirt Merchants, use WAiNK to scan the ’67 Transgressor behind the hut by the broken fence.",
+          "wyman-car-005": "Ultimate Edition only. When Wyman requests the Riata after the Transgressor, return to Southwind. At the end of Cangrejo St, use WAiNK to scan the ’70 Riata wreck under the brown waterfront house."
         },
         "3-1": {
           "collectible-card-023": "Optional free-roam trip once Delights reopens in Port Gellhorn. Pick up Officer XXX — Jason (Card) on the bathroom counter by the sinks.",
@@ -3828,7 +3954,12 @@
         },
         "3-2": {
           "magazine-014": "Upstairs at the Jack of Hearts, read High Rollerz {type} on the hallway table west of the recording booths.",
-          "playlist-004": "In the eastern booth, use WAiNK to scan the poster on the crate. It’s one of four for The Sniper of La Perle playlist."
+          "playlist-004": "In the eastern booth, use WAiNK to scan the poster on the crate. It’s one of four for The Sniper of La Perle playlist.",
+          "collectible-card-045": "In free roam, climb the yellow exterior stairs at Vice City Pawn. Pick up Meghan (Bronze card) on the storeroom shelf by the jukebox and fan.",
+          "comics-003": "At the Crosstown Xero Food Mart, read Special Friends Force {type} on the back-right rack beside the refrigerator.",
+          "ahol-street-art-033": "In free roam, head northwest of Jack of Hearts. Use WAiNK to scan Ahol’s Chair 436, the black-and-white striped chair leaning against a wall.",
+          "comics-004": "If you missed the Alpha copy, read The Johnsons {type} next to Special Friends Force on the same rack at Xero Food Mart.",
+          "card-liberty-city-penetrators-016": "In free roam, find the orange-and-white building on Mirimar Drive west of Jack of Hearts. In top-floor apartment 204, pick up Alexander Avain (Silver card) on the closet floor between the bedroom and bathroom."
         },
         "3-3": {
           "card-right-wing-014": "On the ground floor at Bayside, enter the first room on the right. Pick up Right Wing (Red Card) on the table by the pool toys.",
@@ -3844,24 +3975,36 @@
           "mural-003": "Rockridge · take the Parlor Apartments elevator to the roof. Photograph the round structure to the west.",
           "mural-004": "Downtown · take the elevator at Extraction Service. From the northwest corner of the roof, photograph the lower rooftop to the west.",
           "mural-005": "Downtown · on the Compliance Theater roof, climb the southern antenna. Aim at the painting directly below.",
-          "vehicle-spawn-030": "After all five photos, check the message. Enter 1010 at Southside Storage in Salton. Register the Cheetah (Car) to keep it."
+          "vehicle-spawn-030": "After all five photos, check the message. Enter 1010 at Southside Storage in Salton. Register the Cheetah (Car) to keep it.",
+          "collectible-card-060": "After the Downtown photo, enter the alley off East Royale St and take the indoor stairs to the service balcony. If you still need Crystal (Standard card), look under the white chair by the boxes.",
+          "ahol-street-art-002": "At street level near Crystal’s balcony, look for a striped chair beside the alley dumpster. Scan it with WAiNK to register Ahol’s Chair 135.",
+          "card-legends-of-ratface-029": "In Salton, go north of Southside Storage to the covered apartment patio on SW 6th St. Pick up Swallow (Blue card) on the picnic table by the railing."
         },
         "3-15": {
           "magazine-109": "When you go upstairs to meet Andrea and Karim in the warehouse, read Lethal by Design {type} on the table if you missed it at Jason’s house."
         },
         "3-18": {
           "magazine-007": "In the Waning Sands house, read Endowed {type} on the living room bookshelf.",
-          "luxury-watch-003": "Pick up the B&G Ark Royal Ashore (Watch) on the dresser opposite the bed by the lamp before carrying Nicole out."
+          "luxury-watch-003": "Pick up the B&G Ark Royal Ashore (Watch) on the dresser opposite the bed by the lamp before carrying Nicole out.",
+          "easter-egg-234": "In free roam in Waning Sands, check the garage west of the watch marker. If the door is open, try the treadmill.",
+          "easter-egg-233": "In free roam in Waning Sands, look for the camera and lights in the garage northwest of the watch marker. Check the table by the protein bags.",
+          "hidden-package-380": "In free roam, find the garage just north of the watch marker in Waning Sands. If the side door is open, check the back-left corner for Purple Drank."
         },
         "3-20": {
           "card-los-santos-pounders-004": "Before leaving Hamlet, pick up Dravy Mease (Card) on the railing in front of Skeeter’s."
         },
         "3-26": {
-          "safehouse-007": "Del Rio Boulevard garage · check the laptop in Bayside for the code before leaving the apartment."
+          "safehouse-007": "Del Rio Boulevard garage · check the laptop in Bayside for the code before leaving the apartment.",
+          "card-los-santos-panic-008": "Before the heist, open the locked storage garage behind Tropical Thrift on Del Rio Boulevard. Pick up Terrance Ericks (Bronze card) from the back shelf.",
+          "ahol-street-art-042": "At the corner of Tropical Thrift by the rear gate, scan the blue side of Ahol’s Fridge 136 with WAiNK.",
+          "playlist-002": "Before the mission, enter Twa Ponya Tattoo in La Perle. Use WAiNK to scan the poster on the table by the entrance. It’s one of four needed to unlock The Sniper of La Perle."
         },
         "4-1": {
           "waink-sculpture-009": "To the right of the Y Hotel entrance, scan the three Princess Robot Bubblegum statues together with WAiNK. Return in free roam if needed.",
-          "safehouse-005": "For suite 701, leave the elevator on the seventh floor, turn left and follow the hall to the end."
+          "safehouse-005": "For suite 701, leave the elevator on the seventh floor, turn left and follow the hall to the end.",
+          "easter-egg-195": "Easter egg · On the ground floor of the Y Hotel, pause at the door to Treatment Room 03 to hear the conversation.",
+          "basketball-038": "On the same lower rooftop court at the Y Hotel, score at the west hoop too. Each hoop counts separately.",
+          "basketball-039": "In free roam, if you can reach the lower roof of the Y Hotel, score at the east hoop. The court is above street level."
         },
         "4-2": {
           "magazine-142": "Read Help Me, Help You, Help Me {type} on a table by the Y Hotel pool. Skip it if you read it at the Starlet Motel."
@@ -3872,7 +4015,8 @@
           "standout-vehicle-215": "Back at the Y Hotel, look for the black and gold Piccia Dragon Gate Furia at the valet stand. This is a random encounter."
         },
         "4-6": {
-          "magazine-010": "At Ajax Gym reception, read Body Copy {type} on the counter if you missed the copy at Jason’s house."
+          "magazine-010": "At Ajax Gym reception, read Body Copy {type} on the counter if you missed the copy at Jason’s house.",
+          "easter-egg-037": "Clue · In the Ajax Gym bathroom, scan the #NoFlushers flyer’s QR code with WAiNK. Check this off for the scan alone."
         },
         "4-8": {
           "magazine-130": "During Blood Sweat and Gear, read Remote Strike {type} on the pool table by the lockers at the Trauma Floor entrance.",
@@ -3880,15 +4024,21 @@
         },
         "4-9": {
           "stunt-jump-076": "As you leave the Cruda garage, look for the stunt jump ramp near the dealer’s car on the roof.",
-          "clothing-036": "At Nola in southern Ocean Beach, select the mannequin wearing the outfit you want to keep. Dre’Quan takes the other one."
+          "clothing-036": "At Nola in southern Ocean Beach, select the mannequin wearing the outfit you want to keep. Dre’Quan takes the other one.",
+          "ahol-street-art-071": "In free roam, look behind the pink building on Huevo Street by the Cruda y Asi parking lot. Scan Pallet 253 (Ahol street art) with WAiNK.",
+          "style-magazine-012": "After the mission, use the white side door of the Annabelle on Thompson Avenue. Take the elevator to the roof and read Spiky Bun & Framing {type}."
         },
         "4-12": {
           "magazine-061": "Before the Stockyard meeting, read Lights, Camera, Affirmative Action {type} on the table by the couches in the office between Lot6 and Stockyard Speedshop Rentals.",
-          "card-americas-next-top-hooker-018": "As Jason leaves the Velvet Palm room, go downstairs and turn left twice. Pick up Skyla (Card) on the floor by the reception chair before returning to the alley."
+          "card-americas-next-top-hooker-018": "As Jason leaves the Velvet Palm room, go downstairs and turn left twice. Pick up Skyla (Card) on the floor by the reception chair before returning to the alley.",
+          "magazine-060": "Before the Stockyard meeting, if the warehouse is open, look for the Pout · Tiger Eyes {type} magazine in the second-floor office.",
+          "card-ed-comics-016": "After the mission, return to Tequesta. Pick up Capsule (Light blue card) on the chess table in the courtyard between the buildings off SW 4th Avenue.",
+          "collectible-card-069": "In free roam, climb the shipping containers west of the two C-shaped motels in Tequesta. Look on top for Kelly (Purple card)."
         },
         "4-13": {
           "luxury-watch-031": "In free roam at the airport, check the public lost and found office. Look for the black ceramic B&G Ark Royal Ashore (Watch).",
-          "card-vice-city-narcos-027": "In the central terminal, look for Otis Adams (Teal Card) on the black chair against the wall."
+          "card-vice-city-narcos-027": "In the central terminal, look for Otis Adams (Teal Card) on the black chair against the wall.",
+          "card-los-santos-corkers-028": "Free roam only. Save first, as the restricted area may alert police. In the room behind the central terminal’s Lost & Found, look for Anthony Herndon (Silver card) under a folder on the middle tables."
         },
         "4-15": {
           "magazine-014": "If you missed High Rollerz {type}, look for issue 37 upstairs at Jack of Hearts in the hall west of the recording booths before entering the office.",
@@ -3907,7 +4057,25 @@
           "luxury-watch-022": "Before leaving storage, check the shelves of the cabinet on the left as you enter for the Crowex Ambassador (Watch)."
         },
         "5-5": {
-          "standout-vehicle-268": "Ultimate Edition only. After Honest Abe, select Parking B1 in the Pegassi Residences elevator. Look for the white Grotti Preziosa Cheetah with red stripes by the East Tower sign."
+          "standout-vehicle-268": "Ultimate Edition only. After Honest Abe, select Parking B1 in the Pegassi Residences elevator. Look for the white Grotti Preziosa Cheetah with red stripes by the East Tower sign.",
+          "hidden-package-273": "Once free roam returns after Honest Abe, revisit Raul’s garage in Stockyard. Upstairs, check the vent near the desk for cash."
+        },
+        "3-10": {
+          "hidden-package-124": "Optional trip to Key Lento once the red zone clears. At Jason’s house, open the box under the floorboards beside the bed. Take the photos and the Rainy Day Fund envelope ($5,000).",
+          "waink-curiosity-039": "When you return to Key Lento, look for Dolores under the back steps of Jason’s house. Scan the nest if WAiNK recognizes it.",
+          "card-vice-city-manatees-011": "On your return to Crosstown, find apartment 108 on the middle floor of New Avalon Apartments. If it is a home now, pick up Anthony Ross (Silver card) on the freezer door.",
+          "ahol-street-art-041": "In Crosstown, at the base of the Brian Bradley billboard, scan the blue side of Ahol’s Fridge 442 with WAiNK.",
+          "comics-005": "If you missed Children of Wizard Wang {type} at the motel, go up one flight in the building south of the Mirimar Drive C stop. Take the white door on the left and check the bedroom in apartment 8.",
+          "ahol-street-art-019": "Near the billboard, look under the steps by the mailboxes for Ahol’s containers. Scan the artwork with WAiNK."
+        },
+        "3-9": {
+          "hidden-package-275": "During Take Out Kitty Litter, once Tyrone marks the Salton apartment, enter through the open east window. Check the wall vent for cash before finishing the job.",
+          "hidden-package-241": "During Take Out Kitty Litter, if Tyrone marks the Crosstown lab, look for a rectangular wall vent near the floor. Check for cash before leaving."
+        },
+        "4-24": {
+          "waink-landmark-024": "Before picking up the hotel letter, visit Aqua Stadium on Gloriana Key in free roam. From outside the fence, aim WAiNK at the zigzag roof and scan the landmark.",
+          "card-legends-of-ratface-034": "Before taking the hotel letter, look beneath the waterfront stands at Aqua Stadium in free roam. Find Diddler (Blue card) in the storage space with the partly open shutter.",
+          "card-backyard-wrestling-008": "Before taking the hotel letter, if you can enter Aqua Stadium in free roam, follow the rusty walkway and climb the ladder. Find Judas Sterling (Card) by the hammer and garden gnomes."
         }
       },
       "itemNames": {
@@ -3918,13 +4086,13 @@
         "basketball-095": "3 — Mariana County",
         "basketball-098": "10 — Mariana County",
         "card-backyard-wrestling-008": "Backyard Wrestling: Judas Sterling",
-        "card-backyard-wrestling-010": "Backyard Wrestling · Katie K",
+        "card-backyard-wrestling-010": "Box · possible Katie K card",
         "card-backyard-wrestling-023": "Backyard Wrestling: L.Heavy (Standard)",
-        "card-delights-009": "Delights: Thelma (Standard)",
+        "card-delights-009": "Box · possible Thelma card",
         "card-ed-comics-024": "Ed Comics Universe: Diagnosis (Orange)",
         "card-legends-of-ratface-032": "The Legends of Ratface: iFred (Purple)",
-        "card-liberty-city-penetrators-003": "Liberty City Penetrators: Dimitri Petrov",
-        "card-liberty-city-swingers-005": "Liberty City Swingers: Steven Kendricks",
+        "card-liberty-city-penetrators-003": "Box · possible Dimitri Petrov card",
+        "card-liberty-city-swingers-005": "Box · possible Steven Kendricks card",
         "card-liberty-city-wrath-009": "Liberty City Wrath · Anthony Poke II",
         "card-liberty-city-wrath-020": "Liberty City Wrath: B'ryan Barnett (Gold)",
         "card-los-santos-corkers-005": "Los Santos Corkers: Carlos Larios (Gold)",
@@ -3938,7 +4106,7 @@
         "card-right-wing-014": "Right Wing (Red)",
         "card-vice-city-flamingos-003": "Vice City Flamingos: Jude Flores",
         "card-vice-city-flamingos-008": "Vice City Flamingos: Sammy Woodsworth",
-        "card-vice-city-flamingos-012": "Vice City Flamingos: Julian Hall",
+        "card-vice-city-flamingos-012": "Box · possible Julian Hall card",
         "card-vice-city-manatees-018": "Vice City Manatees: Tusi Taufua",
         "card-vice-city-narcos-001": "Vice City Narcos: Bryson Powers",
         "card-vice-city-narcos-027": "Vice City Narcos · Otis Adams",
@@ -3961,14 +4129,14 @@
         "hidden-package-103": "Cocaine flamingo",
         "hidden-package-124": "Jason’s emergency cash (after Chapter 1)",
         "hidden-package-201": "Cocaine brick by the green light",
-        "hidden-package-226": "Mailbox opposite the hanging couch",
+        "hidden-package-226": "Mailbox opposite the hanging couch · random loot",
         "hidden-package-236": "Cash in the back room wall vent",
         "hidden-package-256": "Cash in a wall vent at Kitty Litter Lab",
         "hidden-package-273": "Cash upstairs in Raul’s garage",
         "hidden-package-290": "Dolphin-shaped mailbox",
         "hidden-package-303": "Cash box in the staff section of the pallet room",
         "hidden-package-313": "Acid and Purple Drank on the Aqua Stadium catwalk",
-        "hidden-package-315": "Mailbox in front of the house",
+        "hidden-package-315": "Mailbox in front of the house · random loot",
         "hidden-package-370": "Cash and drugs in a Lock’N’Store unit",
         "luxury-watch-031": "B&G Ark Royal Ashore in black ceramic",
         "luxury-watch-038": "Luxury watch upstairs at the party house",
@@ -4015,7 +4183,92 @@
         "book-swap-007": "Killer Prom · Book swap",
         "hidden-package-138": "SBW hangar stash",
         "clothing-077": "Donnie’s aviators",
-        "luxury-watch-022": "Crowex Ambassador"
+        "luxury-watch-022": "Crowex Ambassador",
+        "waink-curiosity-039": "Dolores the snake",
+        "basketball-092": "6 — Mariana County",
+        "easter-egg-030": "Sailboat with Los Santos on the GPS",
+        "easter-egg-132": "Evidence markers in the trailer",
+        "easter-egg-156": "Arugula, Shirley’s dog",
+        "book-swap-008": "An Alien Love Saga",
+        "hidden-package-036": "Cocaine flamingo",
+        "hidden-package-330": "Manatee mailbox · random loot",
+        "hidden-package-095": "Mailbox · random loot",
+        "basketball-091": "8 — Mariana County",
+        "luxury-watch-007": "VR player’s safe · possible B&G Ark Royal Quantum",
+        "easter-egg-047": "Skunk Ape flyer",
+        "hidden-package-045": "Rooftop box · possible cash",
+        "hidden-package-053": "Cannabis stash on the gas station canopy",
+        "card-right-wing-008": "Right Wing (Bronze)",
+        "easter-egg-025": "Brian and Lori’s house",
+        "basketball-100": "1 — Mariana County",
+        "card-los-santos-pounders-003": "Box · possible Tyson Brooks card",
+        "card-backyard-wrestling-004": "Box · possible Danny McLean card",
+        "card-liberty-city-penetrators-004": "Box · possible Asher Rodriguez (Rookie) card",
+        "easter-egg-054": "Tower switch and button",
+        "card-vice-city-manatees-017": "Box · possible Jacob Snowman card",
+        "card-backyard-wrestling-011": "Blood Smith · unconfirmed location",
+        "easter-egg-050": "Mysterious figure near the tower",
+        "card-americas-next-top-hooker-003": "Box · possible Skyla card",
+        "card-liberty-city-swingers-001": "Box · possible Ricardo Zamudio card",
+        "card-liberty-city-wrath-004": "Box · possible Armando Ibarra Jr. card",
+        "card-americas-next-top-hooker-004": "Box · possible Kalvyn card",
+        "easter-egg-081": "Tower signal · step 1",
+        "hidden-package-141": "Dolphin mailbox · random loot",
+        "card-delights-007": "Box · possible Kandi card",
+        "card-backyard-wrestling-003": "Box · possible BAM Shovel card",
+        "wyman-car-005": "’70 Riata · part 2 of 3",
+        "card-vice-city-flamingos-032": "Julian Hall (Standard) · unconfirmed location",
+        "card-delights-001": "Box · possible Kandi (Standard) card",
+        "card-americas-next-top-hooker-010": "Box · possible Chastity card",
+        "basketball-094": "5 — Mariana County",
+        "easter-egg-142": "Streetbeefs cage panel",
+        "easter-egg-091": "Tommy Vercetti garden gnome",
+        "stunt-jump-043": "Starlet Motel Construction",
+        "hidden-package-190": "Anabolics",
+        "cocaine-flamingo-015": "Cocaine flamingo by the trailer",
+        "easter-egg-167": "Trailer rooftop mini golf",
+        "wyman-car-003": "’67 Transgressor · part 3 of 3",
+        "ahol-street-art-033": "Ahol’s Chair 436",
+        "comics-003": "Special Friends Force",
+        "card-legends-of-ratface-029": "The Legends of Ratface · Swallow (Blue)",
+        "collectible-card-060": "Delights · Crystal (Standard)",
+        "ahol-street-art-002": "Ahol’s Chair 135",
+        "hidden-package-275": "Cash in the wall vent",
+        "easter-egg-234": "Garage treadmill",
+        "easter-egg-233": "Video equipment in the garage",
+        "hidden-package-380": "Purple Drank in the garage",
+        "card-los-santos-panic-008": "Los Santos Panic · Terrance Ericks (Bronze)",
+        "ahol-street-art-042": "Ahol’s Fridge 136",
+        "easter-egg-037": "#NoFlushers QR code flyer",
+        "ahol-street-art-071": "Ahol’s Pallet 253",
+        "style-magazine-012": "Spiky Bun & Framing",
+        "card-ed-comics-016": "Ed Comics Universe · Capsule (Light Blue)",
+        "hidden-package-144": "Cannabis (2 bags)",
+        "collectible-card-069": "Jack of Hearts · Kelly (Purple)",
+        "hidden-package-040": "Cannabis stash at Aqua Stadium",
+        "card-legends-of-ratface-034": "The Legends of Ratface · Diddler (Blue)",
+        "card-legends-of-ratface-007": "The Legends of Ratface · The Diddler",
+        "hidden-package-202": "Dolphin mailbox · random contents",
+        "card-delights-018": "Dolphin mailbox · possible Daisy card",
+        "hidden-package-027": "Acid stash behind the Xero garage",
+        "hidden-package-030": "Mushrooms in the open fridge outside the trailer",
+        "card-right-wing-003": "The Educated Woman (White) · Right Wing card",
+        "magazine-122": "Help Me, Help You, Help Me",
+        "comics-004": "The Johnsons",
+        "hidden-package-174": "North Crosstown lab",
+        "card-liberty-city-penetrators-016": "Liberty City Penetrators · Alexander Avain (Silver)",
+        "card-vice-city-manatees-011": "Vice City Manatees · Anthony Ross (Silver)",
+        "ahol-street-art-024": "Ahol’s Bucket 304",
+        "basketball-074": "25 — Vice-Dale County",
+        "playlist-002": "The Sniper of La Perle · Twa Ponya Tattoo poster",
+        "ahol-street-art-057": "Stiffs Glue · Ahol’s Container 338",
+        "hidden-package-241": "Cash in the Crosstown wall vent",
+        "ahol-street-art-041": "Ahol’s Fridge 442",
+        "comics-005": "Children of Wizard Wang",
+        "magazine-135": "Children of Wizard Zang · unverified title",
+        "hidden-package-333": "Purple Drank on the TV cabinet",
+        "hidden-package-191": "Black lockbox in the third-floor bedroom",
+        "ahol-street-art-019": "Ahol’s containers"
       }
     },
     "es": {
@@ -4027,7 +4280,7 @@
           "instruction": "Ayuda a Jason con una entrega en los Keys. Busca los paquetes en el agua y usa los binoculares en el campamento para localizar a Donnie. Antes de subir al hidroavión, revisa el objetivo opcional del dinero de Brian."
         },
         "1-3": {
-          "instruction": "Brian te pide que te equipes en la tienda de Chuck. Antes de ir, haz las reparaciones y examina 3 libros y 2 revistas en casa de Jason. Al guardar la pintura, busca Off the Hook en el cobertizo del saco de boxeo."
+          "instruction": "Brian te pide que te equipes en la tienda de Chuck. Antes de ir, haz las reparaciones y examina 3 libros y 2 revistas en casa de Jason. Al guardar la pintura, busca Off the Hook en el cobertizo del saco de boxeo. Antes de salir, revisa los desvíos opcionales en el patio."
         },
         "1-4": {
           "instruction": "Lleve a Ganado a Coastal Auto Care. Habla con Joey afuera, súbete al auto y consulta el menú del taller para ver pintura y reparación de motor."
@@ -4589,7 +4842,7 @@
         },
         "side-take-out-kitty-litter": {
           "title": "Sacar la arena para gatos",
-          "detail": "Consulte los laboratorios recomendados por Tyrone."
+          "detail": "Revisa los laboratorios indicados por Tyrone. En Crosstown y Salton, busca dinero en las rejillas antes de salir."
         },
         "side-spin-on-this": {
           "title": "Gira sobre esto",
@@ -5017,10 +5270,15 @@
           "magazine-040": "Examina Ashes of Glory {type} en la cómoda junto a la cama. Después pinta la pared del dormitorio.",
           "magazine-027": "Examina Off the Hook {type} en el banco de trabajo del cobertizo bajo la casa, donde recoges el saco de boxeo. Pasa las páginas hasta «Go Where the Bird Flies» para marcar los puntos de pesca.",
           "magazine-026": "Examina Body Copy {type} en la mesa de la terraza trasera, junto a las pesas.",
-          "ammu-nation-006": "Cada lectura nueva aumenta el contador de la esquina superior derecha. Revisa los 3 libros y las 2 revistas antes de ir a la tienda de Chuck."
+          "ammu-nation-006": "Cada lectura nueva aumenta el contador de la esquina superior derecha. Revisa los 3 libros y las 2 revistas antes de ir a la tienda de Chuck.",
+          "basketball-092": "Al pie de la escalera de casa de Jason, recoge el balón junto al poste de la pared verde. Encesta una vez para registrar el aro.",
+          "easter-egg-030": "Secreto opcional · Antes de salir de casa, sube al velero Marquis del patio y mira el mapa del GPS junto al timón.",
+          "easter-egg-132": "Secreto opcional · Cerca del velero, busca los marcadores de pruebas en la sala del remolque."
         },
         "1-4": {
-          "magazine-090": "Al salir del taller, ve al este hasta la tienda de la vidente. Lee Dicked Down in Deep Space {type} en la mesa del patio trasero, junto a la escalera."
+          "magazine-090": "Al salir del taller, ve al este hasta la tienda de la vidente. Lee Dicked Down in Deep Space {type} en la mesa del patio trasero, junto a la escalera.",
+          "easter-egg-175": "Secreto opcional · Tras leer el libro en el patio de la vidente, si puedes entrar en la tienda, mira la nota de la caja negra en la trastienda.",
+          "hidden-package-036": "Junto a la tienda de la vidente, busca la casa con buzón de delfín. De frente a la casa, rompe el flamenco de cocaína de la derecha, con pico blanco y negro."
         },
         "1-5": {
           "waink-sculpture-022": "A pie, abre WAiNK y escanea la escultura de la ballena frente a The Wonder Whale.",
@@ -5032,7 +5290,10 @@
         },
         "1-9": {
           "book-swap-007": "Lee Killer Prom (Intercambio de libros) en la estantería con forma de tortuga frente a una casa en Dolphin Dr.",
-          "hidden-package-001": "Recoge la carta de Marquise Bernard, de Los Santos Panic, sobre el barril a la izquierda de la entrada de Island Dreams."
+          "hidden-package-001": "Recoge la carta de Marquise Bernard, de Los Santos Panic, sobre el barril a la izquierda de la entrada de Island Dreams.",
+          "basketball-091": "En Dolphin Dr, a dos casas de la estantería de tortuga, busca el pez sobre la puerta. Recoge el balón en el garaje y encesta en la entrada.",
+          "luxury-watch-038": "En la casa de la fiesta de Dolphin Dr, sube la escalera exterior. Si la puerta se abre, recoge el reloj Novak Laurent Alcázar de la mesa junto a la ventana del primer dormitorio a la izquierda.",
+          "easter-egg-047": "Antes de llegar al muelle de Island Dreams, busca el cartel del Skunk Ape. Si Kirk aún no está en tus contactos, léelo para guardar su número."
         },
         "1-10": {
           "smash-n-grab-001": "Tras ordenar la casa, encarga el collar para Lucia en el mostrador de The Siren’s Chest. Reserva $475.",
@@ -5040,7 +5301,10 @@
           "convenience-store-007": "Compra tres artículos con marca rosa en el Mini Mart. Lleva la bolsa a la nevera de Jason antes de cambiar de coche.",
           "magazine-043": "Lee RX Men {type} en el revistero de la tienda 24/7 de la gasolinera de Key Lento.",
           "bar-013": "Cuando recibas la llamada, ve al Manatee’s Rest. Pregunta al camarero «¿Andy?», sigue a Andy y guarda la ropa en el coche para recoger a Lucia.",
-          "magazine-068": "Si te faltó Off the Hook {type} en el cobertizo, busca otro ejemplar en el mismo revistero. Omítelo si ya lo leíste."
+          "magazine-068": "Si te faltó Off the Hook {type} en el cobertizo, busca otro ejemplar en el mismo revistero. Omítelo si ya lo leíste.",
+          "basketball-100": "Cerca de Barnacle Beauties, ve detrás de The Red Lotus. Recoge el balón entre el contenedor verde y la carretilla elevadora y encesta junto a la valla.",
+          "hidden-package-053": "En el techo de la gasolinera 24/7, junto al vaso gigante, hay un paquete oculto además de la carta.",
+          "card-right-wing-008": "En la gasolinera 24/7, sube por la escalera de detrás de Marbles y salta a la marquesina de los surtidores. Recoge la carta Right Wing (Bronze) en las tablas al pie del vaso gigante."
         },
         "1-13": {
           "waink-landmark-028": "Escanea con WAiNK la Badger R&D Tower que está al otro lado de la calle, frente al tráiler de Donnie.",
@@ -5051,7 +5315,10 @@
           "safehouse-001": "Tras la misión, habla con Lucia por la mañana y síguela hasta el balcón de las pesas. Acepta su invitación para meditar."
         },
         "1-15": {
-          "magazine-032": "Parada opcional en Southwind. Examina Remote Strike {type} en la mesa entre dos sillas al noreste del Tiki Bar."
+          "magazine-032": "Parada opcional en Southwind. Examina Remote Strike {type} en la mesa entre dos sillas al noreste del Tiki Bar.",
+          "hidden-package-201": "Antes de reunirte con Donnie, pasa por Fanny’s Liquor Barn en Southwind. Busca el paquete oculto junto a la pared iluminada de verde.",
+          "card-los-santos-pounders-013": "Antes de reunirte con Donnie, sigue Cangrejo St hasta el agua en Southwind. Bajo la casa elevada, recoge la carta plateada de Maximus Goldbart, de Los Santos Pounders, en el mueble de la tele junto al cobertizo.",
+          "basketball-098": "Antes de reunirte con Donnie, ve a la casa azul al final de Cangrejo St, en Southwind. Recoge el balón entre la mesa y el porche y encesta en la entrada."
         },
         "1-16": {
           "easter-egg-162": "Si aún no tienes el contacto de Kirk, lee el cartel del Skunk Ape en el tablón a la derecha de la entrada del Rusty Anchor.",
@@ -5067,7 +5334,11 @@
         },
         "1-19": {
           "card-los-santos-panic-001": "Al oeste de la casa de Jason, entra en el tráiler amarillo y blanco de Peach Palm Dr. Recoge la carta de Santiago Lopez de Los Santos Panic en la mesita de noche.",
-          "magazine-058": "Parada opcional antes de Tourist Trap. Examina Passion B.C. {type} en la esquina de la barra del Tiki Touchdown, al suroeste de la casa de Jason."
+          "magazine-058": "Parada opcional antes de Tourist Trap. Examina Passion B.C. {type} en la esquina de la barra del Tiki Touchdown, al suroeste de la casa de Jason.",
+          "basketball-094": "En modo libre, sigue Peach Palm Dr hasta la casa verde en la curva hacia Scuttlebutt Dr. Recoge el balón a la derecha del garaje y encesta en el aro sobre la puerta.",
+          "waink-sculpture-021": "En modo libre, detente frente al centro de visitantes de Grassrivers. Escanea con WAiNK la estatua de un animal en la mediana de Old Fort Rd.",
+          "card-ed-comics-024": "En modo libre, sube por la escalera exterior del centro de visitantes de Grassrivers. Usa los barriles junto a la barandilla para llegar al tejado. Recoge la carta naranja de Diagnosis, de Ed Comics Universe, en el nido sobre la claraboya.",
+          "card-right-wing-003": "En exploración libre, sigue por Scuttlebutt Dr hasta la caravana roja y blanca. Recoge la carta blanca de The Educated Woman, de la serie Right Wing, en los escalones junto al cesto de ropa."
         },
         "1-20": {
           "magazine-040": "Dormitorio · revisa Ashes of Glory {type} en la cómoda junto a la cama."
@@ -5087,7 +5358,11 @@
         "2-7": {
           "card-legends-of-ratface-003": "Solo después de la llamada de Dunk. En Lost Vista, entra en la caravana roja con antena parabólica. Busca Swallow (Carta morada) en la estantería de cintas del salón.",
           "magazine-039": "En la misma caravana, busca Dicked Down in Deep Space {type} en la estantería del dormitorio si todavía te falta.",
-          "collectible-card-104": "En Scattered Pines, entra en la caravana del extremo izquierdo. Busca General Surgeon (Carta rosa) en la nevera roja junto a la radio."
+          "collectible-card-104": "En Scattered Pines, entra en la caravana del extremo izquierdo. Busca General Surgeon (Carta rosa) en la nevera roja junto a la radio.",
+          "hidden-package-190": "En Lost Vista, entra en la casa rosa al sur del remolque con la carta Swallow. Busca los anabolizantes dentro.",
+          "cocaine-flamingo-015": "En Lost Vista, avanza unos 35 m al norte del remolque con la carta Swallow. Rompe el flamenco junto a otro remolque y revisa el contador de la colección.",
+          "easter-egg-167": "En Lost Vista, busca el minigolf en el techo del remolque al oeste del flamenco.",
+          "magazine-122": "Si te faltó la lectura del Starlet Motel, revisa la mesa de la cocina en el punto al suroeste del remolque rojo de Lost Vista. Lee Help Me, Help You, Help Me {type}."
         },
         "2-9": {
           "side-mission-041": "Lee el anuncio de Kyle sobre McKittrick Farm en la pared exterior de recepción y llámalo.",
@@ -5095,7 +5370,11 @@
           "magazine-157": "Lee Gellhorn International Raceway {type} a la izquierda del expositor bajo la tele de recepción.",
           "magazine-156": "Lee King Gator Adventure Golf {type} en el centro del expositor bajo la tele.",
           "magazine-155": "Lee Rodgers Ranch & Shooting Range {type} a la derecha del expositor bajo la tele.",
-          "magazine-083": "Escanea Dazzle {type} con WAiNK en el suelo junto a la silla azul de la piscina para desbloquear un peinado de Lucia."
+          "magazine-083": "Escanea Dazzle {type} con WAiNK en el suelo junto a la silla azul de la piscina para desbloquear un peinado de Lucia.",
+          "easter-egg-091": "Después del café, busca tres patitos sobre el aire acondicionado de la azotea del Starlet Motel. Mira el gnomo desde el lado de los patitos.",
+          "stunt-jump-043": "En modo libre, usa la rampa de grava de las obras junto al letrero del Starlet Motel. Aterriza bien y comprueba el salto en el mapa.",
+          "wyman-car-003": "Solo en Ultimate Edition. Tras Thrillbillies, recoge el Dominator y espera el SMS de Wyman. Al sur de Dirt Merchants, escanea el ’67 Transgressor con WAiNK detrás de la cabaña, junto a la valla rota.",
+          "wyman-car-005": "Solo en la edición Ultimate. Cuando Wyman pida el Riata después del Transgressor, vuelve a Southwind. Al final de Cangrejo St, usa WAiNK para escanear los restos del Riata del 70 bajo la casa marrón junto al agua."
         },
         "3-1": {
           "collectible-card-023": "Visita opcional en modo libre cuando reabra Delights en Port Gellhorn. Recoge a Officer XXX — Jason (Carta) en la encimera junto a los lavabos del baño.",
@@ -5103,7 +5382,12 @@
         },
         "3-2": {
           "magazine-014": "En la planta superior del Jack of Hearts, lee High Rollerz {type} en la mesa del pasillo al oeste de las cabinas de grabación.",
-          "playlist-004": "En la cabina este, usa WAiNK para escanear el póster sobre la caja. Es uno de los cuatro de la lista The Sniper of La Perle."
+          "playlist-004": "En la cabina este, usa WAiNK para escanear el póster sobre la caja. Es uno de los cuatro de la lista The Sniper of La Perle.",
+          "collectible-card-045": "En modo libre, sube la escalera amarilla exterior de Vice City Pawn. Recoge a Meghan (Carta de bronce) en la estantería del almacén junto a la gramola y el ventilador.",
+          "comics-003": "En el Xero Food Mart de Crosstown, lee Special Friends Force {type} en el expositor del fondo a la derecha, junto a la nevera.",
+          "ahol-street-art-033": "En modo libre, ve al noroeste del Jack of Hearts. Escanea con WAiNK la silla 436 de Ahol, de rayas blancas y negras, apoyada en la pared.",
+          "comics-004": "Si te faltó el ejemplar de Alpha, lee The Johnsons {type} junto a Special Friends Force en el mismo expositor del Xero Food Mart.",
+          "card-liberty-city-penetrators-016": "En modo libre, busca el edificio naranja y blanco de Mirimar Drive al oeste del Jack of Hearts. En el 204 de la última planta, recoge a Alexander Avain (Carta de plata) del suelo del armario entre el dormitorio y el baño."
         },
         "3-3": {
           "card-right-wing-014": "En la planta baja de Bayside, entra en la primera sala a la derecha. Recoge a Right Wing (Carta roja) en la mesita junto a los juguetes de piscina.",
@@ -5119,24 +5403,36 @@
           "mural-003": "Rockridge · sube a la azotea en el ascensor de Parlor Apartments. Fotografía la estructura redonda al oeste.",
           "mural-004": "Downtown · toma el ascensor de Extraction Service. Desde la esquina noroeste de la azotea, fotografía el tejado inferior al oeste.",
           "mural-005": "Downtown · en la azotea del Compliance Theater, sube a la antena sur. Apunta a la pintura de abajo.",
-          "vehicle-spawn-030": "Tras las cinco fotos, revisa el mensaje. Introduce 1010 en Southside Storage, en Salton. Registra el Cheetah (Coche) si quieres conservarlo."
+          "vehicle-spawn-030": "Tras las cinco fotos, revisa el mensaje. Introduce 1010 en Southside Storage, en Salton. Registra el Cheetah (Coche) si quieres conservarlo.",
+          "collectible-card-060": "Tras la foto de Downtown, entra en el callejón de East Royale St y sube por la escalera interior al balcón de servicio. Si te falta Crystal (Carta estándar), mira bajo la silla blanca junto a las cajas.",
+          "ahol-street-art-002": "A pie de calle, cerca del balcón de la carta Crystal, busca la silla de rayas junto al contenedor del callejón. Escanéala con WAiNK para registrar la silla 135 de Ahol.",
+          "card-legends-of-ratface-029": "En Salton, ve al norte de Southside Storage hasta el patio cubierto de los apartamentos de SW 6th St. Recoge a Swallow (Carta azul) en la mesa de pícnic junto a la barandilla."
         },
         "3-15": {
           "magazine-109": "Al subir para reunirte con Andrea y Karim en el almacén, lee Lethal by Design {type} en la mesa si te faltó el ejemplar de la casa de Jason."
         },
         "3-18": {
           "magazine-007": "En la casa de Waning Sands, lee Endowed {type} en la estantería del salón.",
-          "luxury-watch-003": "Recoge el B&G Ark Royal Ashore (Reloj) en la cómoda frente a la cama, junto a la lámpara, antes de sacar a Nicole en brazos."
+          "luxury-watch-003": "Recoge el B&G Ark Royal Ashore (Reloj) en la cómoda frente a la cama, junto a la lámpara, antes de sacar a Nicole en brazos.",
+          "easter-egg-234": "En modo libre en Waning Sands, revisa el garaje al oeste del marcador del reloj. Si la puerta está abierta, prueba la cinta de correr.",
+          "easter-egg-233": "En modo libre en Waning Sands, busca la cámara y las luces del garaje al noroeste del marcador del reloj. Revisa la mesa junto a las bolsas de proteína.",
+          "hidden-package-380": "En modo libre, busca el garaje justo al norte del marcador del reloj en Waning Sands. Si la puerta lateral está abierta, busca Purple Drank al fondo a la izquierda."
         },
         "3-20": {
           "card-los-santos-pounders-004": "Antes de salir de Hamlet, recoge a Dravy Mease (Carta) en la barandilla frente a Skeeter’s."
         },
         "3-26": {
-          "safehouse-007": "Garaje de Del Rio Boulevard · consulta el código en el portátil de Bayside antes de salir del apartamento."
+          "safehouse-007": "Garaje de Del Rio Boulevard · consulta el código en el portátil de Bayside antes de salir del apartamento.",
+          "card-los-santos-panic-008": "Antes del golpe, abre el garaje cerrado detrás de Tropical Thrift en Del Rio Boulevard. Recoge a Terrance Ericks (Carta de bronce) en la estantería del fondo.",
+          "ahol-street-art-042": "En la esquina de Tropical Thrift, junto al portón trasero, escanea con WAiNK el lateral azul de la nevera 136 de Ahol.",
+          "playlist-002": "Antes de la misión, entra en Twa Ponya Tattoo, en La Perle. Escanea con WAiNK el cartel de la mesa de la entrada. Es uno de los cuatro que desbloquean la lista The Sniper of La Perle."
         },
         "4-1": {
           "waink-sculpture-009": "A la derecha de la entrada del Y Hotel, escanea las tres estatuas de Princess Robot Bubblegum juntas con WAiNK. Si hace falta, vuelve en modo libre.",
-          "safehouse-005": "Para llegar a la suite 701, sal del ascensor en la séptima planta, gira a la izquierda y sigue hasta el final del pasillo."
+          "safehouse-005": "Para llegar a la suite 701, sal del ascensor en la séptima planta, gira a la izquierda y sigue hasta el final del pasillo.",
+          "easter-egg-195": "Easter egg · En la planta baja del Y Hotel, espera junto a la puerta de la consulta 03 para oír la conversación.",
+          "basketball-038": "En la misma cancha de la azotea inferior del Y Hotel, encesta también en el aro oeste. Cada aro cuenta por separado.",
+          "basketball-039": "En modo libre, si puedes llegar a la azotea inferior del Y Hotel, encesta en el aro este. La cancha está por encima de la calle."
         },
         "4-2": {
           "magazine-142": "Lee Help Me, Help You, Help Me {type} en una mesa junto a la piscina del Y Hotel. Si ya lo leíste en el Starlet Motel, puedes saltártelo."
@@ -5147,7 +5443,8 @@
           "standout-vehicle-215": "De vuelta al Y Hotel, busca el Piccia Dragon Gate Furia negro y dorado junto al aparcacoches. Es un encuentro aleatorio."
         },
         "4-6": {
-          "magazine-010": "En la recepción de Ajax Gym, lee Body Copy {type} en el mostrador si se te pasó el ejemplar de casa de Jason."
+          "magazine-010": "En la recepción de Ajax Gym, lee Body Copy {type} en el mostrador si se te pasó el ejemplar de casa de Jason.",
+          "easter-egg-037": "Pista · En el baño de Ajax Gym, escanea el código QR del folleto #NoFlushers con WAiNK. Marca aquí solo el escaneo."
         },
         "4-8": {
           "magazine-130": "En Blood Sweat and Gear, lee Remote Strike {type} en la mesa de billar junto a las taquillas, a la entrada del Trauma Floor.",
@@ -5155,15 +5452,21 @@
         },
         "4-9": {
           "stunt-jump-076": "Al salir del aparcamiento Cruda, busca la rampa del salto acrobático cerca del coche del vendedor, en la azotea.",
-          "clothing-036": "En la Nola del sur de Ocean Beach, elige el maniquí con el conjunto que quieras conservar. Dre’Quan se lleva el otro."
+          "clothing-036": "En la Nola del sur de Ocean Beach, elige el maniquí con el conjunto que quieras conservar. Dre’Quan se lleva el otro.",
+          "ahol-street-art-071": "En modo libre, busca detrás del edificio rosa de Huevo Street, junto al estacionamiento de Cruda y Asi. Escanea el palé 253 (Arte de Ahol) con WAiNK.",
+          "style-magazine-012": "Después de la misión, entra por la puerta blanca lateral del Annabelle en Thompson Avenue. Sube en ascensor a la azotea y lee Spiky Bun & Framing {type}."
         },
         "4-12": {
           "magazine-061": "Antes de la reunión en Stockyard, lee Lights, Camera, Affirmative Action {type} en la mesa junto a los sofás de la oficina entre Lot6 y Stockyard Speedshop Rentals.",
-          "card-americas-next-top-hooker-018": "Al salir de la habitación del Velvet Palm con Jason, baja y gira dos veces a la izquierda. Recoge a Skyla (Carta) en el suelo junto a la silla de recepción antes de volver al callejón."
+          "card-americas-next-top-hooker-018": "Al salir de la habitación del Velvet Palm con Jason, baja y gira dos veces a la izquierda. Recoge a Skyla (Carta) en el suelo junto a la silla de recepción antes de volver al callejón.",
+          "magazine-060": "Antes de la reunión en Stockyard, si el almacén está abierto, busca la revista Pout · Ojos de tigre {type} en la oficina del segundo piso.",
+          "card-ed-comics-016": "Después de la misión, vuelve a Tequesta. Recoge Capsule (Carta celeste) en la mesa de ajedrez del patio entre los edificios de SW 4th Avenue.",
+          "collectible-card-069": "En modo libre, sube a los contenedores al oeste de los dos moteles en forma de C de Tequesta. Busca arriba a Kelly (Carta morada)."
         },
         "4-13": {
           "luxury-watch-031": "En modo libre, revisa la oficina de objetos perdidos de la zona pública del aeropuerto. Busca el B&G Ark Royal Ashore (Reloj) de cerámica negra.",
-          "card-vice-city-narcos-027": "En la terminal central, busca a Otis Adams (Carta turquesa) en la silla negra junto a la pared."
+          "card-vice-city-narcos-027": "En la terminal central, busca a Otis Adams (Carta turquesa) en la silla negra junto a la pared.",
+          "card-los-santos-corkers-028": "Solo en modo libre. Guarda antes porque la zona restringida puede alertar a la policía. En la sala detrás de objetos perdidos de la terminal central, busca a Anthony Herndon (Carta plateada) bajo una carpeta en las mesas centrales."
         },
         "4-15": {
           "magazine-014": "Si te falta High Rollerz {type}, busca el número 37 arriba en Jack of Hearts, en el pasillo al oeste de las cabinas de grabación, antes de entrar en la oficina.",
@@ -5182,7 +5485,25 @@
           "luxury-watch-022": "Antes de salir del almacén, busca el Crowex Ambassador (Reloj) en los estantes del armario a la izquierda de la entrada."
         },
         "5-5": {
-          "standout-vehicle-268": "Solo en la Ultimate Edition. Tras Honest Abe, elige Parking B1 en el ascensor de Pegassi Residences. Busca el Grotti Preziosa Cheetah blanco con franjas rojas junto al letrero East Tower."
+          "standout-vehicle-268": "Solo en la Ultimate Edition. Tras Honest Abe, elige Parking B1 en el ascensor de Pegassi Residences. Busca el Grotti Preziosa Cheetah blanco con franjas rojas junto al letrero East Tower.",
+          "hidden-package-273": "Cuando vuelva el modo libre tras Honest Abe, regresa al garaje de Raul en Stockyard. Arriba, busca el dinero en la rejilla de ventilación junto a la mesa."
+        },
+        "3-10": {
+          "hidden-package-124": "Desvío opcional a Key Lento cuando desaparezca la zona roja. En casa de Jason, abre la caja bajo las tablas junto a la cama. Recoge las fotos y el sobre Rainy Day Fund ($5.000).",
+          "waink-curiosity-039": "Al volver a Key Lento, busca a Dolores bajo la escalera trasera de la casa de Jason. Escanea el nido si WAiNK lo reconoce.",
+          "card-vice-city-manatees-011": "Al volver a Crosstown, busca el 108 en la planta intermedia de New Avalon Apartments. Si ya es una vivienda, recoge a Anthony Ross (Carta de plata) en la puerta del congelador.",
+          "ahol-street-art-041": "En Crosstown, al pie de la valla publicitaria de Brian Bradley, escanea el lateral azul de la nevera 442 de Ahol con WAiNK.",
+          "comics-005": "Si te faltó Children of Wizard Wang {type} en el motel, sube un tramo de escaleras en el edificio al sur de la parada Mirimar Drive C. Entra por la puerta blanca a la izquierda y revisa el dormitorio del apartamento 8.",
+          "ahol-street-art-019": "Cerca de la valla, busca los contenedores de Ahol bajo la escalera, junto a los buzones. Escanea la obra con WAiNK."
+        },
+        "3-9": {
+          "hidden-package-275": "En Take Out Kitty Litter, cuando Tyrone marque el apartamento de Salton, entra por la ventana abierta del lado este. Busca dinero en la rejilla de la pared antes de terminar el encargo.",
+          "hidden-package-241": "En Take Out Kitty Litter, si Tyrone señala el laboratorio de Crosstown, busca la rejilla rectangular cerca del suelo. Revisa si hay dinero antes de salir."
+        },
+        "4-24": {
+          "waink-landmark-024": "Antes de recoger la carta del hotel, visita el Aqua Stadium en Gloriana Key en modo libre. Desde fuera de la valla, apunta WAiNK al techo en zigzag y registra el lugar.",
+          "card-legends-of-ratface-034": "Antes de recoger la carta del hotel, en modo libre, busca bajo las gradas junto al agua del Aqua Stadium. Busca a Diddler (Carta azul) en el depósito de la persiana entreabierta.",
+          "card-backyard-wrestling-008": "Antes de recoger la carta del hotel, si puedes entrar al Aqua Stadium en modo libre, sigue la pasarela oxidada y sube la escalera. Busca a Judas Sterling (Carta) junto al martillo y los gnomos."
         }
       },
       "itemNames": {
@@ -5193,13 +5514,13 @@
         "basketball-095": "3 — Mariana County",
         "basketball-098": "10 — Mariana County",
         "card-backyard-wrestling-008": "Backyard Wrestling: Judas Sterling",
-        "card-backyard-wrestling-010": "Backyard Wrestling · Katie K",
+        "card-backyard-wrestling-010": "Caja · posible carta de Katie K",
         "card-backyard-wrestling-023": "Backyard Wrestling: L.Heavy (estándar)",
-        "card-delights-009": "Delights: Thelma (estándar)",
+        "card-delights-009": "Caja · posible carta de Thelma",
         "card-ed-comics-024": "Ed Comics Universe: Diagnosis (naranja)",
         "card-legends-of-ratface-032": "The Legends of Ratface: iFred (morada)",
-        "card-liberty-city-penetrators-003": "Liberty City Penetrators: Dimitri Petrov",
-        "card-liberty-city-swingers-005": "Liberty City Swingers: Steven Kendricks",
+        "card-liberty-city-penetrators-003": "Caja · posible carta de Dimitri Petrov",
+        "card-liberty-city-swingers-005": "Caja · posible carta de Steven Kendricks",
         "card-liberty-city-wrath-009": "Liberty City Wrath · Anthony Poke II",
         "card-liberty-city-wrath-020": "Liberty City Wrath: B'ryan Barnett (oro)",
         "card-los-santos-corkers-005": "Los Santos Corkers: Carlos Larios (oro)",
@@ -5213,7 +5534,7 @@
         "card-right-wing-014": "Right Wing (roja)",
         "card-vice-city-flamingos-003": "Vice City Flamingos: Jude Flores",
         "card-vice-city-flamingos-008": "Vice City Flamingos: Sammy Woodsworth",
-        "card-vice-city-flamingos-012": "Vice City Flamingos: Julian Hall",
+        "card-vice-city-flamingos-012": "Caja · posible carta de Julian Hall",
         "card-vice-city-manatees-018": "Vice City Manatees: Tusi Taufua",
         "card-vice-city-narcos-001": "Vice City Narcos: Bryson Powers",
         "card-vice-city-narcos-027": "Vice City Narcos · Otis Adams",
@@ -5236,14 +5557,14 @@
         "hidden-package-103": "Flamenco de cocaína",
         "hidden-package-124": "Dinero de emergencia de Jason (después del capítulo 1)",
         "hidden-package-201": "Paquete de cocaína junto a la luz verde",
-        "hidden-package-226": "Buzón frente al sofá colgante",
+        "hidden-package-226": "Buzón frente al sofá colgante · contenido aleatorio",
         "hidden-package-236": "Dinero en la rejilla de ventilación de la trastienda",
         "hidden-package-256": "Dinero en el conducto de ventilación del laboratorio Kitty Litter",
         "hidden-package-273": "Dinero en la planta alta del garaje de Raul",
         "hidden-package-290": "Buzón con forma de delfín",
         "hidden-package-303": "Caja de dinero en la zona de empleados de la sala de palés",
         "hidden-package-313": "Ácido y Purple Drank en la pasarela del Aqua Stadium",
-        "hidden-package-315": "Buzón frente a la casa",
+        "hidden-package-315": "Buzón frente a la casa · contenido aleatorio",
         "hidden-package-370": "Dinero y drogas en el almacén Lock’N’Store",
         "luxury-watch-031": "B&G Ark Royal Ashore de cerámica negra",
         "luxury-watch-038": "Reloj de lujo en la planta alta de la casa de fiestas",
@@ -5290,7 +5611,92 @@
         "book-swap-007": "Killer Prom · Intercambio de libros",
         "hidden-package-138": "Escondite del hangar SBW",
         "clothing-077": "Gafas de aviador de Donnie",
-        "luxury-watch-022": "Crowex Ambassador"
+        "luxury-watch-022": "Crowex Ambassador",
+        "waink-curiosity-039": "Dolores, la serpiente",
+        "basketball-092": "6 — Mariana County",
+        "easter-egg-030": "Velero con Los Santos en el GPS",
+        "easter-egg-132": "Marcadores de pruebas en el remolque",
+        "easter-egg-156": "Arugula, el perro de Shirley",
+        "book-swap-008": "An Alien Love Saga",
+        "hidden-package-036": "Flamenco de cocaína",
+        "hidden-package-330": "Buzón de manatí · contenido aleatorio",
+        "hidden-package-095": "Buzón · contenido aleatorio",
+        "basketball-091": "8 — Mariana County",
+        "luxury-watch-007": "Caja fuerte del jugador de RV · posible B&G Ark Royal Quantum",
+        "easter-egg-047": "Folleto del Skunk Ape",
+        "hidden-package-045": "Caja en la azotea · puede contener dinero",
+        "hidden-package-053": "Marihuana en la marquesina de la gasolinera",
+        "card-right-wing-008": "Right Wing (bronce)",
+        "easter-egg-025": "Casa de Brian y Lori",
+        "basketball-100": "1 — Mariana County",
+        "card-los-santos-pounders-003": "Caja · posible carta de Tyson Brooks",
+        "card-backyard-wrestling-004": "Caja · posible carta de Danny McLean",
+        "card-liberty-city-penetrators-004": "Caja · posible carta de Asher Rodriguez (novato)",
+        "easter-egg-054": "Palanca y botón de la torre",
+        "card-vice-city-manatees-017": "Caja · posible carta de Jacob Snowman",
+        "card-backyard-wrestling-011": "Blood Smith · ubicación sin confirmar",
+        "easter-egg-050": "Figura misteriosa cerca de la torre",
+        "card-americas-next-top-hooker-003": "Caja · posible carta de Skyla",
+        "card-liberty-city-swingers-001": "Caja · posible carta de Ricardo Zamudio",
+        "card-liberty-city-wrath-004": "Caja · posible carta de Armando Ibarra Jr.",
+        "card-americas-next-top-hooker-004": "Caja · posible carta de Kalvyn",
+        "easter-egg-081": "Señal de la torre · paso 1",
+        "hidden-package-141": "Buzón de delfín · contenido aleatorio",
+        "card-delights-007": "Caja · posible carta de Kandi",
+        "card-backyard-wrestling-003": "Caja · posible carta de BAM Shovel",
+        "wyman-car-005": "’70 Riata · pieza 2 de 3",
+        "card-vice-city-flamingos-032": "Julian Hall (estándar) · ubicación sin confirmar",
+        "card-delights-001": "Caja · posible carta de Kandi (estándar)",
+        "card-americas-next-top-hooker-010": "Caja · posible carta de Chastity",
+        "basketball-094": "5 — Mariana County",
+        "easter-egg-142": "Panel de Streetbeefs",
+        "easter-egg-091": "Gnomo de jardín de Tommy Vercetti",
+        "stunt-jump-043": "Obras del Starlet Motel",
+        "hidden-package-190": "Anabolizantes",
+        "cocaine-flamingo-015": "Flamenco de cocaína junto a la caravana",
+        "easter-egg-167": "Minigolf en el techo de la caravana",
+        "wyman-car-003": "’67 Transgressor · pieza 3 de 3",
+        "ahol-street-art-033": "Silla 436 de Ahol",
+        "comics-003": "Special Friends Force",
+        "card-legends-of-ratface-029": "The Legends of Ratface · Swallow (azul)",
+        "collectible-card-060": "Delights · Crystal (estándar)",
+        "ahol-street-art-002": "Silla 135 de Ahol",
+        "hidden-package-275": "Dinero en el conducto de ventilación",
+        "easter-egg-234": "Cinta de correr en el garaje",
+        "easter-egg-233": "Equipo de grabación en el garaje",
+        "hidden-package-380": "Purple Drank en el garaje",
+        "card-los-santos-panic-008": "Los Santos Panic · Terrance Ericks (bronce)",
+        "ahol-street-art-042": "Nevera 136 de Ahol",
+        "easter-egg-037": "Folleto con el código QR de #NoFlushers",
+        "ahol-street-art-071": "Palé 253 de Ahol",
+        "style-magazine-012": "Spiky Bun & Framing",
+        "card-ed-comics-016": "Ed Comics Universe · Capsule (azul claro)",
+        "hidden-package-144": "Marihuana (2 bolsas)",
+        "collectible-card-069": "Jack of Hearts · Kelly (morada)",
+        "hidden-package-040": "Alijo de marihuana en el Aqua Stadium",
+        "card-legends-of-ratface-034": "The Legends of Ratface · Diddler (azul)",
+        "card-legends-of-ratface-007": "The Legends of Ratface · The Diddler",
+        "hidden-package-202": "Buzón de delfín · contenido aleatorio",
+        "card-delights-018": "Buzón de delfín · posible carta de Daisy",
+        "hidden-package-027": "Paquetes de ácido detrás del taller de Xero",
+        "hidden-package-030": "Setas en la nevera abierta frente a la caravana",
+        "card-right-wing-003": "Carta blanca de The Educated Woman · Right Wing",
+        "magazine-122": "Help Me, Help You, Help Me",
+        "comics-004": "The Johnsons",
+        "hidden-package-174": "Laboratorio de Crosstown Norte",
+        "card-liberty-city-penetrators-016": "Liberty City Penetrators · Alexander Avain (plata)",
+        "card-vice-city-manatees-011": "Vice City Manatees · Anthony Ross (plata)",
+        "ahol-street-art-024": "Cubo 304 de Ahol",
+        "basketball-074": "25 — Vice-Dale County",
+        "playlist-002": "The Sniper of La Perle · cartel de Twa Ponya Tattoo",
+        "ahol-street-art-057": "Stiffs Glue · bidón 338 de Ahol",
+        "hidden-package-241": "Dinero en la rejilla de Crosstown",
+        "ahol-street-art-041": "Nevera 442 de Ahol",
+        "comics-005": "Children of Wizard Wang",
+        "magazine-135": "Children of Wizard Zang · título sin confirmar",
+        "hidden-package-333": "Purple Drank en el mueble del televisor",
+        "hidden-package-191": "Caja negra cerrada en el dormitorio del tercer piso",
+        "ahol-street-art-019": "Contenedores de Ahol"
       }
     }
   },
@@ -5498,10 +5904,15 @@
       "magazine-040": "Examine Ashes of Glory {type} na cômoda junto à cama. Depois, pinte a parede do quarto.",
       "magazine-027": "Examine Off the Hook {type} na bancada do depósito embaixo da casa, onde você pega o saco de pancadas. Folheie até “Go Where the Bird Flies” para marcar os pontos de pesca.",
       "magazine-026": "Examine Body Copy {type} na mesa da varanda dos fundos, ao lado dos pesos.",
-      "ammu-nation-006": "Cada leitura nova aumenta o contador no canto superior direito. Confira os 3 livros e as 2 revistas antes de ir à loja de Chuck."
+      "ammu-nation-006": "Cada leitura nova aumenta o contador no canto superior direito. Confira os 3 livros e as 2 revistas antes de ir à loja de Chuck.",
+      "basketball-092": "Ao pé da escada da casa de Jason, pegue a bola junto ao pilar da parede verde. Acerte uma cesta para registrá-la.",
+      "easter-egg-030": "Easter egg opcional · Antes de sair de casa, suba no veleiro Marquis no quintal e confira o mapa no GPS junto ao leme.",
+      "easter-egg-132": "Easter egg opcional · Perto do veleiro, olhe na sala do trailer e procure as etiquetas de perícia."
     },
     "1-4": {
-      "magazine-090": "Depois da oficina, siga para leste até a loja da vidente. Leia Dicked Down in Deep Space {type} na mesa do quintal, perto da escada."
+      "magazine-090": "Depois da oficina, siga para leste até a loja da vidente. Leia Dicked Down in Deep Space {type} na mesa do quintal, perto da escada.",
+      "easter-egg-175": "Easter egg opcional · Depois de ler o livro no quintal da vidente, se conseguir entrar na loja, confira o bilhete na caixa preta da sala dos fundos.",
+      "hidden-package-036": "Ao lado da loja da vidente, procure a casa com caixa de correio de golfinho. De frente para a casa, quebre o flamingo de cocaína à direita, de bico preto e branco."
     },
     "1-5": {
       "waink-sculpture-022": "A pé, abra o WAiNK e escaneie a escultura da baleia em frente à loja The Wonder Whale.",
@@ -5513,7 +5924,10 @@
     },
     "1-9": {
       "book-swap-007": "Leia Killer Prom (Troca de livros) na estante em forma de tartaruga em frente a uma casa na Dolphin Dr.",
-      "hidden-package-001": "Pegue a carta de Marquise Bernard, dos Los Santos Panic, no barril à esquerda da entrada da Island Dreams."
+      "hidden-package-001": "Pegue a carta de Marquise Bernard, dos Los Santos Panic, no barril à esquerda da entrada da Island Dreams.",
+      "basketball-091": "Na Dolphin Dr, a duas casas da estante de tartaruga, procure o peixe sobre a porta. Pegue a bola na garagem e faça uma cesta na entrada.",
+      "luxury-watch-038": "Na casa da festa na Dolphin Dr, suba a escada externa. Se a porta abrir, pegue o relógio Novak Laurent Alcázar na mesa junto à janela do primeiro quarto à esquerda.",
+      "easter-egg-047": "Antes do píer da Island Dreams, procure o cartaz do Skunk Ape. Se Kirk ainda não estiver nos contatos, leia o cartaz para salvar o número dele."
     },
     "1-10": {
       "smash-n-grab-001": "Depois de arrumar a casa, encomende o colar para Lucia no balcão da The Siren’s Chest. Reserve $475.",
@@ -5521,7 +5935,10 @@
       "convenience-store-007": "Compre três itens com marca rosa no Mini Mart. Leve a sacola à geladeira da casa de Jason antes de trocar de carro.",
       "magazine-043": "Na loja 24/7 do posto de Key Lento, examine RX Men {type} no revisteiro.",
       "bar-013": "Assim que receber a ligação, vá ao Manatee’s Rest. Escolha “Andy?” com o atendente, siga Andy e guarde as roupas no carro para buscar Lucia.",
-      "magazine-068": "Se perdeu Off the Hook {type} no depósito, procure outra cópia no mesmo revisteiro. Se já leu, pode pular."
+      "magazine-068": "Se perdeu Off the Hook {type} no depósito, procure outra cópia no mesmo revisteiro. Se já leu, pode pular.",
+      "basketball-100": "Perto da Barnacle Beauties, vá aos fundos do The Red Lotus. Pegue a bola entre o contêiner verde e a empilhadeira e faça uma cesta junto à cerca.",
+      "hidden-package-053": "Na cobertura do posto 24/7, perto do copo gigante, há um pacote escondido além da carta.",
+      "card-right-wing-008": "No posto 24/7, suba pela escada atrás do Marbles e pule para a cobertura das bombas. Pegue a carta Right Wing (Bronze) nas tábuas ao pé do copo gigante."
     },
     "1-13": {
       "waink-landmark-028": "Do outro lado da rua do trailer de Donnie, escaneie a Badger R&D Tower com o WAiNK.",
@@ -5532,7 +5949,10 @@
       "safehouse-001": "Após a missão, fale com Lucia de manhã e siga-a até a varanda dos pesos. Aceite o convite para meditar."
     },
     "1-15": {
-      "magazine-032": "Parada opcional em Southwind. Examine Remote Strike {type} na mesa entre duas cadeiras, a nordeste do Tiki Bar."
+      "magazine-032": "Parada opcional em Southwind. Examine Remote Strike {type} na mesa entre duas cadeiras, a nordeste do Tiki Bar.",
+      "hidden-package-201": "Antes de encontrar Donnie, passe no Fanny’s Liquor Barn, em Southwind. Procure o pacote escondido junto à parede iluminada de verde.",
+      "card-los-santos-pounders-013": "Antes de encontrar Donnie, siga a Cangrejo St até a água, em Southwind. Sob a casa elevada, pegue a carta prateada de Maximus Goldbart, dos Los Santos Pounders, no móvel da TV junto ao depósito.",
+      "basketball-098": "Antes de encontrar Donnie, vá à casa azul no fim da Cangrejo St, em Southwind. Pegue a bola entre a mesa e a varanda e faça uma cesta na entrada."
     },
     "1-16": {
       "easter-egg-162": "Se ainda não tem o contato de Kirk, leia o cartaz do Skunk Ape no mural à direita da entrada do Rusty Anchor.",
@@ -5548,7 +5968,11 @@
     },
     "1-19": {
       "card-los-santos-panic-001": "A oeste da casa de Jason, entre no trailer amarelo e branco da Peach Palm Dr. Pegue a carta de Santiago Lopez, dos Los Santos Panic, na mesa de cabeceira.",
-      "magazine-058": "Parada opcional antes de Tourist Trap. Examine Passion B.C. {type} no canto do balcão do Tiki Touchdown, a sudoeste da casa de Jason."
+      "magazine-058": "Parada opcional antes de Tourist Trap. Examine Passion B.C. {type} no canto do balcão do Tiki Touchdown, a sudoeste da casa de Jason.",
+      "basketball-094": "Em exploração livre, siga a Peach Palm Dr até a casa verde na curva para a Scuttlebutt Dr. Pegue a bola à direita da garagem e faça uma cesta acima do portão.",
+      "waink-sculpture-021": "Em exploração livre, pare em frente ao centro de visitantes de Grassrivers. Escaneie com o WAiNK a estátua de um animal no canteiro central da Old Fort Rd.",
+      "card-ed-comics-024": "Em exploração livre, suba a escada externa do centro de visitantes de Grassrivers. Use os barris junto à grade para subir ao telhado. Pegue a carta laranja de Diagnosis, da série Ed Comics Universe, no ninho acima da claraboia.",
+      "card-right-wing-003": "Em exploração livre, siga pela Scuttlebutt Dr até o trailer vermelho e branco. Pegue a carta branca de The Educated Woman, da série Right Wing, nos degraus junto ao cesto de roupa."
     },
     "1-20": {
       "magazine-040": "Quarto · confira Ashes of Glory {type} na cômoda junto à cama."
@@ -5568,7 +5992,11 @@
     "2-7": {
       "card-legends-of-ratface-003": "Só após o telefonema de Dunk. Em Lost Vista, entre no trailer vermelho com antena parabólica. Procure Swallow (Carta roxa) na estante de fitas da sala.",
       "magazine-039": "No quarto do mesmo trailer, leia Dicked Down in Deep Space {type} na estante, caso ainda falte na coleção.",
-      "collectible-card-104": "Em Scattered Pines, entre no trailer da ponta esquerda. Procure General Surgeon (Carta rosa) sobre a geladeira vermelha, ao lado do rádio."
+      "collectible-card-104": "Em Scattered Pines, entre no trailer da ponta esquerda. Procure General Surgeon (Carta rosa) sobre a geladeira vermelha, ao lado do rádio.",
+      "hidden-package-190": "Na visita a Lost Vista, entre na casa rosa ao sul do trailer da carta Swallow. Procure os anabolizantes lá dentro.",
+      "cocaine-flamingo-015": "Em Lost Vista, siga cerca de 35 m ao norte do trailer da carta Swallow. Quebre o flamingo junto a outro trailer e confira o contador da coleção.",
+      "easter-egg-167": "Em Lost Vista, olhe para o teto do trailer a oeste do flamingo. Procure o campo de minigolfe.",
+      "magazine-122": "Se perdeu a leitura no Starlet Motel, confira a mesa da cozinha no ponto a sudoeste do trailer vermelho de Lost Vista. Leia Help Me, Help You, Help Me {type}."
     },
     "2-9": {
       "side-mission-041": "Leia o anúncio de Kyle (McKittrick Farm) na parede externa da recepção e ligue para ele.",
@@ -5576,7 +6004,11 @@
       "magazine-157": "Leia Gellhorn International Raceway {type} à esquerda no expositor sob a TV da recepção.",
       "magazine-156": "Leia King Gator Adventure Golf {type} no centro do expositor sob a TV.",
       "magazine-155": "Leia Rodgers Ranch & Shooting Range {type} à direita no expositor sob a TV.",
-      "magazine-083": "Com o WAiNK, escaneie Dazzle {type} no chão junto à cadeira azul da piscina para liberar um penteado de Lucia."
+      "magazine-083": "Com o WAiNK, escaneie Dazzle {type} no chão junto à cadeira azul da piscina para liberar um penteado de Lucia.",
+      "easter-egg-091": "Após o café, procure os três patinhos sobre o ar-condicionado no telhado do Starlet Motel. Olhe o gnomo pelo lado dos patinhos.",
+      "stunt-jump-043": "Em modo livre, use a rampa de cascalho na obra junto à placa do Starlet Motel. Aterrisse em segurança e confira o salto no mapa.",
+      "wyman-car-003": "Só na Ultimate Edition. Após Thrillbillies, pegue o Dominator e aguarde o SMS de Wyman. Ao sul da Dirt Merchants, escaneie o ’67 Transgressor com o WAiNK atrás da cabana, junto à cerca quebrada.",
+      "wyman-car-005": "Somente na edição Ultimate. Quando Wyman pedir o Riata após o Transgressor, volte a Southwind. No fim da Cangrejo St, use o WAiNK para escanear a carcaça do Riata 70 sob a casa marrom junto à água."
     },
     "3-1": {
       "collectible-card-023": "Retorno opcional em modo livre, quando o Delights reabrir em Port Gellhorn. Pegue Officer XXX — Jason (Carta) na bancada junto às pias do banheiro.",
@@ -5584,7 +6016,12 @@
     },
     "3-2": {
       "magazine-014": "No andar de cima do Jack of Hearts, leia High Rollerz {type} na mesa do corredor a oeste das cabines de gravação.",
-      "playlist-004": "Na cabine leste, use o WAiNK para escanear o pôster sobre a caixa. É um dos quatro da playlist The Sniper of La Perle."
+      "playlist-004": "Na cabine leste, use o WAiNK para escanear o pôster sobre a caixa. É um dos quatro da playlist The Sniper of La Perle.",
+      "collectible-card-045": "Em modo livre, suba a escada amarela externa da Vice City Pawn. Pegue Meghan (Carta de bronze) na estante junto à jukebox e ao ventilador do depósito.",
+      "comics-003": "No Xero Food Mart de Crosstown, leia Special Friends Force {type} no expositor do fundo à direita, junto à geladeira.",
+      "ahol-street-art-033": "Em modo livre, vá a noroeste do Jack of Hearts. Use o WAiNK na cadeira 436 de Ahol, listrada de preto e branco e apoiada na parede.",
+      "comics-004": "Se perdeu a edição da Alpha, leia The Johnsons {type} ao lado de Special Friends Force no mesmo expositor do Xero Food Mart.",
+      "card-liberty-city-penetrators-016": "Em modo livre, procure o prédio laranja e branco na Mirimar Drive, a oeste do Jack of Hearts. No último andar, entre no 204. Pegue Alexander Avain (Carta de prata) no chão do armário entre o quarto e o banheiro."
     },
     "3-3": {
       "card-right-wing-014": "No térreo de Bayside, entre na primeira sala à direita. Pegue Right Wing (Carta vermelha) na mesinha junto aos brinquedos de piscina.",
@@ -5600,24 +6037,36 @@
       "mural-003": "Rockridge · suba pelo elevador do Parlor Apartments. No terraço, fotografe a estrutura redonda a oeste.",
       "mural-004": "Downtown · pegue o elevador do Extraction Service. Do canto noroeste do terraço, fotografe o telhado mais baixo a oeste.",
       "mural-005": "Downtown · no terraço do Compliance Theater, suba na antena do lado sul. Aponte a câmera para a pintura logo abaixo.",
-      "vehicle-spawn-030": "Depois das cinco fotos, confira a mensagem. Em Salton, use 1010 na garagem Southside Storage. Registre o Cheetah (Carro) se quiser ficar com ele."
+      "vehicle-spawn-030": "Depois das cinco fotos, confira a mensagem. Em Salton, use 1010 na garagem Southside Storage. Registre o Cheetah (Carro) se quiser ficar com ele.",
+      "collectible-card-060": "Após a foto em Downtown, entre no beco da East Royale St e suba pela escada interna até a varanda de serviço. Se ainda faltar Crystal (Carta padrão), olhe sob a cadeira branca junto às caixas.",
+      "ahol-street-art-002": "Na rua, perto da varanda da carta Crystal, procure a cadeira listrada ao lado da caçamba no beco. Use o WAiNK para registrar a cadeira 135 de Ahol.",
+      "card-legends-of-ratface-029": "Em Salton, siga ao norte da Southside Storage até o pátio coberto dos apartamentos na SW 6th St. Pegue Swallow (Carta azul) na mesa de piquenique junto à grade."
     },
     "3-15": {
       "magazine-109": "Ao subir para encontrar Andrea e Karim no galpão, leia Lethal by Design {type} na mesa se faltou o exemplar da casa de Jason."
     },
     "3-18": {
       "magazine-007": "Na casa de Waning Sands, procure Endowed {type} na estante da sala e leia a revista.",
-      "luxury-watch-003": "Pegue o B&G Ark Royal Ashore (Relógio) na cômoda em frente à cama, junto ao abajur, antes de carregar Nicole."
+      "luxury-watch-003": "Pegue o B&G Ark Royal Ashore (Relógio) na cômoda em frente à cama, junto ao abajur, antes de carregar Nicole.",
+      "easter-egg-234": "Em modo livre em Waning Sands, confira a garagem a oeste do ponto do relógio. Se a porta estiver aberta, experimente a esteira.",
+      "easter-egg-233": "Em modo livre em Waning Sands, procure a câmera e as luzes na garagem a noroeste do ponto do relógio. Confira a mesa junto aos pacotes de proteína.",
+      "hidden-package-380": "Em modo livre, procure a garagem logo ao norte do ponto do relógio em Waning Sands. Se a porta lateral estiver aberta, procure Purple Drank no canto esquerdo do fundo."
     },
     "3-20": {
       "card-los-santos-pounders-004": "Antes de sair de Hamlet, pegue Dravy Mease (Carta) no corrimão em frente ao Skeeter’s."
     },
     "3-26": {
-      "safehouse-007": "Garagem de Del Rio Boulevard · confira o código no portátil em Bayside antes de sair do apartamento."
+      "safehouse-007": "Garagem de Del Rio Boulevard · confira o código no portátil em Bayside antes de sair do apartamento.",
+      "card-los-santos-panic-008": "Antes do golpe, em Del Rio Boulevard, abra a garagem trancada atrás da Tropical Thrift. Pegue Terrance Ericks (Carta de bronze) na prateleira do fundo.",
+      "ahol-street-art-042": "Na esquina da Tropical Thrift, junto ao portão dos fundos, use o WAiNK na lateral azul da geladeira 136 de Ahol.",
+      "playlist-002": "Antes da missão, entre na Twa Ponya Tattoo, em La Perle. Use o WAiNK no cartaz sobre a mesa da entrada. É um dos quatro que liberam a playlist The Sniper of La Perle."
     },
     "4-1": {
       "waink-sculpture-009": "À direita da entrada do Y Hotel, escaneie as três estátuas de Princess Robot Bubblegum juntas no WAiNK. Se precisar, volte em exploração livre.",
-      "safehouse-005": "Para chegar à suíte 701, saia do elevador no 7º andar, vire à esquerda e siga até o fim do corredor."
+      "safehouse-005": "Para chegar à suíte 701, saia do elevador no 7º andar, vire à esquerda e siga até o fim do corredor.",
+      "easter-egg-195": "Easter egg · No térreo do Y Hotel, pare junto à porta do consultório 03 para ouvir a conversa.",
+      "basketball-038": "Na mesma quadra da cobertura inferior do Y Hotel, faça outra cesta no lado oeste. Cada aro conta separadamente.",
+      "basketball-039": "Em exploração livre, se conseguir chegar à cobertura inferior do Y Hotel, faça uma cesta no lado leste da quadra. Ela fica acima da rua."
     },
     "4-2": {
       "magazine-142": "Na área da piscina do Y Hotel, leia Help Me, Help You, Help Me {type} sobre uma das mesas. Se já leu no Starlet Motel, pode pular."
@@ -5628,7 +6077,8 @@
       "standout-vehicle-215": "Na volta ao Y Hotel, procure o Piccia Dragon Gate Furia preto e dourado junto ao manobrista. O encontro é aleatório."
     },
     "4-6": {
-      "magazine-010": "Na recepção da Ajax Gym, leia Body Copy {type} no balcão se perdeu a edição da casa de Jason."
+      "magazine-010": "Na recepção da Ajax Gym, leia Body Copy {type} no balcão se perdeu a edição da casa de Jason.",
+      "easter-egg-037": "Pista · No banheiro da Ajax Gym, escaneie o código QR do folheto #NoFlushers com o WAiNK. Marque aqui só a leitura do código."
     },
     "4-8": {
       "magazine-130": "Em Blood Sweat and Gear, leia Remote Strike {type} na mesa de sinuca junto aos armários, na entrada do Trauma Floor.",
@@ -5636,15 +6086,21 @@
     },
     "4-9": {
       "stunt-jump-076": "Ao sair da garagem Cruda, procure a rampa do salto acrobático perto do carro do vendedor, na cobertura.",
-      "clothing-036": "Na Nola, ao sul de Ocean Beach, selecione no manequim o traje que quer guardar. Dre’Quan leva o outro."
+      "clothing-036": "Na Nola, ao sul de Ocean Beach, selecione no manequim o traje que quer guardar. Dre’Quan leva o outro.",
+      "ahol-street-art-071": "Em exploração livre, vá atrás do prédio rosa na Huevo Street, junto ao estacionamento da Cruda y Asi. Escaneie o palete 253 (Arte de Ahol) com o WAiNK.",
+      "style-magazine-012": "Depois da missão, entre pela porta branca na lateral do Annabelle, na Thompson Avenue. Pegue o elevador até a cobertura e leia Spiky Bun & Framing {type}."
     },
     "4-12": {
       "magazine-061": "Antes da reunião em Stockyard, leia Lights, Camera, Affirmative Action {type} na mesa junto aos sofás do escritório entre o Lot6 e a Stockyard Speedshop Rentals.",
-      "card-americas-next-top-hooker-018": "Ao sair do quarto do Velvet Palm, desça com Jason e vire duas vezes à esquerda. Pegue Skyla (Carta) no chão junto à cadeira da recepção antes de voltar ao beco."
+      "card-americas-next-top-hooker-018": "Ao sair do quarto do Velvet Palm, desça com Jason e vire duas vezes à esquerda. Pegue Skyla (Carta) no chão junto à cadeira da recepção antes de voltar ao beco.",
+      "magazine-060": "Antes da reunião em Stockyard, se o galpão estiver aberto, procure a revista Pout · Olhos de tigre {type} no escritório do segundo andar.",
+      "card-ed-comics-016": "Depois da missão, volte a Tequesta. Pegue Capsule (Carta azul-clara) na mesa de xadrez do pátio entre os prédios da SW 4th Avenue.",
+      "collectible-card-069": "Em exploração livre, suba nos contêineres a oeste dos dois motéis em forma de C em Tequesta. No alto, procure Kelly (Carta roxa)."
     },
     "4-13": {
       "luxury-watch-031": "Em exploração livre no aeroporto, confira os achados e perdidos na área pública. Procure o B&G Ark Royal Ashore (Relógio) de cerâmica preta.",
-      "card-vice-city-narcos-027": "No terminal central, procure Otis Adams (Carta verde-azulada) na cadeira preta encostada na parede."
+      "card-vice-city-narcos-027": "No terminal central, procure Otis Adams (Carta verde-azulada) na cadeira preta encostada na parede.",
+      "card-los-santos-corkers-028": "Só em exploração livre. Salve antes, pois a área restrita pode atrair a polícia. Na sala atrás dos achados e perdidos do terminal central, procure Anthony Herndon (Carta prateada) sob uma pasta nas mesas centrais."
     },
     "4-15": {
       "magazine-014": "Se ainda faltar High Rollerz {type}, procure a edição 37 no andar de cima do Jack of Hearts, no corredor a oeste das cabines de gravação, antes de entrar no escritório.",
@@ -5663,7 +6119,25 @@
       "luxury-watch-022": "Antes de sair do depósito, procure o Crowex Ambassador (Relógio) nas prateleiras do armário à esquerda da entrada."
     },
     "5-5": {
-      "standout-vehicle-268": "Só na Ultimate Edition. Após Honest Abe, escolha Parking B1 no elevador das Pegassi Residences. Procure o Grotti Preziosa Cheetah branco com faixas vermelhas junto à placa East Tower."
+      "standout-vehicle-268": "Só na Ultimate Edition. Após Honest Abe, escolha Parking B1 no elevador das Pegassi Residences. Procure o Grotti Preziosa Cheetah branco com faixas vermelhas junto à placa East Tower.",
+      "hidden-package-273": "Quando a exploração livre voltar após Honest Abe, retorne à garagem de Raul em Stockyard. No andar de cima, procure o dinheiro na saída de ar perto da mesa."
+    },
+    "3-10": {
+      "hidden-package-124": "Desvio opcional até Key Lento quando a área vermelha sumir. Na casa de Jason, abra a caixa sob o piso ao lado da cama. Pegue as fotos e o envelope Rainy Day Fund ($5.000).",
+      "waink-curiosity-039": "Na volta a Key Lento, procure Dolores sob a escada dos fundos da casa de Jason. Se o WAiNK reconhecer o ninho, escaneie-o.",
+      "card-vice-city-manatees-011": "Na volta a Crosstown, procure o 108 no andar do meio dos New Avalon Apartments. Se o local já for uma residência, pegue Anthony Ross (Carta de prata) na porta do congelador.",
+      "ahol-street-art-041": "Em Crosstown, na base do outdoor de Brian Bradley, escaneie a lateral azul da geladeira 442 de Ahol com o WAiNK.",
+      "comics-005": "Se perdeu Children of Wizard Wang {type} no motel, suba um lance de escadas no prédio ao sul da parada Mirimar Drive C. Entre pela porta branca à esquerda e confira o quarto do apartamento 8.",
+      "ahol-street-art-019": "Perto do outdoor, procure os contêineres de Ahol sob a escada, junto às caixas de correio. Escaneie a arte com o WAiNK."
+    },
+    "3-9": {
+      "hidden-package-275": "Em Take Out Kitty Litter, quando Tyrone indicar o apartamento de Salton, entre pela janela aberta a leste. Procure dinheiro na saída de ar da parede antes de concluir o serviço.",
+      "hidden-package-241": "Em Take Out Kitty Litter, se Tyrone indicar o laboratório de Crosstown, procure a saída de ar retangular perto do chão. Confira o dinheiro antes de sair."
+    },
+    "4-24": {
+      "waink-landmark-024": "Antes de pegar a carta no hotel, vá em exploração livre ao Aqua Stadium, em Gloriana Key. Do lado de fora da cerca, mire o WAiNK no telhado em zigue-zague e registre o local.",
+      "card-legends-of-ratface-034": "Antes da carta do hotel, em exploração livre, olhe sob a arquibancada à beira da água no Aqua Stadium. Procure Diddler (Carta azul) no depósito com a porta de enrolar entreaberta.",
+      "card-backyard-wrestling-008": "Antes da carta do hotel, se puder entrar no Aqua Stadium em exploração livre, suba pela passarela enferrujada e pela escada. Procure Judas Sterling (Carta) junto ao martelo e aos gnomos."
     }
   },
   "itemNames": {
@@ -5674,13 +6148,13 @@
     "basketball-095": "3 — Mariana County",
     "basketball-098": "10 — Mariana County",
     "card-backyard-wrestling-008": "Backyard Wrestling: Judas Sterling",
-    "card-backyard-wrestling-010": "Backyard Wrestling · Katie K",
+    "card-backyard-wrestling-010": "Caixa · possível carta de Katie K",
     "card-backyard-wrestling-023": "Backyard Wrestling: L.Heavy (padrão)",
-    "card-delights-009": "Delights: Thelma (padrão)",
+    "card-delights-009": "Caixa · possível carta de Thelma",
     "card-ed-comics-024": "Ed Comics Universe: Diagnosis (laranja)",
     "card-legends-of-ratface-032": "The Legends of Ratface: iFred (roxa)",
-    "card-liberty-city-penetrators-003": "Liberty City Penetrators: Dimitri Petrov",
-    "card-liberty-city-swingers-005": "Liberty City Swingers: Steven Kendricks",
+    "card-liberty-city-penetrators-003": "Caixa · possível carta de Dimitri Petrov",
+    "card-liberty-city-swingers-005": "Caixa · possível carta de Steven Kendricks",
     "card-liberty-city-wrath-009": "Liberty City Wrath · Anthony Poke II",
     "card-liberty-city-wrath-020": "Liberty City Wrath: B'ryan Barnett (ouro)",
     "card-los-santos-corkers-005": "Los Santos Corkers: Carlos Larios (ouro)",
@@ -5694,7 +6168,7 @@
     "card-right-wing-014": "Right Wing (vermelha)",
     "card-vice-city-flamingos-003": "Vice City Flamingos: Jude Flores",
     "card-vice-city-flamingos-008": "Vice City Flamingos: Sammy Woodsworth",
-    "card-vice-city-flamingos-012": "Vice City Flamingos: Julian Hall",
+    "card-vice-city-flamingos-012": "Caixa · possível carta de Julian Hall",
     "card-vice-city-manatees-018": "Vice City Manatees: Tusi Taufua",
     "card-vice-city-narcos-001": "Vice City Narcos: Bryson Powers",
     "card-vice-city-narcos-027": "Vice City Narcos · Otis Adams",
@@ -5717,14 +6191,14 @@
     "hidden-package-103": "Flamingo de cocaína",
     "hidden-package-124": "Reserva de dinheiro de Jason (após o capítulo 1)",
     "hidden-package-201": "Pacote de cocaína perto da luz verde",
-    "hidden-package-226": "Caixa de correio em frente ao sofá suspenso",
+    "hidden-package-226": "Caixa de correio em frente ao sofá suspenso · conteúdo aleatório",
     "hidden-package-236": "Dinheiro na saída de ar da sala dos fundos",
     "hidden-package-256": "Dinheiro no duto de ventilação do laboratório Kitty Litter",
     "hidden-package-273": "Dinheiro no andar de cima da garagem de Raul",
     "hidden-package-290": "Caixa de correio em forma de golfinho",
     "hidden-package-303": "Caixa com dinheiro na área de funcionários da sala de paletes",
     "hidden-package-313": "Ácido e Purple Drank na passarela do Aqua Stadium",
-    "hidden-package-315": "Caixa de correio em frente à casa",
+    "hidden-package-315": "Caixa de correio em frente à casa · conteúdo aleatório",
     "hidden-package-370": "Dinheiro e drogas no depósito Lock’N’Store",
     "luxury-watch-031": "B&G Ark Royal Ashore de cerâmica preta",
     "luxury-watch-038": "Relógio de luxo no andar de cima da casa de festas",
@@ -5771,12 +6245,99 @@
     "book-swap-007": "Killer Prom · Troca de livros",
     "hidden-package-138": "Esconderijo no hangar SBW",
     "clothing-077": "Óculos de aviador de Donnie",
-    "luxury-watch-022": "Crowex Ambassador"
+    "luxury-watch-022": "Crowex Ambassador",
+    "waink-curiosity-039": "Dolores, a cobra",
+    "basketball-092": "6 — Mariana County",
+    "easter-egg-030": "Veleiro com GPS de Los Santos",
+    "easter-egg-132": "Pistas de perícia no trailer",
+    "easter-egg-156": "Arugula, o cão de Shirley",
+    "book-swap-008": "An Alien Love Saga",
+    "hidden-package-036": "Flamingo de cocaína",
+    "hidden-package-330": "Caixa de correio de peixe-boi · conteúdo aleatório",
+    "hidden-package-095": "Caixa de correio · conteúdo aleatório",
+    "basketball-091": "8 — Mariana County",
+    "luxury-watch-007": "Cofre do jogador de RV · possível B&G Ark Royal Quantum",
+    "easter-egg-047": "Panfleto do Skunk Ape",
+    "hidden-package-045": "Caixa no telhado · pode conter dinheiro",
+    "hidden-package-053": "Maconha na cobertura do posto",
+    "card-right-wing-008": "Right Wing (bronze)",
+    "easter-egg-025": "Casa de Brian e Lori",
+    "basketball-100": "1 — Mariana County",
+    "card-los-santos-pounders-003": "Caixa · possível carta de Tyson Brooks",
+    "card-backyard-wrestling-004": "Caixa · possível carta de Danny McLean",
+    "card-liberty-city-penetrators-004": "Caixa · possível carta de Asher Rodriguez (estreante)",
+    "easter-egg-054": "Alavanca e botão da torre",
+    "card-vice-city-manatees-017": "Caixa · possível carta de Jacob Snowman",
+    "card-backyard-wrestling-011": "Blood Smith · local não confirmado",
+    "easter-egg-050": "Figura misteriosa perto da torre",
+    "card-americas-next-top-hooker-003": "Caixa · possível carta de Skyla",
+    "card-liberty-city-swingers-001": "Caixa · possível carta de Ricardo Zamudio",
+    "card-liberty-city-wrath-004": "Caixa · possível carta de Armando Ibarra Jr.",
+    "card-americas-next-top-hooker-004": "Caixa · possível carta de Kalvyn",
+    "easter-egg-081": "Sinal da torre · etapa 1",
+    "hidden-package-141": "Caixa de correio de golfinho · conteúdo aleatório",
+    "card-delights-007": "Caixa · possível carta de Kandi",
+    "card-backyard-wrestling-003": "Caixa · possível carta de BAM Shovel",
+    "wyman-car-005": "’70 Riata · peça 2 de 3",
+    "card-vice-city-flamingos-032": "Julian Hall (padrão) · local não confirmado",
+    "card-delights-001": "Caixa · possível carta de Kandi (padrão)",
+    "card-americas-next-top-hooker-010": "Caixa · possível carta de Chastity",
+    "basketball-094": "5 — Mariana County",
+    "easter-egg-142": "Painel do Streetbeefs",
+    "easter-egg-091": "Gnomo de jardim de Tommy Vercetti",
+    "stunt-jump-043": "Obras do Starlet Motel",
+    "hidden-package-190": "Anabolizantes",
+    "cocaine-flamingo-015": "Flamingo de cocaína junto ao trailer",
+    "easter-egg-167": "Minigolfe no teto do trailer",
+    "wyman-car-003": "’67 Transgressor · peça 3 de 3",
+    "ahol-street-art-033": "Cadeira 436 de Ahol",
+    "comics-003": "Special Friends Force",
+    "card-legends-of-ratface-029": "The Legends of Ratface · Swallow (azul)",
+    "collectible-card-060": "Delights · Crystal (padrão)",
+    "ahol-street-art-002": "Cadeira 135 de Ahol",
+    "hidden-package-275": "Dinheiro no duto de ventilação",
+    "easter-egg-234": "Esteira na garagem",
+    "easter-egg-233": "Equipamento de filmagem na garagem",
+    "hidden-package-380": "Purple Drank na garagem",
+    "card-los-santos-panic-008": "Los Santos Panic · Terrance Ericks (bronze)",
+    "ahol-street-art-042": "Geladeira 136 de Ahol",
+    "easter-egg-037": "Panfleto com código QR de #NoFlushers",
+    "ahol-street-art-071": "Palete 253 de Ahol",
+    "style-magazine-012": "Spiky Bun & Framing",
+    "card-ed-comics-016": "Ed Comics Universe · Capsule (azul-clara)",
+    "hidden-package-144": "Maconha (2 pacotes)",
+    "collectible-card-069": "Jack of Hearts · Kelly (roxa)",
+    "hidden-package-040": "Maconha no Aqua Stadium",
+    "card-legends-of-ratface-034": "The Legends of Ratface · Diddler (azul)",
+    "card-legends-of-ratface-007": "The Legends of Ratface · The Diddler",
+    "hidden-package-202": "Caixa de correio de golfinho · conteúdo aleatório",
+    "card-delights-018": "Caixa de correio de golfinho · possível carta de Daisy",
+    "hidden-package-027": "Pacotes de ácido atrás da oficina do posto Xero",
+    "hidden-package-030": "Cogumelos na geladeira aberta em frente ao trailer",
+    "card-right-wing-003": "Carta branca de The Educated Woman · Right Wing",
+    "magazine-122": "Help Me, Help You, Help Me",
+    "comics-004": "The Johnsons",
+    "hidden-package-174": "Laboratório de Crosstown Norte",
+    "card-liberty-city-penetrators-016": "Liberty City Penetrators · Alexander Avain (prata)",
+    "card-vice-city-manatees-011": "Vice City Manatees · Anthony Ross (prata)",
+    "ahol-street-art-024": "Balde 304 de Ahol",
+    "basketball-074": "25 — Vice-Dale County",
+    "playlist-002": "The Sniper of La Perle · cartaz da Twa Ponya Tattoo",
+    "ahol-street-art-057": "Stiffs Glue · galão 338 de Ahol",
+    "hidden-package-241": "Dinheiro na saída de ar de Crosstown",
+    "ahol-street-art-041": "Geladeira 442 de Ahol",
+    "comics-005": "Children of Wizard Wang",
+    "magazine-135": "Children of Wizard Zang · título não confirmado",
+    "hidden-package-333": "Purple Drank no móvel da TV",
+    "hidden-package-191": "Caixa preta trancada no quarto do terceiro andar",
+    "ahol-street-art-019": "Contêineres de Ahol"
   },
   "visitAliases": {
     "card-vice-city-narcos-001": "card-vice-city-narcos-029",
     "collectible-card-092": "card-los-santos-corkers-033",
     "card-right-wing-035": "card-right-wing-014"
   },
-  "layerOverrides": { "waink-curiosity-037": "magazine" }
+  "layerOverrides": {
+    "waink-curiosity-037": "magazine"
+  }
 }
