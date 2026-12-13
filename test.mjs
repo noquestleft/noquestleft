@@ -409,10 +409,10 @@ test("Translate all guide steps, tasks, stops and mysteries without changing pro
         }
       }
       if (name === "leonida" && lang !== "pt-BR") {
-        assert.equal(Object.keys(stopLabels["1-3"]).length, 4);
+        assert.equal(Object.keys(stopLabels["1-3"]).length, 7);
         assert.equal(
           Object.values(stopLabels).flatMap(Object.values).length,
-          12,
+          15,
         );
         for (const [i, m] of mysteries.entries()) {
           const route = g.mysteries[i];
@@ -527,6 +527,80 @@ test("Identify individual pickups in the same map layer across language changes"
       ),
       "Visit the house.",
     );
+  }
+});
+
+test("Gear Up lists all five readings before the shop and keeps older visits", async () => {
+  const source = JSON.parse((await get("/leonida.json")).body);
+  const locales = JSON.parse((await get("/locales.json")).body);
+  const visits = ["magazine-045", "magazine-041"];
+  const expected = [
+    ["safehouse-001", [-2355, -5533]],
+    ["magazine-045", [-2358, -5517]],
+    ["magazine-041", [-2362, -5530]],
+    ["magazine-040", [-2349, -5536]],
+    ["magazine-027", [-2346, -5526]],
+    ["magazine-026", [-2349, -5520]],
+    ["ammu-nation-006", [-2131, -5539]],
+  ];
+  for (const [lang, bag] of [
+    ["pt-BR", "saco de pancadas"],
+    ["en", "punching bag"],
+    ["es", "saco de boxeo"],
+  ]) {
+    const game = { ...source, ...engine.localizedGuide(source, lang) };
+    const step = game.steps[2];
+    const route = step.route;
+    assert.deepEqual(
+      route.map(({ id, point }) => [id, point]),
+      expected,
+    );
+    assert.ok(step.instruction.includes(bag));
+    const labels = route.map(({ id }) => {
+      const text = game.stopLabels[step.id][id];
+      assert.ok(text);
+      return engine.itemLabel(game, locales[lang], [id], text);
+    });
+    const titles = [
+      "Orca",
+      "Lethal by Design",
+      "Ashes of Glory",
+      "Off the Hook",
+      "Body Copy",
+    ];
+    const review = engine
+      .review(game.steps, 19, [])
+      .pending.find((r) => r.id === "reading");
+    for (const [i, title] of titles.entries()) {
+      const type = locales[lang].itemTypes[i < 3 ? "book" : "magazine"];
+      assert.ok(
+        labels[i + 1].includes(title + " (" + type + ")"),
+        labels[i + 1],
+      );
+      assert.ok(review.detail.includes(title));
+    }
+    assert.ok(labels[4].includes(bag));
+    assert.match(labels[4], /Go Where the Bird Flies/);
+    assert.ok(
+      engine.review(game.steps, 10, []).pending.some((r) => r.id === "repairs"),
+    );
+    const save = engine.validateSave(
+      {
+        campaign: game.id,
+        version: 1,
+        cursor: 2,
+        checked: ["cash-trailer"],
+        visits,
+      },
+      game.id,
+      game.steps,
+      true,
+    );
+    assert.deepEqual(
+      route.filter(({ id }) => save.visits.includes(id)).map(({ id }) => id),
+      visits,
+    );
+    assert.deepEqual(engine.review(game.steps, 2, save.checked).pending, []);
   }
 });
 

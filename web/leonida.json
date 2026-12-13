@@ -37,20 +37,50 @@
       "chapter": "1",
       "title": "Gear Up",
       "place": "Chuck’s Tackle & Shot",
-      "instruction": "Brian manda Jason se equipar na loja de Chuck. No caminho, passe na casa de Jason para fazer os reparos e pegar os dois livros.",
+      "instruction": "Brian pediu que você se equipe na loja de Chuck. Antes de ir, faça os reparos e examine 3 livros e 2 revistas na casa de Jason. Ao guardar as tintas, procure Off the Hook no depósito do saco de pancadas.",
       "gate": false,
       "tasks": [
         {
           "id": "repairs",
           "title": "Reparos na casa",
-          "detail": "Conserte a escada, o corrimão, o telhado e a parede do quarto. Pinte a parede antes de buscar Lucia.",
+          "detail": "Conserte o corrimão, a escada, o telhado e a parede do quarto. Pinte a parede antes de buscar Lucia. No fundo do depósito, segure △ (PS5) ou Y (Xbox) para pendurar o saco de pancadas.",
           "deadline": "1-11",
           "timing": "before",
           "point": [-2355, -5533]
         }
       ],
       "point": [-2131, -5539],
-      "precision": "place"
+      "precision": "place",
+      "route": [
+        {
+          "id": "safehouse-001",
+          "point": [-2355, -5533]
+        },
+        {
+          "id": "magazine-045",
+          "point": [-2358, -5517]
+        },
+        {
+          "id": "magazine-041",
+          "point": [-2362, -5530]
+        },
+        {
+          "id": "magazine-040",
+          "point": [-2349, -5536]
+        },
+        {
+          "id": "magazine-027",
+          "point": [-2346, -5526]
+        },
+        {
+          "id": "magazine-026",
+          "point": [-2349, -5520]
+        },
+        {
+          "id": "ammu-nation-006",
+          "point": [-2131, -5539]
+        }
+      ]
     },
     {
       "id": "1-4",
@@ -429,7 +459,7 @@
         {
           "id": "reading",
           "title": "Leituras da casa",
-          "detail": "Antes de iniciar Tourist Trap, confira os livros e as revistas nos móveis da casa.",
+          "detail": "Antes de iniciar Tourist Trap, confira as cinco leituras da casa de Jason. Na sala, Orca e Lethal by Design. No quarto, Ashes of Glory. No depósito, Off the Hook. Na varanda, Body Copy.",
           "deadline": "1-20",
           "timing": "before",
           "point": [-2355, -5533]
@@ -2476,7 +2506,7 @@
           "instruction": "Help Jason make a delivery in the Keys. Find the packages in the water, then use the binoculars at camp to spot Donnie. Check the optional objective for Brian’s cash before boarding the seaplane."
         },
         "1-3": {
-          "instruction": "Brian sends Jason to Chuck’s shop to buy a long gun. Stop at Jason’s house on the way to make repairs and pick up both books."
+          "instruction": "Brian wants you to gear up at Chuck’s shop. Before you go, make the repairs and examine 3 books and 2 magazines at Jason’s house. When you put the paint away, look for Off the Hook in the shed with the punching bag."
         },
         "1-4": {
           "instruction": "Take Ganado to Coastal Auto Care. Talk to Joey outside, get in the car and check the workshop menu for painting and engine repairs."
@@ -2753,7 +2783,7 @@
         },
         "repairs": {
           "title": "Home repairs",
-          "detail": "Fix the stairs, handrail, roof and bedroom wall. Paint the wall before picking up Lucia."
+          "detail": "Fix the railing, stairs, roof and bedroom wall. Paint the wall before picking up Lucia. At the back of the shed, hold △ (PS5) or Y (Xbox) to hang the punching bag."
         },
         "rum": {
           "title": "Get Shirley's Rum",
@@ -2849,7 +2879,7 @@
         },
         "reading": {
           "title": "Books and magazines at home",
-          "detail": "Check the furniture around the house for books and magazines before starting Tourist Trap."
+          "detail": "Before starting Tourist Trap, check all five titles at Jason’s house. Look for Orca and Lethal by Design in the living room, Ashes of Glory in the bedroom, Off the Hook in the shed and Body Copy on the back deck."
         },
         "savings": {
           "title": "Keys money and garage",
@@ -3435,10 +3465,13 @@
           "easter-egg-001": "Optional Easter egg · Read “HE MUST BE FOUND” on the outside wall of the cabin."
         },
         "1-3": {
-          "safehouse-001": "Jason’s house · Fix the railing, stairs, roof and wall. Then paint the wall.",
-          "magazine-045": "Pick up Orca {type} on the sideboard next to the lamp.",
-          "magazine-041": "Look for Lethal by Design {type} on the dining table.",
-          "ammu-nation-006": "Head to Chuck’s shop when you’re done."
+          "safehouse-001": "Jason’s house · Fix the railing, stairs, roof and bedroom wall. Read the books before painting.",
+          "magazine-045": "Examine Orca {type} on the living room sideboard by the radio.",
+          "magazine-041": "Examine Lethal by Design {type} on the dining table.",
+          "magazine-040": "Examine Ashes of Glory {type} on the dresser by the bed. Then paint the bedroom wall.",
+          "magazine-027": "Examine Off the Hook {type} on the workbench in the shed under the house, where you pick up the punching bag. Flip to “Go Where the Bird Flies” to mark the fishing spots.",
+          "magazine-026": "Examine Body Copy {type} on the table by the weights on the back deck.",
+          "ammu-nation-006": "Each new title you read adds to the counter at the top right. Check all 3 books and 2 magazines before heading to Chuck’s shop."
         },
         "1-14": {
           "safehouse-001": "Optional return to the balcony after the mission."
@@ -3558,7 +3591,7 @@
           "instruction": "Ayuda a Jason con una entrega en los Keys. Busca los paquetes en el agua y usa los binoculares en el campamento para localizar a Donnie. Antes de subir al hidroavión, revisa el objetivo opcional del dinero de Brian."
         },
         "1-3": {
-          "instruction": "Brian envía a Jason a la tienda de Chuck para comprar un arma larga. De camino, pasa por la casa de Jason para hacer las reparaciones y recoger los dos libros."
+          "instruction": "Brian te pide que te equipes en la tienda de Chuck. Antes de ir, haz las reparaciones y examina 3 libros y 2 revistas en casa de Jason. Al guardar la pintura, busca Off the Hook en el cobertizo del saco de boxeo."
         },
         "1-4": {
           "instruction": "Lleve a Ganado a Coastal Auto Care. Habla con Joey afuera, súbete al auto y consulta el menú del taller para ver pintura y reparación de motor."
@@ -3835,7 +3868,7 @@
         },
         "repairs": {
           "title": "Reparaciones en casa",
-          "detail": "Repara las escaleras, la barandilla, el techo y la pared del dormitorio. Pinta la pared antes de recoger a Lucia."
+          "detail": "Repara la barandilla, las escaleras, el techo y la pared del dormitorio. Pinta la pared antes de recoger a Lucia. Al fondo del cobertizo, mantén pulsado △ (PS5) o Y (Xbox) para colgar el saco de boxeo."
         },
         "rum": {
           "title": "Consigue el ron Shirley",
@@ -3931,7 +3964,7 @@
         },
         "reading": {
           "title": "Lecturas de la casa",
-          "detail": "Antes de iniciar Tourist Trap, revisa los libros y las revistas que hay sobre los muebles de la casa."
+          "detail": "Antes de iniciar Tourist Trap, revisa las cinco lecturas de la casa de Jason. En el salón, Orca y Lethal by Design. En el dormitorio, Ashes of Glory. En el cobertizo, Off the Hook. En la terraza, Body Copy."
         },
         "savings": {
           "title": "Llaves dinero y garaje.",
@@ -4517,10 +4550,13 @@
           "easter-egg-001": "Easter egg opcional · Lee «HE MUST BE FOUND» en la pared exterior de la cabaña."
         },
         "1-3": {
-          "safehouse-001": "Casa de Jason · Repara la barandilla, las escaleras, el techo y la pared. Luego pinta la pared.",
-          "magazine-045": "Recoge Orca {type} en el aparador, junto a la lámpara.",
-          "magazine-041": "Busca Lethal by Design {type} en la mesa del comedor.",
-          "ammu-nation-006": "Cuando termines, ve a la tienda de Chuck."
+          "safehouse-001": "Casa de Jason · Repara la barandilla, las escaleras, el techo y la pared del dormitorio. Lee los libros antes de pintar.",
+          "magazine-045": "Examina Orca {type} en el aparador del salón, junto a la radio.",
+          "magazine-041": "Examina Lethal by Design {type} en la mesa del comedor.",
+          "magazine-040": "Examina Ashes of Glory {type} en la cómoda junto a la cama. Después pinta la pared del dormitorio.",
+          "magazine-027": "Examina Off the Hook {type} en el banco de trabajo del cobertizo bajo la casa, donde recoges el saco de boxeo. Pasa las páginas hasta «Go Where the Bird Flies» para marcar los puntos de pesca.",
+          "magazine-026": "Examina Body Copy {type} en la mesa de la terraza trasera, junto a las pesas.",
+          "ammu-nation-006": "Cada lectura nueva aumenta el contador de la esquina superior derecha. Revisa los 3 libros y las 2 revistas antes de ir a la tienda de Chuck."
         },
         "1-14": {
           "safehouse-001": "Regreso opcional al balcón después de la misión."
@@ -4828,8 +4864,13 @@
       "easter-egg-001": "Easter egg opcional · Leia “HE MUST BE FOUND” na parede externa da cabana."
     },
     "1-3": {
-      "magazine-045": "Pegue Orca {type} no aparador, junto à luminária.",
-      "magazine-041": "Confira Lethal by Design {type} na mesa de jantar."
+      "safehouse-001": "Casa de Jason · Conserte o corrimão, a escada, o telhado e a parede do quarto. Deixe a pintura para depois dos livros.",
+      "magazine-045": "Examine Orca {type} no aparador da sala, junto ao rádio.",
+      "magazine-041": "Examine Lethal by Design {type} na mesa de jantar.",
+      "magazine-040": "Examine Ashes of Glory {type} na cômoda junto à cama. Depois, pinte a parede do quarto.",
+      "magazine-027": "Examine Off the Hook {type} na bancada do depósito embaixo da casa, onde você pega o saco de pancadas. Folheie até “Go Where the Bird Flies” para marcar os pontos de pesca.",
+      "magazine-026": "Examine Body Copy {type} na mesa da varanda dos fundos, ao lado dos pesos.",
+      "ammu-nation-006": "Cada leitura nova aumenta o contador no canto superior direito. Confira os 3 livros e as 2 revistas antes de ir à loja de Chuck."
     },
     "1-21": {
       "magazine-058": "Ao sair, procure Passion B.C. {type} no canto do balcão."

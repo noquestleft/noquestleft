@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added Ashes of Glory, Off the Hook and Body Copy to Gear Up in all three languages. The guide now shows all five readings at Jason’s house before Chuck’s shop, including the magazine by the punching bag. Existing visits carry over.
+- Kept route markers clear of the expanded mobile panel when several stops share a location.
+
 - Localized GTA VI nearby stops, map details and search results in all three guide languages. Gone Fishing now describes the optional cabin graffiti separately from Brian’s cash.
 
 - Prevented false progress after failed writes and stale guest tabs. Added on-screen recovery, original file downloads and confirmed backup restores for unreadable guest saves.

@@ -40,6 +40,8 @@ These unofficial checklists draw on our local playthrough notes. The following e
 - The Blood of Dawnwalker · [Atlas](https://dawnwalkergameguide.wiki/map) and [PowerPyx walkthrough](https://www.powerpyx.com/the-blood-of-dawnwalker-walkthrough-all-quests/).
 - GTA VI · [Gator Map](https://gatormap.com/), [PC Gamer mission list](https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/) and [PowerPyx completion checklist](https://www.powerpyx.com/gta-6-100-completion-checklist-guide/).
 
+The Gear Up checklist uses the [GamesRadar+ walkthrough](https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/4/), [Jason’s house reading guide](https://gta6-japan.com/en/guides/jason-house-five-books-chapter-one/) and [Vice Keys fishing guide](https://getvicekeys.com/guides/gta-6-off-the-hook-magazine-fishing-spots).
+
 ## Using the campaign view
 
 On phones, drag the handle or tap it to adjust the panel. The map button in the top right expands or restores the atlas. On larger screens the guide sits beside the map. Use the target button to return to the objective.
@@ -51,6 +53,8 @@ On phones, drag the handle or tap it to adjust the panel. The map button in the 
 - **More** holds save exports, restore, map information, credits and edition switching where supported. Account settings and language are available in the header.
 
 ## Campaign maps
+
+A step can define a complete `route` as an ordered array of `{ id, point }` objects. Use the atlas visit ID for each stop and supply its coordinates as `[x, y]` for offline use. Add a label under `stops[stepId][id]` in each language. A complete route takes precedence over the hosted list and nearby suggestions. The map uses live coordinates when available. Keeping visit IDs stable preserves checked stops when a route changes.
 
 The public chart plots the current reference, a straight line from the previous stop and numbered side stops when coordinates are available. Use the destination selector for overlapping markers. Drag to pan, pinch to zoom, or use the zoom buttons and arrow keys. Coordinates use separate atlas units for each game. A reference is not a verified mission trigger. The opening Dawnwalker markers fall on the atlas margin.
 

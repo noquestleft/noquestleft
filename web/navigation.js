@@ -320,8 +320,14 @@ function navigation(game, key, redraw, deck) {
     loadLayer();
   }
   function loadStops() {
-    const route = data?.guide?.[current.id]?.stops || [];
-    const used = new Set(route.map(([id]) => id));
+    // A complete guide route also works without the atlas or with an older layer.
+    const route =
+      current.route ??
+      (data?.guide?.[current.id]?.stops || []).map(([id, title]) => ({
+        id,
+        title,
+      }));
+    const used = new Set(route.map(({ id }) => id));
     const dist = (r) =>
       Math.hypot(current.point[0] - r[3], current.point[1] - r[4]);
     const sorted = (rows) => rows.slice().sort((a, b) => dist(a) - dist(b));
@@ -329,6 +335,7 @@ function navigation(game, key, redraw, deck) {
       dw && !current.margin ? sorted(groups.get("shrines") || [])[0] : null;
     near =
       dw ||
+      current.route ||
       route.length >= 4 ||
       current.precision === "area" ||
       current.id === "1-1"
@@ -338,22 +345,21 @@ function navigation(game, key, redraw, deck) {
               .flatMap((k) => groups.get(k) || [])
               .filter((r) => !used.has(r[0]) && dist(r) <= 135) || [],
           ).slice(0, 3);
-    stops = [...route, ...near.map((r) => [r[0]])].flatMap(([id, title]) => {
-      const row = lookup.get(id);
-      return row
-        ? [
-            {
-              id: "stop-" + current.id + "-" + id,
-              visit: id,
-              title: describe(
-                row,
-                game.stopLabels?.[current.id]?.[id] ?? title,
-              ),
-              point: row.slice(3),
-            },
-          ]
-        : [];
-    });
+    stops = [...route, ...near.map(([id]) => ({ id }))].flatMap(
+      ({ id, title, point }) => {
+        const row = lookup.get(id);
+        const instruction = game.stopLabels?.[current.id]?.[id] ?? title;
+        if (!row && (!point || !instruction)) return [];
+        return [
+          {
+            id: "stop-" + current.id + "-" + id,
+            visit: id,
+            title: describe(row ?? [id], instruction),
+            point: row ? row.slice(3, 5) : point,
+          },
+        ];
+      },
+    );
     el("stops").replaceChildren();
     for (const [i, p] of stops.entries()) {
       const div = document.createElement("div"),
@@ -481,17 +487,20 @@ function navigation(game, key, redraw, deck) {
       "wide",
       "recenter",
       "credit",
+      "grip",
     ]
       .map((id) => el(id).getBoundingClientRect())
       .filter((r) => r.width && r.height);
     const occupied = (x, y) =>
+      (!dw && (x < 18 || y < 18 || x > width - 18 || y > height - 18)) ||
       controls.some(
         (r) =>
           x + bounds.left >= r.left - 18 &&
           x + bounds.left <= r.right + 18 &&
           y + bounds.top >= r.top - 18 &&
           y + bounds.top <= r.bottom + (dw ? 36 : 18),
-      ) || placed.some((p) => Math.hypot(x - p.x, y - p.y) < 34);
+      ) ||
+      placed.some((p) => Math.hypot(x - p.x, y - p.y) < 34);
     for (const i of order) {
       if (i !== chosen && scale < 0.05) continue;
       const [a, b] = targets[i];
@@ -930,15 +939,17 @@ function navigation(game, key, redraw, deck) {
       }
     const prev =
       game.steps[game.steps.findIndex((s) => s.id === current.id) - 1];
-    const path = stops.length
-      ? [current, ...stops]
-      : chosen
-        ? [current, points[chosen]]
-        : shrine
-          ? [{ point: shrine.slice(3) }, current]
-          : prev && !dw
-            ? [prev, current]
-            : [];
+    const path = current.route
+      ? stops
+      : stops.length
+        ? [current, ...stops]
+        : chosen
+          ? [current, points[chosen]]
+          : shrine
+            ? [{ point: shrine.slice(3) }, current]
+            : prev && !dw
+              ? [prev, current]
+              : [];
     const secretLayer = ["mystery", "easteregg", "clue"].includes(
       el("layer").value,
     );
